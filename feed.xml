@@ -1,4 +1,162 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://finoo0oo0oo.github.io/Horizon-web/feed.xml" rel="self" type="application/atom+xml" /><link href="https://finoo0oo0oo.github.io/Horizon-web/" rel="alternate" type="text/html" hreflang="zh-CN" /><updated>2026-11-28T14:02:14+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/feed.xml</id><title type="html">Fino 的晨间地平线</title><subtitle>AI Agent 开发 · 独立游戏 · 本季日本动画 · 可爱老鼠</subtitle><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-11-28 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/11/28/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-28 (ZH)" /><published>2026-11-28T00:00:00+09:00</published><updated>2026-11-28T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/11/28/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/11/28/summary-zh.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://finoo0oo0oo.github.io/Horizon-web/feed.xml" rel="self" type="application/atom+xml" /><link href="https://finoo0oo0oo.github.io/Horizon-web/" rel="alternate" type="text/html" hreflang="zh-CN" /><updated>2026-11-29T08:54:07+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/feed.xml</id><title type="html">Fino 的晨间地平线</title><subtitle>AI Agent 开发 · 独立游戏 · 本季日本动画 · 可爱老鼠</subtitle><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-11-29 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/11/29/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-29 (ZH)" /><published>2026-11-29T00:00:00+09:00</published><updated>2026-11-29T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/11/29/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/11/29/summary-zh.html"><![CDATA[<blockquote>
+  <p>从 32 条内容中筛选出 7 条重要资讯。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Agent 开发</strong></p>
+<ol>
+  <li><a href="#item-agent-dev-1">datasette-charts 0.4a0 发布，提升插件扩展性并新增教程网站</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-agent-dev-2">Simon Willison 论代码驱动的 AI 插图优于专用图像模型</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-3">datasette-charts-pie 0.1a0 插件发布</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-4">MCP 协议深度解析：从核心架构到 Agent 工具接入实战 - CSDN</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>独立游戏</strong></p>
+<ol>
+  <li><a href="#item-indie-games-1">200+游戏杀进上海！2026 星图游戏嘉年华 12 月 18 日开幕</a> ⭐️ 8.0/10</li>
+</ol>
+
+<p><strong>可爱老鼠</strong></p>
+<ol>
+  <li><a href="#item-cute-mice-1">三只宠物鼠的紫色小窝探险记</a> ⭐️ 5.0/10</li>
+  <li><a href="#item-cute-mice-2">松露的小胡子真是萌翻了！</a> ⭐️ 5.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-agent-开发">AI Agent 开发</h2>
+
+<p><a id="item-agent-dev-1"></a></p>
+<h3 id="datasette-charts-04a0-发布提升插件扩展性并新增教程网站-️-8010"><a href="https://simonwillison.net/2026/Nov/27/datasette-charts/">datasette-charts 0.4a0 发布，提升插件扩展性并新增教程网站</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Nov/27/datasette-charts/" target="_blank" rel="noopener noreferrer">
+<img src="https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp" alt="datasette-charts 0.4a0 发布，提升插件扩展性并新增教程网站：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>datasette-charts 0.4a0 版本改进了插件钩子设计，解决了之前的设计摩擦，提升了图表插件的扩展性和开发体验。作者还推出了专门的网站（https://charts.datasette.io/），提供插件开发教程和交互式演示画廊，方便开发者学习和复用核心图表及注释功能。这些更新基于实际生产经验，旨在优化开发者使用感受，增强可视化工具生态的实用性。</p>
+
+<p>rss · Simon Willison · 11月27日 23:57</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#plugin development</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#opensource</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-2"></a></p>
+<h3 id="simon-willison-论代码驱动的-ai-插图优于专用图像模型-️-7010"><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Simon Willison 论代码驱动的 AI 插图优于专用图像模型</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener noreferrer">
+<img src="https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp" alt="Simon Willison 论代码驱动的 AI 插图优于专用图像模型：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>Simon Willison 展示了 2026 年下半年先进大型语言模型（如 Gemini 4 Neon）在视觉推理和设计方面的提升，能够通过生成可编辑的 SVG 代码创建灵活且实用的 AI 插图。相比传统的位图图像生成模型，这种代码驱动的图像不仅支持直接编辑和多次迭代，还能保证元素的可控性和一致性，适用于海报设计、游戏资产和 UI 组件等多种场景。作者通过具体示例和生产经验，强调了代码生成图像在兼容性和可用性上的优势，尽管这更多是渐进式改进而非突破。</p>
+
+<p>rss · Simon Willison · 11月28日 17:45</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI illustration</code>, <code class="language-plaintext highlighter-rouge">#LLM</code>, <code class="language-plaintext highlighter-rouge">#SVG</code>, <code class="language-plaintext highlighter-rouge">#code-driven graphics</code>, <code class="language-plaintext highlighter-rouge">#production experience</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-3"></a></p>
+<h3 id="datasette-charts-pie-01a0-插件发布-️-7010"><a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">datasette-charts-pie 0.1a0 插件发布</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/" target="_blank" rel="noopener noreferrer">
+<img src="https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png" alt="datasette-charts-pie 0.1a0 插件发布：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>datasette-charts-pie 0.1a0 是一个为 Datasette 添加饼图、甜甜圈图、旭日图和玫瑰图的新插件。作者通过该插件展示了 Datasette 图表功能的扩展性，并提供了在线演示和源码。该版本为初始 alpha 版本，主要用于演示插件扩展能力，而非深入教程或重大创新。</p>
+
+<p>rss · Simon Willison · 11月28日 06:28</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#charts</code>, <code class="language-plaintext highlighter-rouge">#opensource</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-4"></a></p>
+<h3 id="mcp-协议深度解析从核心架构到-agent-工具接入实战---csdn-️-6010"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE82eUF3X2tSbXdVOFNwUEZHdmNqa1ViM240VzhmMDBQQUhCSV9zWVpLZS01OGJodG55a0R0a1ZZMWFrYVI2ckZjTVJRQWc3SVBYT2RvYjEtT011SG9CeFl3?oc=5">MCP 协议深度解析：从核心架构到 Agent 工具接入实战 - CSDN</a> ⭐️ 6.0/10</h3>
+
+<p>本文深入解析了 MCP 协议的核心架构及其在 Agent 工具接入中的应用方法，重点介绍了协议设计的技术细节和实际开发中的实现步骤。文章适用于需要理解 MCP 协议内部机制及进行 Agent 集成的开发者，提供了实战教程和技术深度分析，但未披露大规模生产环境的验证数据。</p>
+
+<p>rss · Agent 开发新闻 · 11月28日 19:52</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#协议解析</code>, <code class="language-plaintext highlighter-rouge">#架构设计</code>, <code class="language-plaintext highlighter-rouge">#Agent工具</code>, <code class="language-plaintext highlighter-rouge">#实战教程</code>, <code class="language-plaintext highlighter-rouge">#技术深度</code></p>
+
+<hr />
+
+<h2 id="独立游戏">独立游戏</h2>
+
+<p><a id="item-indie-games-1"></a></p>
+<h3 id="200游戏杀进上海2026-星图游戏嘉年华-12-月-18-日开幕-️-8010"><a href="https://www.yystv.cn/p/14683">200+游戏杀进上海！2026 星图游戏嘉年华 12 月 18 日开幕</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.yystv.cn/p/14683" target="_blank" rel="noopener noreferrer">
+<img src="https://alioss.yystv.cn/doc/14683/cbd29e4595eb1977a703fd077c2ae2a4.jpeg_mw680water" alt="200+游戏杀进上海！2026 星图游戏嘉年华 12 月 18 日开幕：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：2026 星图游戏嘉年华将于 12 月 18 日至 20 日在上海西岸国际会展中心举办，超过 200 款游戏齐聚一堂。开拓芯带来 15 款涵盖解谜、肉鸽、CRPG 等多样类型的创新作品，《鸡械绿洲》《全军出鸡》等亮点抢眼。游卡桌游携 6 款桌游亮相，官方授权《苏丹的游戏》桌游版现场签售。科普桌游展和新生代独立游戏也不容错过。参与主线任务还能赢取小米手机、PS5 等大奖，福利满满。这波展会要素拉满，宅友们的冬日聚会先看为敬(・∀・)</p>
+
+<p>rss · 游研社 · 11月28日 03:40</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#游戏嘉年华</code>, <code class="language-plaintext highlighter-rouge">#桌游</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#展会预告</code>, <code class="language-plaintext highlighter-rouge">#玩家福利</code></p>
+
+<hr />
+
+<h2 id="可爱老鼠">可爱老鼠</h2>
+
+<p><a id="item-cute-mice-1"></a></p>
+<h3 id="三只宠物鼠的紫色小窝探险记-️-5010"><a href="https://bsky.app/profile/ramblingratz.bsky.social/post/3n3fg5wsbu22i">三只宠物鼠的紫色小窝探险记</a> ⭐️ 5.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/ramblingratz.bsky.social/post/3n3fg5wsbu22i" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xmro6z6optjd5nljfzadieyq/bafkreiaajcgfzdwvrptjz5tbxnl7w7y75hncqvatvzo264vbpbr4oo3iuu" alt="三只宠物鼠的紫色小窝探险记：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>三只小可爱挤在紫色塑料小树干里，真是紧紧抱在一起的温暖模样，祝大家周六鼠乐，保持温馨和甜蜜，救命 (≧◡≦)</p>
+
+<p>bluesky · Bluesky · pet rats · 11月28日 19:17</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#snuggling</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#group</code></p>
+
+<hr />
+
+<p><a id="item-cute-mice-2"></a></p>
+<h3 id="松露的小胡子真是萌翻了-️-5010"><a href="https://bsky.app/profile/mwl.io/post/3n3f5cphw422i">松露的小胡子真是萌翻了！</a> ⭐️ 5.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/mwl.io/post/3n3f5cphw422i" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kycoixb2auymghmpm7i266i7/bafkreidet2rvmfc3bykdql5gbgvg7lircuaphcgx4liveoe7m52ro5a234" alt="松露的小胡子真是萌翻了！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，松露的胡须短得像小小的胡子一样，简直萌得姨姨心都要化啦！它还从吊篮里伸出小爪子来碰碰镜头，慢点伸手没人抢，姨姨都想抱回家亲亲了呢 (´,,•ω•,,)♡ 救命，这么可爱的小宝贝，姨姨要被萌化啦！</p>
+
+<p>bluesky · Bluesky · #petrats · 11月28日 16:39</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rat</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#whiskers</code>, <code class="language-plaintext highlighter-rouge">#lighthearted</code>, <code class="language-plaintext highlighter-rouge">#daily life</code></p>
+
+<hr />
+
+<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 32 条内容中筛选出 7 条重要资讯。]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-11-28 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/11/28/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-28 (ZH)" /><published>2026-11-28T00:00:00+09:00</published><updated>2026-11-28T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/11/28/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/11/28/summary-zh.html"><![CDATA[<blockquote>
   <p>从 38 条内容中筛选出 6 条重要资讯。</p>
 </blockquote>
 
@@ -1241,158 +1399,4 @@
 
 <hr />
 
-<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 31 条内容中筛选出 7 条重要资讯。]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-11-19 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/11/19/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-19 (ZH)" /><published>2026-11-19T00:00:00+09:00</published><updated>2026-11-19T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/11/19/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/11/19/summary-zh.html"><![CDATA[<blockquote>
-  <p>从 35 条内容中筛选出 8 条重要资讯。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Agent 开发</strong></p>
-<ol>
-  <li><a href="#item-agent-dev-1">datasette-arrows 0.1a0 插件支持 Apache Arrow 流式导出</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-agent-dev-2">引用 Daniel Stenberg 关于 curl 的 Rust 重写</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-agent-dev-3">Agent 开发避坑指南：从概念到落地的四大现实问题 - CSDN</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>独立游戏</strong></p>
-<ol>
-  <li><a href="#item-indie-games-1">终末地杀进 Google Play 双料大奖，鹰角逆周期重度大作念愿成真！</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-indie-games-2">Unity 豪掷 5 万美元扶持独立开发，零抽成零版权！</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-indie-games-3">星图游戏嘉年华志愿者招募开启！补贴到手，游戏文化爱好者必看</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-indie-games-4">ShackStream 独立游戏专场杀进！Tanuki: Pon’s Summer 要素拉满</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>可爱老鼠</strong></p>
-<ol>
-  <li><a href="#item-cute-mice-1">吊床里的小纠结：窝着还是抢吃的？</a> ⭐️ 8.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-agent-开发">AI Agent 开发</h2>
-
-<p><a id="item-agent-dev-1"></a></p>
-<h3 id="datasette-arrows-01a0-插件支持-apache-arrow-流式导出-️-7010"><a href="https://simonwillison.net/2026/Nov/18/datasette-arrows/">datasette-arrows 0.1a0 插件支持 Apache Arrow 流式导出</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Nov/18/datasette-arrows/" target="_blank" rel="noopener noreferrer">
-<img src="https://static.simonwillison.net/static/2026/arrow-export-dialog.webp" alt="datasette-arrows 0.1a0 插件支持 Apache Arrow 流式导出：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>datasette-arrows 0.1a0 是一个为 Datasette 添加 Apache Arrow 流式导出支持的插件，利用 Datasette 1.0a43 版本新增的插件流式导出功能。该插件允许用户以 Apache Arrow IPC 流格式导出大规模数据，避免一次性加载全部数据到内存，提升导出效率。安装插件后，导出对话框新增 Arrow 选项，支持 DuckDB、pandas、Polars 等工具的兼容使用。作者提供了清晰的示例和截图，方便开发者参考和集成。该功能适用于需要高效处理和导出大数据集的场景。</p>
-
-<p>rss · Simon Willison · 11月18日 17:09</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#apache arrow</code>, <code class="language-plaintext highlighter-rouge">#streaming export</code>, <code class="language-plaintext highlighter-rouge">#data export</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-2"></a></p>
-<h3 id="引用-daniel-stenberg-关于-curl-的-rust-重写-️-7010"><a href="https://simonwillison.net/2026/Nov/18/daniel-stenberg/">引用 Daniel Stenberg 关于 curl 的 Rust 重写</a> ⭐️ 7.0/10</h3>
-
-<p>Daniel Stenberg 反思了自动化将 curl 的 185,000 行 C 代码转换为 340,000 行 Rust 代码的过程，同时指出在这三周内 curl 项目通过手动合并超过 300 次提交，修复了 200 多个漏洞和安全问题。作者强调这些自动化重写尚未涵盖的实际 bug 修复和安全补丁的重要性，质疑自动化克隆能否跟上持续的手动改进。该内容适用于关注代码迁移、安全性和维护的开发者。</p>
-
-<p>rss · Simon Willison · 11月18日 15:58</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#curl</code>, <code class="language-plaintext highlighter-rouge">#rust</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#code-migration</code>, <code class="language-plaintext highlighter-rouge">#bugfixes</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-3"></a></p>
-<h3 id="agent-开发避坑指南从概念到落地的四大现实问题---csdn-️-6010"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE43V1N4alNjZDR3QzQycWJvY2wtRnVKVlhVVkRpVDhoQWlERGNDZkgtYUZWQWNGZTRXS25DNFZQbjZpNnAwSHU5bFVJSy1qdWk2clRFaFVJUWx3UVhqUmlXXw?oc=5">Agent 开发避坑指南：从概念到落地的四大现实问题 - CSDN</a> ⭐️ 6.0/10</h3>
-
-<p>本文针对 Agent 开发过程中遇到的四大现实问题，提供了从概念设计到实际落地的实用解决方案。文章重点突出开发中的常见坑点及其应对策略，适用于软件工程师在 Agent 系统实现阶段参考。作者通过总结经验，帮助开发者避免常见误区，提高项目成功率。</p>
-
-<p>rss · Agent 开发新闻 · 11月18日 22:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Agent Development</code>, <code class="language-plaintext highlighter-rouge">#Practical Guide</code>, <code class="language-plaintext highlighter-rouge">#Software Engineering</code>, <code class="language-plaintext highlighter-rouge">#Implementation Challenges</code></p>
-
-<hr />
-
-<h2 id="独立游戏">独立游戏</h2>
-
-<p><a id="item-indie-games-1"></a></p>
-<h3 id="终末地杀进-google-play-双料大奖鹰角逆周期重度大作念愿成真-️-8010"><a href="https://www.yystv.cn/p/14645">终末地杀进 Google Play 双料大奖，鹰角逆周期重度大作念愿成真！</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.yystv.cn/p/14645" target="_blank" rel="noopener noreferrer">
-<img src="https://alioss.yystv.cn/doc/14645/9caf201bb69fece347bfbbede458946b.png_mw680water" alt="终末地杀进 Google Play 双料大奖，鹰角逆周期重度大作念愿成真！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：《明日方舟：终末地》凭借独特工业美学和重度玩法，在 2026 年全球游戏市场逆势突围，斩获 Google Play 年度最佳游戏及最佳剧情游戏双料大奖。游戏自 1 月全球公测以来，凭借四人即时战斗、自动化工业产线和立体箱庭关卡设计，赢得了欧美市场的认可。鹰角团队通过持续优化降低门槛，提升玩家体验，成功打破轻度游戏泛滥的市场格局。这波逆潮流的重度作品，既有硬核质感又不失东方韵味，属实有点东西，已经开始蹲了(・∀・)。</p>
-
-<p>rss · 游研社 · 11月18日 16:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#游戏奖项</code>, <code class="language-plaintext highlighter-rouge">#国产游戏</code>, <code class="language-plaintext highlighter-rouge">#重度游戏</code>, <code class="language-plaintext highlighter-rouge">#游戏设计</code>, <code class="language-plaintext highlighter-rouge">#行业分析</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-2"></a></p>
-<h3 id="unity-豪掷-5-万美元扶持独立开发零抽成零版权-️-7010"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQc0FCeUZ0dHplWVg4d3h4MUxFTWhSejFQaGJjWFpaX0t6dTVFc014akZzaU1vTVROZ0JIY0hNVGoxM0ZDYXZkZkI2c0wzQk5fX1RzNGNmMFcwa01fdmllZE85Y3llOGFoNUpKV0stam5TQnljbE9ueWstak0tZ29Fa1JnY0hOUmRjMzlURmo1MFVmeEQtcGlMeDlfUmJaSWZnM0VKcQ?oc=5">Unity 豪掷 5 万美元扶持独立开发，零抽成零版权！</a> ⭐️ 7.0/10</h3>
-
-<p>本报讯：Unity 宣布向独立游戏开发者发放 5 万美元资助，且不要求分成或知识产权归属。重点来了，这波支持力度属实有点东西，极大减轻了小团队的资金压力。更劲爆的是，这种纯粹的扶持模式在业界并不多见。小编只能说，独立游戏的春天似乎又近了一步，已经开始蹲了(・∀・)。</p>
-
-<p>rss · 独立游戏发现 · 11月18日 13:04</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#indie games</code>, <code class="language-plaintext highlighter-rouge">#developer funding</code>, <code class="language-plaintext highlighter-rouge">#Unity</code>, <code class="language-plaintext highlighter-rouge">#game development</code>, <code class="language-plaintext highlighter-rouge">#industry news</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-3"></a></p>
-<h3 id="星图游戏嘉年华志愿者招募开启补贴到手游戏文化爱好者必看-️-6010"><a href="https://www.yystv.cn/p/14646">星图游戏嘉年华志愿者招募开启！补贴到手，游戏文化爱好者必看</a> ⭐️ 6.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.yystv.cn/p/14646" target="_blank" rel="noopener noreferrer">
-<img src="https://alioss.yystv.cn/doc/14646/2c731605e592b761717f3b2166a89e63.png_mw680water" alt="星图游戏嘉年华志愿者招募开启！补贴到手，游戏文化爱好者必看：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：中国音数协游戏博物馆将于 12 月 18 日至 20 日在上海徐汇西岸国际会展中心举办“星图游戏嘉年华”，现面向社会公开招募志愿者。工作内容涵盖现场秩序维护、展台协助及物料整理，提供 20 元/小时补贴和午餐。报名对象为热爱游戏文化、具备良好沟通与责任心的在校学生及社会人士。此次活动不仅能近距离接触丰富的游戏历史藏品，还能积累宝贵的文博服务经验。小编只能说，这波志愿者福利属实有点东西，喜欢游戏又想体验展会幕后的小伙伴，已经开始蹲了(・∀・)</p>
-
-<p>rss · 游研社 · 11月18日 16:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#志愿者招募</code>, <code class="language-plaintext highlighter-rouge">#游戏文化</code>, <code class="language-plaintext highlighter-rouge">#活动信息</code>, <code class="language-plaintext highlighter-rouge">#游戏博物馆</code>, <code class="language-plaintext highlighter-rouge">#公共服务</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-4"></a></p>
-<h3 id="shackstream-独立游戏专场杀进tanuki-pons-summer-要素拉满-️-5010"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNc01ESm56b3Y1aUlGVTNZQ1p6dnkxaFJUWm85dElvWm40dnE0LVowOUV0aDAzbGlucGc5aHRGOTQzLTZCTGR2Y0hfdHk0SUdval9TVzE5SkZYcXNaU3Z0b2s2SVpIRTRLajlxc3llX3RONWtKSEcySnpCWlYzMTBfMjN1UkFZSlYtajFZaVhkcFd3cTJydVhDVnVaT01ZQQ?oc=5">ShackStream 独立游戏专场杀进！Tanuki: Pon’s Summer 要素拉满</a> ⭐️ 5.0/10</h3>
-
-<p>本报讯：ShackStream 最新一期 Indie-licious（第 221 集）重点介绍了独立游戏《Tanuki: Pon’s Summer》。这款游戏以其独特的夏日氛围和萌系狸猫角色吸引了不少目光。虽然内容不多，但已经让玩家们对这款作品充满期待。小编只能说，这波独立游戏推荐属实有点东西，先看为敬，已经开始蹲了(・∀・)。</p>
-
-<p>rss · 独立游戏发现 · 11月18日 20:30</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#indie game</code>, <code class="language-plaintext highlighter-rouge">#game episode</code>, <code class="language-plaintext highlighter-rouge">#ShackStream</code>, <code class="language-plaintext highlighter-rouge">#Tanuki Pon’s Summer</code>, <code class="language-plaintext highlighter-rouge">#game discovery</code></p>
-
-<hr />
-
-<h2 id="可爱老鼠">可爱老鼠</h2>
-
-<p><a id="item-cute-mice-1"></a></p>
-<h3 id="吊床里的小纠结窝着还是抢吃的-️-8010"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n2mb5zxy322u">吊床里的小纠结：窝着还是抢吃的？</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n2mb5zxy322u" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2n53blk7odw5d3fijy7fcbk/bafkreihnz7qshdjz2pxxdqoyzf5nb2mgjmlef5ddmqrsfurupayxh3mdy4" alt="吊床里的小纠结：窝着还是抢吃的？：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>哎哟喂，我家的小宝贝们真是太可爱啦！Toffee 和 Esk 两个小吃货头都伸进了汤杯里舔着燕麦，Spike 却还在吊床里伸出小手，手都悬空了呢，姨姨看着都心疼，慢点吃没人抢嘛，别急别急，姨姨的心都要化啦 (っ˘ω˘ς ) 救命，这画面太萌了！</p>
-
-<p>bluesky · Bluesky · #petrats · 11月18日 19:11</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#treats</code>, <code class="language-plaintext highlighter-rouge">#hammock</code></p>
-
-<hr />
-
-<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 35 条内容中筛选出 8 条重要资讯。]]></summary></entry></feed>
+<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 31 条内容中筛选出 7 条重要资讯。]]></summary></entry></feed>
