@@ -1,4 +1,161 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://finoo0oo0oo.github.io/Horizon-web/feed.xml" rel="self" type="application/atom+xml" /><link href="https://finoo0oo0oo.github.io/Horizon-web/" rel="alternate" type="text/html" hreflang="zh-CN" /><updated>2026-12-01T21:23:02+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/feed.xml</id><title type="html">Fino 的晨间地平线</title><subtitle>AI Agent 开发 · 独立游戏 · 本季日本动画 · 可爱老鼠</subtitle><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-01 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/01/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-01 (ZH)" /><published>2026-12-01T00:00:00+09:00</published><updated>2026-12-01T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/01/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/12/01/summary-zh.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://finoo0oo0oo.github.io/Horizon-web/feed.xml" rel="self" type="application/atom+xml" /><link href="https://finoo0oo0oo.github.io/Horizon-web/" rel="alternate" type="text/html" hreflang="zh-CN" /><updated>2026-12-03T03:26:13+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/feed.xml</id><title type="html">Fino 的晨间地平线</title><subtitle>AI Agent 开发 · 独立游戏 · 本季日本动画 · 可爱老鼠</subtitle><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-03 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/03/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-03 (ZH)" /><published>2026-12-03T00:00:00+09:00</published><updated>2026-12-03T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/03/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/12/03/summary-zh.html"><![CDATA[<blockquote>
+  <p>从 58 条内容中筛选出 8 条重要资讯。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Agent 开发</strong></p>
+<ol>
+  <li><a href="#item-agent-dev-1">openai/openai-agents-python 发布 v1.0.0-alpha.3</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-agent-dev-2">Datasette 1.0a46 大型 CSV 导入功能</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-agent-dev-3">ty 1.0：Astral 推出的高性能 Python 类型检查器</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-agent-dev-4">AT Protocol：Spaces 公测版现已上线</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>独立游戏</strong></p>
+<ol>
+  <li><a href="#item-indie-games-1">Steam 大奖 10 周年杀进！《空洞骑士：丝之歌》DLC 定档 12 月</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-indie-games-2">悬疑冒险《流光罪影：KILLUMINATE》定档 2027 秋季，双视角要素拉满</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-indie-games-3">类魂动作新作《牵念星芒》杀进未来废墟战场！</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>可爱老鼠</strong></p>
+<ol>
+  <li><a href="#item-cute-mice-1">麻糬和奇普的温柔小打闹</a> ⭐️ 7.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-agent-开发">AI Agent 开发</h2>
+
+<p><a id="item-agent-dev-1"></a></p>
+<h3 id="openaiopenai-agents-python-发布-v100-alpha3-️-8010"><a href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3">openai/openai-agents-python 发布 v1.0.0-alpha.3</a> ⭐️ 8.0/10</h3>
+
+<p>openai-agents-python v1.0.0-alpha.3 版本引入了基于 Codex 的 Python 代理循环，支持多平台预编译轮子包，并提供了详细的安装说明、迁移指南和实用示例，方便开发者构建和运行 OpenAI 代理。该版本改进了工具调用响应、对话压缩和跨工作节点恢复功能，且统一使用 openai_agents 命名空间，提升了兼容性和工作流效率。适用于 Python 3.10 至 3.14 的 64 位环境，支持 Linux x86-64、ARM64、macOS Apple Silicon 和 Windows x64 平台。用户可通过示例代码快速启动代理，且提供了从旧版本迁移的具体步骤和注意事项。</p>
+
+<p>github · markstuart-oai · 12月2日 08:37</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#SDK</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#OpenAI Agents</code>, <code class="language-plaintext highlighter-rouge">#Codex</code>, <code class="language-plaintext highlighter-rouge">#Migration</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-2"></a></p>
+<h3 id="datasette-10a46-大型-csv-导入功能-️-8010"><a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">Datasette 1.0a46 大型 CSV 导入功能</a> ⭐️ 8.0/10</h3>
+
+<p>Simon Willison 在其开源项目 Datasette 1.0a46 版本中新增了大型 CSV 导入功能，支持通过浏览器流式上传和批量 API 插入任意大小的 CSV 或 TSV 文件。该功能通过视频教程演示了导入 26,000 行 iNaturalist 观测数据的过程，并展示了数据分析的分面功能及表格列选择和排序的新界面。这一特性极大提升了 Datasette 在处理大规模数据导入时的效率和用户体验。</p>
+
+<p>rss · Simon Willison · 12月1日 23:59</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Datasette</code>, <code class="language-plaintext highlighter-rouge">#CSV import</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#open source</code>, <code class="language-plaintext highlighter-rouge">#data analysis</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-3"></a></p>
+<h3 id="ty-10astral-推出的高性能-python-类型检查器-️-8010"><a href="https://simonwillison.net/2026/Dec/1/ty/">ty 1.0：Astral 推出的高性能 Python 类型检查器</a> ⭐️ 8.0/10</h3>
+
+<p>Astral 发布了 ty 1.0，这是一个针对 Python 的快速类型检查器，显著提升了速度和内存效率。OpenAI 已将 ty 作为默认且广泛部署的类型检查工具，内部迁移后实现了中位数 24 倍的速度提升和 73%的峰值内存使用减少。ty 支持 Django 框架，需配合 django-types 包使用，现已推荐用于生产环境。</p>
+
+<p>rss · Simon Willison · 12月1日 21:53</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#python</code>, <code class="language-plaintext highlighter-rouge">#type-checking</code>, <code class="language-plaintext highlighter-rouge">#performance</code>, <code class="language-plaintext highlighter-rouge">#django</code>, <code class="language-plaintext highlighter-rouge">#production</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-4"></a></p>
+<h3 id="at-protocolspaces-公测版现已上线-️-7010"><a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">AT Protocol：Spaces 公测版现已上线</a> ⭐️ 7.0/10</h3>
+
+<p>AT Protocol 推出了名为“Spaces”的新功能，支持在个人数据服务器（PDS）上实现私密及选择性共享数据，突破了此前所有发布内容均公开的限制。Spaces 允许开发者构建能够让用户与特定群体共享数据的应用，适用于从个人日记到大型社区的多种场景。该功能更侧重于平台能力的扩展，为去中心化社交网络的开发提供了新的可能性。</p>
+
+<p>rss · Simon Willison · 12月1日 20:48</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AT Protocol</code>, <code class="language-plaintext highlighter-rouge">#Bluesky</code>, <code class="language-plaintext highlighter-rouge">#decentralized social network</code>, <code class="language-plaintext highlighter-rouge">#private data sharing</code>, <code class="language-plaintext highlighter-rouge">#platform feature</code></p>
+
+<hr />
+
+<h2 id="独立游戏">独立游戏</h2>
+
+<p><a id="item-indie-games-1"></a></p>
+<h3 id="steam-大奖-10-周年杀进空洞骑士丝之歌dlc-定档-12-月-️-8010"><a href="https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-163/">Steam 大奖 10 周年杀进！《空洞骑士：丝之歌》DLC 定档 12 月</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-163/" target="_blank" rel="noopener noreferrer">
+<img src="https://hivebak.indienova.com/farm/article/headpic/2026/11/head-5479Oa-banner_vol163.jpg" alt="Steam 大奖 10 周年杀进！《空洞骑士：丝之歌》DLC 定档 12 月：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：2026 年 Steam 大奖提名阶段已开启，庆祝 10 周年特别增设“名作堂”奖项，玩家可参与投票。2027 年科隆游戏展开幕夜将移师更大朗盛体育馆，规模翻倍。Steam 上线“无 AI 游戏节”，数十款纯人类创作独立游戏亮相，致敬创意与匠心。知名独立工作室 Gravity Well 因资金告急暂停运营，首作开发中断。英国 Game Republic 2026 奖项公布，《瑞尔：扭曲世界与动荡时代》获北部最佳游戏。备受期待的《空洞骑士：丝之歌》首个免费大型 DLC《悲恸之海》定于 12 月 11 日上线，新增钓鱼玩法。Playtonic 宣布《尤卡莱莉与无妄巢穴：终极版》缺席 Xbox 平台，技术难题成绊脚石。新游方面，《No Asteroids》与《SHRED A BILLION》合作增量游戏热度不减，硬核潜艇模拟《潜渊症》迎来免费更新。独立游戏圈这波动态属实有点东西，宅友们先看为敬(・∀・)</p>
+
+<p>rss · indienova · 12月2日 06:00</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#indie games</code>, <code class="language-plaintext highlighter-rouge">#industry news</code>, <code class="language-plaintext highlighter-rouge">#Steam Awards</code>, <code class="language-plaintext highlighter-rouge">#game events</code>, <code class="language-plaintext highlighter-rouge">#DLC announcement</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-2"></a></p>
+<h3 id="悬疑冒险流光罪影killuminate定档-2027-秋季双视角要素拉满-️-7010"><a href="https://www.gcores.com/articles/222971">悬疑冒险《流光罪影：KILLUMINATE》定档 2027 秋季，双视角要素拉满</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/222971" target="_blank" rel="noopener noreferrer">
+<img src="https://image.gcores.com/77b4ec3e07dc092d002182732886c019-560-344.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="悬疑冒险《流光罪影：KILLUMINATE》定档 2027 秋季，双视角要素拉满：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：《流光罪影：KILLUMINATE》由 NOVECT 打造，宣布将于 2027 年秋季登陆 PS5、Switch 和 Steam 全球同步发售。游戏采用“侦探篇”与“罪人篇”双视角叙事，玩家既是现场清理者也能从罪人角度追查真相。官方已公开序章预告、角色介绍及声优阵容，Steam 愿望单现已开放。现代东京背景下的悬疑冒险，剧情和角色设定属实有点东西，期待这波推理体验能带来新鲜感(・∀・)</p>
+
+<p>rss · 机核 · 12月2日 01:00</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#悬疑冒险</code>, <code class="language-plaintext highlighter-rouge">#新作发布</code>, <code class="language-plaintext highlighter-rouge">#角色介绍</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#发售预告</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-3"></a></p>
+<h3 id="类魂动作新作牵念星芒杀进未来废墟战场-️-7010"><a href="https://www.gcores.com/articles/222974">类魂动作新作《牵念星芒》杀进未来废墟战场！</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/222974" target="_blank" rel="noopener noreferrer">
+<img src="https://image.gcores.com/ff23c3eb66afda8ee14d9d825b523b3a-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="类魂动作新作《牵念星芒》杀进未来废墟战场！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：FURYU 在 INDIE Live Expo 正式公布了类魂动作游戏《牵念星芒 ASTERCORD》，设定在未来因战争崩坏的世界。玩家操控枪械高手亚斯塔与近战战士玛莉诺，二人融合切换战斗风格，击退幽魔。游戏核心是玛莉诺人格逐渐消逝的悲壮故事，战斗与离别交织，情感要素拉满。Steam 版《恸哭幽光》也同步开启促销联动。先看为敬，这波类魂动作不仅要素丰富，还带点催泪味，喜欢硬核又想感受人性挣扎的玩家值得关注(・ω・)ノ</p>
+
+<p>rss · 机核 · 12月2日 00:45</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#类魂动作</code>, <code class="language-plaintext highlighter-rouge">#新作公布</code>, <code class="language-plaintext highlighter-rouge">#剧情介绍</code>, <code class="language-plaintext highlighter-rouge">#角色设定</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code></p>
+
+<hr />
+
+<h2 id="可爱老鼠">可爱老鼠</h2>
+
+<p><a id="item-cute-mice-1"></a></p>
+<h3 id="麻糬和奇普的温柔小打闹-️-7010"><a href="https://bsky.app/profile/cycloserine.bsky.social/post/3n3pcayx3dk2y">麻糬和奇普的温柔小打闹</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/cycloserine.bsky.social/post/3n3pcayx3dk2y" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ricpsxrpiyg45sncbraaimds/bafkreifgpmjoghu65lppqrkixp6zkzgrq73q4hssrduk35oipx6xpjoxfe" alt="麻糬和奇普的温柔小打闹：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/cycloserine.bsky.social/post/3n3pcayx3dk2y" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ricpsxrpiyg45sncbraaimds/bafkreidoplmowdv5pw6zpzipp75q7gjlntqqndvfiqleuuihqir32yao4e" alt="麻糬和奇普的温柔小打闹：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，我的小宝贝麻糬和奇普被抓到正在温柔地“打闹”呢！麻糬刚刚帮奇普梳理脸上的毛，奇普躺着把小爪子都举起来了，俩小家伙眼睛都眯成一条线，姨姨的心都要化啦，慢点玩没人抢，救命呀！(っ˘ω˘ς )</p>
+
+<p>bluesky · Bluesky · #petrats · 12月2日 17:34</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute moment</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#grooming</code>, <code class="language-plaintext highlighter-rouge">#playful</code></p>
+
+<hr />
+
+<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 58 条内容中筛选出 8 条重要资讯。]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-01 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/01/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-01 (ZH)" /><published>2026-12-01T00:00:00+09:00</published><updated>2026-12-01T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/01/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/12/01/summary-zh.html"><![CDATA[<blockquote>
   <p>从 47 条内容中筛选出 7 条重要资讯。</p>
 </blockquote>
 
@@ -1206,96 +1363,4 @@
 
 <hr />
 
-<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 26 条内容中筛选出 3 条重要资讯。]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-11-22 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/11/22/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-22 (ZH)" /><published>2026-11-22T00:00:00+09:00</published><updated>2026-11-22T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/11/22/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/11/22/summary-zh.html"><![CDATA[<blockquote>
-  <p>从 29 条内容中筛选出 4 条重要资讯。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>独立游戏</strong></p>
-<ol>
-  <li><a href="#item-indie-games-1">《卷尺人》杀进 Steam！从 Game Jam 原型到 4 小时解谜大作</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-indie-games-2">独立游戏抢先体验攻略：从玩法打磨到完美收官，成功要素拉满！</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-indie-games-3">G-STAR 2026 独立游戏展现奇思妙想，画中藏玄机？</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>可爱老鼠</strong></p>
-<ol>
-  <li><a href="#item-cute-mice-1">小松露的突然探头大作战</a> ⭐️ 5.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="独立游戏">独立游戏</h2>
-
-<p><a id="item-indie-games-1"></a></p>
-<h3 id="卷尺人杀进-steam从-game-jam-原型到-4-小时解谜大作-️-8010"><a href="https://indienova.com/indie-game-development/tape-man-devlog/">《卷尺人》杀进 Steam！从 Game Jam 原型到 4 小时解谜大作</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://indienova.com/indie-game-development/tape-man-devlog/" target="_blank" rel="noopener noreferrer">
-<img src="https://hivebak.indienova.com/farm/article/headpic/2026/11/head-6211w6-1.png" alt="《卷尺人》杀进 Steam！从 Game Jam 原型到 4 小时解谜大作：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：《卷尺人》（Tape Man）这款独立解谜游戏历经一年半迭代，终于在 Steam 上线。它起源于 GMTK 2024 Game Jam 的两天原型，核心玩法是用卷尺测量房间边界，卷尺既是平台又是障碍。开发者 RoyRosta 受《闰月之年》《Öoo》等作品启发，逐步丰富机制，如卷尺数量限制、跨屏谜题和实体障碍。美术风格定为轻松可爱的纸张涂鸦，关卡设计注重玩家直觉发现。测试中甚至采纳了玩家的非预期解法，增添趣味。小编只能说，这波从 Jam 到正式版的进化，属实有点东西，喜欢解谜的朋友先看为敬(・∀・)</p>
-
-<p>rss · indienova · 11月21日 06:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#indie game development</code>, <code class="language-plaintext highlighter-rouge">#game design</code>, <code class="language-plaintext highlighter-rouge">#iteration process</code>, <code class="language-plaintext highlighter-rouge">#developer diary</code>, <code class="language-plaintext highlighter-rouge">#puzzle game</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-2"></a></p>
-<h3 id="独立游戏抢先体验攻略从玩法打磨到完美收官成功要素拉满-️-8010"><a href="https://indienova.com/indie-game-news/how-to-successfully-take-your-game-into-early-access/">独立游戏抢先体验攻略：从玩法打磨到完美收官，成功要素拉满！</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://indienova.com/indie-game-news/how-to-successfully-take-your-game-into-early-access/" target="_blank" rel="noopener noreferrer">
-<img src="https://hivebak.indienova.com/farm/article/headpic/2026/11/head-1312Lz-banner.jpg" alt="独立游戏抢先体验攻略：从玩法打磨到完美收官，成功要素拉满！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：独立游戏抢先体验（Early Access）已成开发者重要策略，能边开发边盈利，还能实时收集玩家反馈。文章强调，抢先体验适合玩法重复、可持续更新的游戏类型，如 Roguelike 和多人在线游戏，线性叙事游戏则不适合。开启抢先体验时，游戏核心玩法应已接近 1.0 版本水准，且需制定合理更新计划，保持玩家热度。结束阶段要以重大内容更新或完善版本收官，避免因承诺落空或资金枯竭导致口碑崩盘。小编只能说，这波抢先体验的科学打法，属实有点东西，独立开发者值得细细品味(・∀・)</p>
-
-<p>rss · indienova · 11月21日 00:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#抢先体验</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#开发策略</code>, <code class="language-plaintext highlighter-rouge">#运营规划</code>, <code class="language-plaintext highlighter-rouge">#案例分析</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-3"></a></p>
-<h3 id="g-star-2026-独立游戏展现奇思妙想画中藏玄机-️-5010"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFY05pM2dqanVkRnJrUU1IYUw4VEotemNzb1FydmV2cjJBNGl6SWdrcUU1WHhwaFh5cXBZdGV3V1h6VFZlbFlJLXh3MU83a1JZalhsNjNkMkE?oc=5">G-STAR 2026 独立游戏展现奇思妙想，画中藏玄机？</a> ⭐️ 5.0/10</h3>
-
-<p>本报讯：在 2026 年 G-STAR 展会上，众多独立游戏以其丰富的想象力吸引了玩家目光。展区内不乏画面奇特、玩法新颖的作品，仿佛每一幅画作都藏着不为人知的秘密。重点来了，这波独立游戏不仅玩法多样，还让人感受到创作者的独特脑洞，属实有点东西。先看为敬，期待更多惊喜！(・∀・)</p>
-
-<p>rss · 独立游戏发现 · 11月21日 05:29</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#indie games</code>, <code class="language-plaintext highlighter-rouge">#G-STAR 2026</code>, <code class="language-plaintext highlighter-rouge">#imagination</code>, <code class="language-plaintext highlighter-rouge">#game showcase</code></p>
-
-<hr />
-
-<h2 id="可爱老鼠">可爱老鼠</h2>
-
-<p><a id="item-cute-mice-1"></a></p>
-<h3 id="小松露的突然探头大作战-️-5010"><a href="https://bsky.app/profile/mwl.io/post/3n2tgh53j2c27">小松露的突然探头大作战</a> ⭐️ 5.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/mwl.io/post/3n2tgh53j2c27" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kycoixb2auymghmpm7i266i7/bafkreickoudxd2lejm4vtetrxg6spfdasky3hf3fvlmfdmf5bapmvvtm2i" alt="小松露的突然探头大作战：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>哎哟喂，我的小宝贝松露竟然突然从笼子里探出头来，像是在偷偷巡视世界呢！姨姨的心都要化啦，这么机灵的小家伙，慢点探头没人抢，救命呀！(っ˘ω˘ς )</p>
-
-<p>bluesky · Bluesky · #petrats · 11月21日 15:34</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rat</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#cage</code>, <code class="language-plaintext highlighter-rouge">#peeking</code></p>
-
-<hr />
-
-<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 29 条内容中筛选出 4 条重要资讯。]]></summary></entry></feed>
+<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 26 条内容中筛选出 3 条重要资讯。]]></summary></entry></feed>
