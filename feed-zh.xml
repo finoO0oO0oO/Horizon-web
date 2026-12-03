@@ -3,9 +3,180 @@
   <title>Fino 的晨间地平线 - 中文摘要</title>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/feed-zh.xml" rel="self"/>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/"/>
-  <updated>2026-12-03T03:37:04+09:00</updated>
+  <updated>2026-12-04T07:16:23+09:00</updated>
   <id>https://finoo0oo0oo.github.io/Horizon-web/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-04 (ZH)</title>
+    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/04/summary-zh.html"/>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/04/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>从 64 条内容中筛选出 8 条重要资讯。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Agent 开发</strong></p>
+<ol>
+  <li><a href="#item-agent-dev-1">Datasette Charts：Datasette Advent 第二天</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-2">引用 Matthew Prince 关于后量子密码学的呼吁</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-agent-dev-3">手搓 ASP.NET Core MCP 服务：从零实现模型上下文协议 - CSDN</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>独立游戏</strong></p>
+<ol>
+  <li><a href="#item-indie-games-1">高校游戏脑洞杀进 2026 星图游戏嘉年华，未来之星要素拉满！</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-indie-games-2">布鲁诺·拉图尔视觉化理论杀进科学与游戏界！</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-indie-games-3">《咒物酱：桌面诅咒宝宝》杀进 Steam，90 年代复古放置要素拉满</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>可爱老鼠</strong></p>
+<ol>
+  <li><a href="#item-cute-mice-1">小宝贝 Quercy 探险早餐盒</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-cute-mice-2">回家后的可爱小访客</a> ⭐️ 7.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-agent-开发">AI Agent 开发</h2>
+
+<p><a id="item-agent-dev-1"></a></p>
+<h3 id="datasette-chartsdatasette-advent-第二天-️-7010"><a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">Datasette Charts：Datasette Advent 第二天</a> ⭐️ 7.0/10</h3>
+
+<p>Datasette Charts 是一个为 Datasette 开发的新插件，能够根据数据形态自动推荐合适的图表类型。作者通过视频演示，展示了如何利用该插件对 iNaturalist 的棕鹈鹕观测数据进行多种图表（地图、折线图、柱状图、日历热图和箱线图）探索，体现了该插件在数据可视化和数据探索中的实用价值。</p>
+
+<p>rss · Simon Willison · 12月2日 23:59</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#data-exploration</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-2"></a></p>
+<h3 id="引用-matthew-prince-关于后量子密码学的呼吁-️-6010"><a href="https://simonwillison.net/2026/Dec/3/matthew-prince/">引用 Matthew Prince 关于后量子密码学的呼吁</a> ⭐️ 6.0/10</h3>
+
+<p>Cloudflare 首席执行官 Matthew Prince 强调了向后量子密码学标准过渡的紧迫性，这一观点源自亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文等科技巨头联合声明。该声明呼吁加快加密系统的升级以应对未来安全挑战，但未提供具体的技术实现细节或操作指南，限制了其实用性。</p>
+
+<p>rss · Simon Willison · 12月3日 05:06</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#encryption</code>, <code class="language-plaintext highlighter-rouge">#post-quantum cryptography</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#ai-security-research</code>, <code class="language-plaintext highlighter-rouge">#cloudflare</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-3"></a></p>
+<h3 id="手搓-aspnet-core-mcp-服务从零实现模型上下文协议---csdn-️-6010"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE52V0E5VkRPM19XUE83NFBRb3dGSUZWWlJpUmsxMXF3TEJnOG44N05zNjE4NlVTOHpuVWRwa0lLTDI1Y0Vac2xXLTRlSEFEaDd2QkNkSERqRnBNa2c2bVdJ?oc=5">手搓 ASP.NET Core MCP 服务：从零实现模型上下文协议 - CSDN</a> ⭐️ 6.0/10</h3>
+
+<p>该文章详细介绍了如何从零开始使用 ASP.NET Core 手动实现模型上下文协议（MCP）服务，重点讲解了协议的设计与实现方法。文章适合希望深入理解 MCP 协议并在实际项目中应用的开发者，提供了实用的代码示例和开发思路，但未涉及突破性创新或广泛兼容性讨论。</p>
+
+<p>rss · Agent 开发新闻 · 12月3日 07:27</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ASP.NET Core</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#practical implementation</code>, <code class="language-plaintext highlighter-rouge">#model context protocol</code></p>
+
+<hr />
+
+<h2 id="独立游戏">独立游戏</h2>
+
+<p><a id="item-indie-games-1"></a></p>
+<h3 id="高校游戏脑洞杀进-2026-星图游戏嘉年华未来之星要素拉满-️-8010"><a href="https://www.yystv.cn/p/14699">高校游戏脑洞杀进 2026 星图游戏嘉年华，未来之星要素拉满！</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.yystv.cn/p/14699" target="_blank" rel="noopener noreferrer">
+<img src="https://alioss.yystv.cn/doc/14699/cbd29e4595eb1977a703fd077c2ae2a4.jpeg_mw680water" alt="高校游戏脑洞杀进 2026 星图游戏嘉年华，未来之星要素拉满！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：2026 星图游戏嘉年华将于 12 月 18 日至 20 日在上海西岸国际会展中心举办，重磅展出多所顶尖高校和 Hit Academy 学生原创游戏。清华、北影、交大等名校带来解谜、肉鸽、视觉小说等多样作品，开拓芯支持的 15 款投资项目也涵盖策略、动作、模拟等多类型。重点来了，这波高校创作站和新锐力量齐聚，未来游戏圈新星的脑洞和实力属实有点东西，先看为敬(・∀・)</p>
+
+<p>rss · 游研社 · 12月3日 05:10</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#高校游戏作品</code>, <code class="language-plaintext highlighter-rouge">#游戏嘉年华</code>, <code class="language-plaintext highlighter-rouge">#学生原创</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#游戏创新</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-2"></a></p>
+<h3 id="布鲁诺拉图尔视觉化理论杀进科学与游戏界-️-8010"><a href="https://indienova.com/indie-game-news/sunset-sway-bruno-latour-visualisation-and-cognition-drawing-things-together/">布鲁诺·拉图尔视觉化理论杀进科学与游戏界！</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://indienova.com/indie-game-news/sunset-sway-bruno-latour-visualisation-and-cognition-drawing-things-together/" target="_blank" rel="noopener noreferrer">
+<img src="https://hivebak.indienova.com/farm/article/headpic/2026/12/head-9007P8-bruno-latour-visualisation-and-cognition-drawing-things-together.jpg" alt="布鲁诺·拉图尔视觉化理论杀进科学与游戏界！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：布鲁诺·拉图尔的经典论文《视觉化与认知：把事物画在一起》系统梳理了铭文（信息固定媒介）在科学知识形成中的核心作用，强调视觉化不仅是简单复制，而是带有展示性和说服性的再表达。文章还探讨了游戏作为新兴界面媒介的潜力，如何在数字时代延续并创新科学与文化的视觉化传统。重点来了，拉图尔的理论为理解科学与游戏的交汇提供了跨学科的桥梁，也让我们重新审视游戏不仅是娱乐，更是思想与认知的活跃场域(・∀・)。</p>
+
+<p>rss · indienova · 12月3日 06:00</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#布鲁诺·拉图尔</code>, <code class="language-plaintext highlighter-rouge">#视觉化</code>, <code class="language-plaintext highlighter-rouge">#认知</code>, <code class="language-plaintext highlighter-rouge">#科学史</code>, <code class="language-plaintext highlighter-rouge">#游戏研究</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-3"></a></p>
+<h3 id="咒物酱桌面诅咒宝宝杀进-steam90-年代复古放置要素拉满-️-7010"><a href="https://www.gcores.com/articles/223085">《咒物酱：桌面诅咒宝宝》杀进 Steam，90 年代复古放置要素拉满</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223085" target="_blank" rel="noopener noreferrer">
+<img src="https://image.gcores.com/554061a3020e130ea42663daf817fc79-1232-706.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="《咒物酱：桌面诅咒宝宝》杀进 Steam，90 年代复古放置要素拉满：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：日本独立工作室 C#4R4CT3R 公开了第二款游戏《咒物酱：桌面诅咒宝宝》，这是一款带有 90 年代复古风的放置游戏。玩家可以在桌面上布置诅咒宝宝的小屋，陪伴它们打盹、玩耍，甚至偶尔诅咒来访的客人。游戏已在 INDIE Live Expo 2026.12.1 首发预告，Steam 页面开放愿望单预约。小编只能说，这波既恐怖又可爱的桌面伴侣设定，属实有点东西，喜欢复古诡异风的朋友先看为敬(・∀・)</p>
+
+<p>rss · 机核 · 12月3日 07:44</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#新作发布</code>, <code class="language-plaintext highlighter-rouge">#放置游戏</code>, <code class="language-plaintext highlighter-rouge">#角色设计</code>, <code class="language-plaintext highlighter-rouge">#90年代复古</code></p>
+
+<hr />
+
+<h2 id="可爱老鼠">可爱老鼠</h2>
+
+<p><a id="item-cute-mice-1"></a></p>
+<h3 id="小宝贝-quercy-探险早餐盒-️-7010"><a href="https://bsky.app/profile/mwl.io/post/3n3roa3vzac2r">小宝贝 Quercy 探险早餐盒</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/mwl.io/post/3n3roa3vzac2r" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kycoixb2auymghmpm7i266i7/bafkreigxdzuztbzm3zz3zmm6x7udvxzp4wlbxn6xpctcgbx4c4jgue466q" alt="小宝贝 Quercy 探险早餐盒：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，我家 Quercy 小宝贝从它的“午睡盒子”里探出头来，认真调查这只“拇指怪兽”今早在忙啥呢！Fermi 乖乖当后援，Truffle 则优雅地坐观其变，姨姨的心都要化啦，这么有秩序的小团队，慢点探险没人抢，救命呀！(っ˘ω˘ς )</p>
+
+<p>bluesky · Bluesky · #petrats · 12月3日 16:14</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#playful</code>, <code class="language-plaintext highlighter-rouge">#three rats</code></p>
+
+<hr />
+
+<p><a id="item-cute-mice-2"></a></p>
+<h3 id="回家后的可爱小访客-️-7010"><a href="https://bsky.app/profile/izabellaphillips.bsky.social/post/3n3pvscxbgk2i">回家后的可爱小访客</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/izabellaphillips.bsky.social/post/3n3pvscxbgk2i" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sht7x7ky4v3uvvdtr6sxwv24/bafkreicra5migtcpfthqgajwfrlloyn4d44nosnnmgnndrjw53nkwphfz4" alt="回家后的可爱小访客：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>两只黑白相间的小母鼠在蓝白色的便携箱里好奇地向镜头打招呼，刚回家就这么乖巧，真是让人心都化了，救命 (｡♥‿♥｡)</p>
+
+<p>bluesky · Bluesky · #petrats · 12月2日 23:24</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#carrier</code>, <code class="language-plaintext highlighter-rouge">#animals</code></p>
+
+<hr />
+
+<!-- horizon-media:1 -->
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-03 (ZH)</title>
@@ -863,201 +1034,6 @@
 <p>bluesky · Bluesky · #petrats · 11月26日 14:13</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#snuggling</code>, <code class="language-plaintext highlighter-rouge">#cozy</code>, <code class="language-plaintext highlighter-rouge">#hanging basket</code>, <code class="language-plaintext highlighter-rouge">#family</code></p>
-
-<hr />
-
-<!-- horizon-media:1 -->
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-11-26 (ZH)</title>
-    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/11/26/summary-zh.html"/>
-    <updated>2026-11-26T00:00:00+09:00</updated>
-    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/11/26/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>从 34 条内容中筛选出 8 条重要资讯。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Agent 开发</strong></p>
-<ol>
-  <li><a href="#item-agent-dev-1">AFK Coding 实战：用 git worktree、Docker 与 TypeScript 构建 AI Agent 安全执行链</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>独立游戏</strong></p>
-<ol>
-  <li><a href="#item-indie-games-1">《追逐末日之光》杀进末日像素风，独立制作人 JINO 深聊告别与希望</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-indie-games-2">游戏制作人大师课杀进北京上海，博德之门、守望先锋主创齐聚现场！</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-indie-games-3">奥秘之家百万销量爆款后转型 3D 多人冒险，项目周期缩短至一年半</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-indie-games-4">NOVA Vol.162：G-STAR 独立游戏爆棚，AI 争议持续发酵！</a> ⭐️ 8.0/10</li>
-</ol>
-
-<p><strong>本季日本动画</strong></p>
-<ol>
-  <li><a href="#item-seasonal-anime-1">《要画就要来真的》杀进秋季动画阵容，主视觉+主题曲齐亮相！</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>可爱老鼠</strong></p>
-<ol>
-  <li><a href="#item-cute-mice-1">三只小老鼠探头探脑</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-cute-mice-2">三只小宝贝探头探脑的秘密基地</a> ⭐️ 5.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-agent-开发">AI Agent 开发</h2>
-
-<p><a id="item-agent-dev-1"></a></p>
-<h3 id="afk-coding-实战用-git-worktreedocker-与-typescript-构建-ai-agent-安全执行链-️-7010"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0TlpjYkw3MlFSVkNfakd2SzFpRkY3SmZUNmNBdlA2S1E4UGdKbHRXRHRYNWxHZnVpcHJCc0hlbWs4VGtERFNJOGdaeWJLdzMzZ0xLNHF0QlVVQ1ZmM09YdA?oc=5">AFK Coding 实战：用 git worktree、Docker 与 TypeScript 构建 AI Agent 安全执行链</a> ⭐️ 7.0/10</h3>
-
-<p>本文介绍了如何结合 git worktree、Docker 和 TypeScript 技术，构建一个安全的 AI Agent 执行链。文章提供了实战指导，重点解决了 AI Agent 执行过程中的安全隔离和环境管理问题，适用于需要多环境并行开发和安全执行的 AI 项目。文中包含具体的实现方法和代码示例，帮助开发者理解和应用该方案。</p>
-
-<p>rss · Agent 开发新闻 · 11月25日 02:15</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Docker</code>, <code class="language-plaintext highlighter-rouge">#TypeScript</code>, <code class="language-plaintext highlighter-rouge">#git worktree</code>, <code class="language-plaintext highlighter-rouge">#Tutorial</code></p>
-
-<hr />
-
-<h2 id="独立游戏">独立游戏</h2>
-
-<p><a id="item-indie-games-1"></a></p>
-<h3 id="追逐末日之光杀进末日像素风独立制作人-jino-深聊告别与希望-️-8010"><a href="https://www.gcores.com/articles/222765">《追逐末日之光》杀进末日像素风，独立制作人 JINO 深聊告别与希望</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/222765" target="_blank" rel="noopener noreferrer">
-<img src="https://image.gcores.com/3248d4dfb692fd4f5a9b536cece3165b-1438-810.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="《追逐末日之光》杀进末日像素风，独立制作人 JINO 深聊告别与希望：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：《追逐末日之光》（GOODBYE SEOUL）由韩国独立开发者 JINO 历时五年独立打造，讲述小行星撞击地球前六个月，女高中生罗妍在末日首尔的冒险故事。游戏采用 2.5D 像素风，融合环境解谜与平台跳跃，聚焦人物情感与社会变迁。JINO 从 3D 转向 2.5D 风格，力求在有限资源下呈现细腻氛围，故事围绕“宇宙避难计划”展开，探讨希望与逃避。制作人坦言这是一次告别旧世界的创作尝试，也是一场关于成长与选择的心灵旅程。先看为敬，这波末日题材属实有点东西(・∀・)</p>
-
-<p>rss · 机核 · 11月25日 11:28</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#indie game</code>, <code class="language-plaintext highlighter-rouge">#developer interview</code>, <code class="language-plaintext highlighter-rouge">#narrative design</code>, <code class="language-plaintext highlighter-rouge">#pixel art</code>, <code class="language-plaintext highlighter-rouge">#apocalyptic story</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-2"></a></p>
-<h3 id="游戏制作人大师课杀进北京上海博德之门守望先锋主创齐聚现场-️-8010"><a href="https://www.gcores.com/articles/222775">游戏制作人大师课杀进北京上海，博德之门、守望先锋主创齐聚现场！</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/222775" target="_blank" rel="noopener noreferrer">
-<img src="https://image.gcores.com/25e0c162fdd42500b9d5d29cd8be31aa-1920-1401.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="游戏制作人大师课杀进北京上海，博德之门、守望先锋主创齐聚现场！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：知乎游戏携手 BGM 游戏展，于 2026 年 12 月 4 日北京和 12 月 6 日上海举办「游戏制作人大师课」线下活动。詹姆斯·奥伦（《博德之门 1&amp;2》）、马切伊·苏莱茨基（《这是我的战争》）、杰夫·卡普兰（《守望先锋》）等殿堂级制作人亲临现场或线上连麦，分享游戏设计与行业洞见。活动涵盖主题演讲、圆桌对谈，深度探讨创意火花与工业化挑战。北京场免费报名，上海场购票入场，现场还有限量签名海报福利。小编只能说，这波大师课属实有点东西，游戏魂满满，值得每个游戏爱好者和开发者先看为敬(・∀・)</p>
-
-<p>rss · 机核 · 11月25日 09:51</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#游戏制作</code>, <code class="language-plaintext highlighter-rouge">#线下活动</code>, <code class="language-plaintext highlighter-rouge">#游戏设计</code>, <code class="language-plaintext highlighter-rouge">#行业访谈</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-3"></a></p>
-<h3 id="奥秘之家百万销量爆款后转型-3d-多人冒险项目周期缩短至一年半-️-8010"><a href="http://www.chuapp.com/article/291788.html">奥秘之家百万销量爆款后转型 3D 多人冒险，项目周期缩短至一年半</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="http://www.chuapp.com/article/291788.html" target="_blank" rel="noopener noreferrer">
-<img src="http://img.chuapp.com/wp-content/Picture/2026-11-24/3656b0547bc28a2e.jpg?imageView2/2/w/700" alt="奥秘之家百万销量爆款后转型 3D 多人冒险，项目周期缩短至一年半：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：奥秘之家在国风解谜游戏《山河旅探》斩获百万销量后，团队规模缩减至 30 人，开启短周期、多样化开发新模式。新作《潜梦者》锁定 3D 多人合作冒险，预计明年 7 月上线，开发周期控制在一年半内。团队推行“每人都是产品经理”的创新工作流，强调效率与创意自由。此前他们还推出肉鸽麻将游戏《我在地府打麻将》，销量超 40 万套。奥秘之家从 2D 转 3D，技术升级明显，尝试打破单一标签，探索更广泛的游戏类型。小编只能说，这波转型属实有点东西，期待他们的梦境冒险能带来新鲜感(・∀・)</p>
-
-<p>rss · 触乐 · 11月25日 16:30</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#团队管理</code>, <code class="language-plaintext highlighter-rouge">#游戏开发流程</code>, <code class="language-plaintext highlighter-rouge">#产品创新</code>, <code class="language-plaintext highlighter-rouge">#国风游戏</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-4"></a></p>
-<h3 id="nova-vol162g-star-独立游戏爆棚ai-争议持续发酵-️-8010"><a href="https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-162/">NOVA Vol.162：G-STAR 独立游戏爆棚，AI 争议持续发酵！</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-162/" target="_blank" rel="noopener noreferrer">
-<img src="https://hivebak.indienova.com/farm/article/headpic/2026/11/head-0886IU-banner_vol162.jpg" alt="NOVA Vol.162：G-STAR 独立游戏爆棚，AI 争议持续发酵！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：2026 年 11 月第三周，NOVA 海外独立游戏见闻 Vol.162 带来满满干货！G-STAR 游戏展独立游戏参展数创新高，109 组开发者齐聚釜山，冒险推理、合作射击、节奏游戏要素拉满。GDC 报告显示 40%开发者已用生成式 AI，但 55%持负面看法，行业裁员压力山大。Epic AI MegaJam 中零 AI 作品《LSD:FIH》意外登顶 itch.io 人气榜，属实有点东西。Amanita Design 新作《喇叭之城》斩获 DevGAMM 大奖，视觉艺术炸裂。SteamDB 上线模组标签页和返佣链接，玩家福利升级。欧洲六大游戏工会联合抵制生成式 AI，呼吁行业守护纯粹创作。Unity 推出 5 万美元无回收资助，助力独立团队冲刺发售。先看为敬，这波独立游戏圈的风向标，宅友们值得关注(・∀・)</p>
-
-<p>rss · indienova · 11月25日 06:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#indie games</code>, <code class="language-plaintext highlighter-rouge">#industry report</code>, <code class="language-plaintext highlighter-rouge">#game awards</code>, <code class="language-plaintext highlighter-rouge">#AI in game development</code>, <code class="language-plaintext highlighter-rouge">#game events</code></p>
-
-<hr />
-
-<h2 id="本季日本动画">本季日本动画</h2>
-
-<p><a id="item-seasonal-anime-1"></a></p>
-<h3 id="要画就要来真的杀进秋季动画阵容主视觉主题曲齐亮相-️-5010"><a href="https://gnn.gamer.com.tw/detail.php?sn=315560">《要画就要来真的》杀进秋季动画阵容，主视觉+主题曲齐亮相！</a> ⭐️ 5.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<div class="hz-video" data-youtube-id="95LE9JQNpRI">
-<button class="hz-video-play" type="button" aria-label="播放来源视频：《要画就要来真的》杀进秋季动画阵容，主视觉+主题曲齐亮相！">
-<img src="https://i.ytimg.com/vi/95LE9JQNpRI/hqdefault.jpg" alt="《要画就要来真的》杀进秋季动画阵容，主视觉+主题曲齐亮相！：来源视频封面" loading="lazy" decoding="async" />
-<span class="hz-play-icon" aria-hidden="true">▶</span><span class="hz-play-label">播放视频</span></button></div>
-<p class="hz-media-credit"><a href="https://www.youtube.com/watch?v=95LE9JQNpRI" target="_blank" rel="noopener noreferrer">在 YouTube 打开原视频 ↗</a></p>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：《要画就要来真的》电视动画正式公开了主视觉图、宣传 PV 和主题曲信息，确认正在热播中。更劲爆的是，声优羊宫妃那也加入配音阵容，为作品添彩。故事围绕热爱二次元、梦想成为漫画家的上原同学展开，宅味十足的恋爱喜剧要素拉满。先看为敬，这波秋季动画阵容属实有点东西(・∀・)</p>
-
-<p>rss · 巴哈姆特 GNN 官方中文资讯 · 11月25日 09:49</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#动画宣传</code>, <code class="language-plaintext highlighter-rouge">#主题曲</code>, <code class="language-plaintext highlighter-rouge">#声优</code>, <code class="language-plaintext highlighter-rouge">#官方资讯</code>, <code class="language-plaintext highlighter-rouge">#秋季动画</code></p>
-
-<hr />
-
-<h2 id="可爱老鼠">可爱老鼠</h2>
-
-<p><a id="item-cute-mice-1"></a></p>
-<h3 id="三只小老鼠探头探脑-️-7010"><a href="https://bsky.app/profile/mwl.io/post/3n35d4ted5k2a">三只小老鼠探头探脑</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/mwl.io/post/3n35d4ted5k2a" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kycoixb2auymghmpm7i266i7/bafkreihrcwllwgnd7fg5nwsewvgldfeyt46mg5nkr2rnwiztdyobgb6jue" alt="三只小老鼠探头探脑：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>三只可爱的小宠鼠从岩石威士忌盒子的小洞里探出头来，好奇又萌萌哒，真是让人忍不住想抱抱它们呢，救命 (≧◡≦)</p>
-
-<p>bluesky · Bluesky · #petrats · 11月25日 14:02</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#multiple rats</code>, <code class="language-plaintext highlighter-rouge">#peek</code></p>
-
-<hr />
-
-<p><a id="item-cute-mice-2"></a></p>
-<h3 id="三只小宝贝探头探脑的秘密基地-️-5010"><a href="https://io.mwl.io/@mwl/117677442919094195">三只小宝贝探头探脑的秘密基地</a> ⭐️ 5.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://io.mwl.io/@mwl/117677442919094195" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.hosted.spacebear.ee/sb-53d788bcd8441bb97cfb7a64f2552521/media_attachments/files/117/677/440/086/421/341/original/a40fbedd2367a8a9.jpg" alt="三只小宝贝探头探脑的秘密基地：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>哎哟喂，我家的三只小宝贝竟然一起从岩石威士忌盒子的小洞里探出头来，简直是团结的小探险家呀！姨姨看着你们这小脑袋挤在一起，心都要化啦，慢点探头，没人抢着看呢，救命，这画面太萌了！(っ˘ω˘ς )</p>
-
-<p>rss · Mastodon · #petrats · 11月25日 14:01</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#photo</code>, <code class="language-plaintext highlighter-rouge">#lighthearted</code></p>
 
 <hr />
 
