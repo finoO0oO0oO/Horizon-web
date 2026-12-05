@@ -3,9 +3,200 @@
   <title>Fino 的晨间地平线 - 中文摘要</title>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/feed-zh.xml" rel="self"/>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/"/>
-  <updated>2026-12-04T20:42:19+09:00</updated>
+  <updated>2026-12-05T10:12:32+09:00</updated>
   <id>https://finoo0oo0oo.github.io/Horizon-web/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-05 (ZH)</title>
+    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/05/summary-zh.html"/>
+    <updated>2026-12-05T00:00:00+09:00</updated>
+    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/05/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>从 71 条内容中筛选出 9 条重要资讯。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Agent 开发</strong></p>
+<ol>
+  <li><a href="#item-agent-dev-1">openai/openai-agents-python 发布 v1.0.0-alpha.4</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-agent-dev-2">使用 Datasette Lite 在 WebAssembly 中运行 Datasette</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-agent-dev-3">Talk Python：Python 3.15 发布，支持使用 Python 3.11</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-agent-dev-4">Simon Willison 2026 年 11 月赞助者专属通讯</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>独立游戏</strong></p>
+<ol>
+  <li><a href="#item-indie-games-1">Cygames 新品牌首作《崩落之国》杀进轻量动作冒险，操作手感怪怪的却很带感</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-indie-games-2">独立卡牌 Roguelike《千幻牌》Steam 抢先测试开启！</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-indie-games-3">机核发行杀进 2026 BGM 上海站 独立游戏试玩要素拉满</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>可爱老鼠</strong></p>
+<ol>
+  <li><a href="#item-cute-mice-1">宠物鼠的温暖拥抱</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-cute-mice-2">幸福的宠物鼠周末时光</a> ⭐️ 5.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-agent-开发">AI Agent 开发</h2>
+
+<p><a id="item-agent-dev-1"></a></p>
+<h3 id="openaiopenai-agents-python-发布-v100-alpha4-️-8010"><a href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4">openai/openai-agents-python 发布 v1.0.0-alpha.4</a> ⭐️ 8.0/10</h3>
+
+<p>OpenAI 发布了 openai-agents-python v1.0.0-alpha.4 版本，增强了代理指令处理，支持使用自定义指令替代默认 Codex 基础提示，并新增了对最终答案的 JSON Schema 验证。该版本支持多代理通信，允许连接 MCP 服务器和调用其他代理作为工具，同时实现了会话检查点存储（基于 Redis）和离线测试功能。升级路径包括替换已弃用的 Runner 调用和统一 SQLite 会话数据库的工作者。官方提供了详细的安装说明和示例代码，方便开发者快速集成和使用。作为 alpha 版本，主要面向熟悉该生态的用户。</p>
+
+<p>github · markstuart-oai · 12月4日 03:46</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#openai-agents</code>, <code class="language-plaintext highlighter-rouge">#python-sdk</code>, <code class="language-plaintext highlighter-rouge">#agent-framework</code>, <code class="language-plaintext highlighter-rouge">#json-schema-validation</code>, <code class="language-plaintext highlighter-rouge">#multi-agent-communication</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-2"></a></p>
+<h3 id="使用-datasette-lite-在-webassembly-中运行-datasette-️-8010"><a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">使用 Datasette Lite 在 WebAssembly 中运行 Datasette</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Dec/4/datasette-lite/" target="_blank" rel="noopener noreferrer">
+<img src="https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg" alt="使用 Datasette Lite 在 WebAssembly 中运行 Datasette：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>Datasette Lite 利用 WebAssembly 和 Pyodide 技术，实现了在浏览器中完全运行 Datasette Python Web 应用。该项目通过实际数据（如 2019 年松鼠普查数据）进行演示，并提供了详尽的文档，方便开发者在客户端进行数据探索和分析。</p>
+
+<p>rss · Simon Willison · 12月4日 23:34</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#webassembly</code>, <code class="language-plaintext highlighter-rouge">#pyodide</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-3"></a></p>
+<h3 id="talk-pythonpython-315-发布支持使用-python-311-️-6010"><a href="https://simonwillison.net/2026/Dec/4/talk-python/">Talk Python：Python 3.15 发布，支持使用 Python 3.11</a> ⭐️ 6.0/10</h3>
+
+<p>Simon Willison 在最新一期 Talk Python 播客中讨论了 Python 3.15 的发布及其使得可以开始使用 Python 3.11 的相关影响。他还介绍了相关工具如 Datasette Lite 和 Datasette Agent，并分享了实用资源链接。该播客提供了实用见解，但未深入技术细节或代码示例。</p>
+
+<p>rss · Simon Willison · 12月4日 23:54</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#python</code>, <code class="language-plaintext highlighter-rouge">#python-3.15</code>, <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#podcast</code>, <code class="language-plaintext highlighter-rouge">#python-3.11</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-4"></a></p>
+<h3 id="simon-willison-2026-年-11-月赞助者专属通讯-️-6010"><a href="https://simonwillison.net/2026/Dec/4/november/">Simon Willison 2026 年 11 月赞助者专属通讯</a> ⭐️ 6.0/10</h3>
+
+<p>Simon Willison 发布了 2026 年 11 月的赞助者专属通讯，分享了大型语言模型（LLM）的最新发展和工程影响。内容涵盖了 AIE Code Summit 上的 LLM 转折点、LLM 对 Lenny 播客的工程影响、Claude Fable 5.2 的使用体验、针对编码代理的外部沙箱技术，以及 Claude 协助解决黎曼假设的提及。此外，还介绍了 11 月的模型发布情况。通讯提供实用见解，但未包含详细教程或可复用代码。</p>
+
+<p>rss · Simon Willison · 12月4日 18:48</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#newsletter</code>, <code class="language-plaintext highlighter-rouge">#LLM</code>, <code class="language-plaintext highlighter-rouge">#engineering impact</code>, <code class="language-plaintext highlighter-rouge">#model releases</code>, <code class="language-plaintext highlighter-rouge">#practical insights</code></p>
+
+<hr />
+
+<h2 id="独立游戏">独立游戏</h2>
+
+<p><a id="item-indie-games-1"></a></p>
+<h3 id="cygames-新品牌首作崩落之国杀进轻量动作冒险操作手感怪怪的却很带感-️-8010"><a href="http://www.chuapp.com/article/291812.html">Cygames 新品牌首作《崩落之国》杀进轻量动作冒险，操作手感怪怪的却很带感</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="http://www.chuapp.com/article/291812.html" target="_blank" rel="noopener noreferrer">
+<img src="http://img.chuapp.com/wp-content/Picture/2026-12-04/5616b1224a8c3cf9.jpg?imageView2/2/w/700" alt="Cygames 新品牌首作《崩落之国》杀进轻量动作冒险，操作手感怪怪的却很带感：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：Cygames 成立十五周年之际，旗下新品牌 CygamesEdge 推出首作《崩落之国》，由不到 10 人的小团队历时一年半打造。游戏围绕“向下坠落”的核心玩法展开，制作人滨田修一郎透露，为了营造紧张感，特意调整了带有惯性的操作手感，刹车不灵敏，跳跃更考验技巧。美术采用水彩绘本风，剧情通过画面和留白传达，避免冗长对白。虽非传统大厂大作，但这波小而精的尝试属实有点东西，期待后续作品继续带来新鲜感(・∀・)</p>
+
+<p>rss · 触乐 · 12月4日 05:30</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#专访</code>, <code class="language-plaintext highlighter-rouge">#游戏设计</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#Cygames</code>, <code class="language-plaintext highlighter-rouge">#开发复盘</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-2"></a></p>
+<h3 id="独立卡牌-roguelike千幻牌steam-抢先测试开启-️-7010"><a href="https://www.gcores.com/articles/223167">独立卡牌 Roguelike《千幻牌》Steam 抢先测试开启！</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223167" target="_blank" rel="noopener noreferrer">
+<img src="https://image.gcores.com/f1efec0bfdd87f4555dbf97f52051868-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="独立卡牌 Roguelike《千幻牌》Steam 抢先测试开启！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：《千幻牌》这款由个人开发者初修五打造的独立卡牌 Roguelike 游戏，今日正式在 Steam 开启 Playtest。游戏特色在于千种幻牌自由构筑，玩家可选择战士或法师等多样职业，面对随机事件和不同敌人，每局体验都新鲜刺激。研发团队诚邀玩家反馈卡牌强度与玩法，持续优化内容。小编只能说，这波卡牌构筑要素拉满，喜欢策略和随机挑战的朋友先看为敬(・∀・)！</p>
+
+<p>rss · 机核 · 12月4日 10:15</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#roguelike</code>, <code class="language-plaintext highlighter-rouge">#card game</code>, <code class="language-plaintext highlighter-rouge">#indie game</code>, <code class="language-plaintext highlighter-rouge">#playtest</code>, <code class="language-plaintext highlighter-rouge">#Steam</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-3"></a></p>
+<h3 id="机核发行杀进-2026-bgm-上海站-独立游戏试玩要素拉满-️-7010"><a href="https://www.gcores.com/articles/223099">机核发行杀进 2026 BGM 上海站 独立游戏试玩要素拉满</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223099" target="_blank" rel="noopener noreferrer">
+<img src="https://image.gcores.com/53ca89bd2e3b261005fdf54e7c33f553-7851-4416.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="机核发行杀进 2026 BGM 上海站 独立游戏试玩要素拉满：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：机核发行确认参加 2026 年 12 月 5 日至 6 日举办的 BGM 上海站游戏展，携《爱与机器人维修技术》《恶魔召唤》《神力有限公司》三款独立游戏亮相 G 区独立游戏展区。三款游戏均已公开 Demo，现场可试玩最新版本，Steam 好评率高达 96%。展会地点位于虹桥品汇 B 栋 3 楼，玩家还能体验剧情冒险、肉鸽卡组构建和创新卡牌对战玩法。重点来了，这波独立游戏阵容属实有点东西，喜欢新鲜玩法的朋友不妨现场感受一下(・∀・)。</p>
+
+<p>rss · 机核 · 12月4日 10:00</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#游戏展会</code>, <code class="language-plaintext highlighter-rouge">#试玩体验</code>, <code class="language-plaintext highlighter-rouge">#机核发行</code>, <code class="language-plaintext highlighter-rouge">#BGM上海站</code></p>
+
+<hr />
+
+<h2 id="可爱老鼠">可爱老鼠</h2>
+
+<p><a id="item-cute-mice-1"></a></p>
+<h3 id="宠物鼠的温暖拥抱-️-8010"><a href="https://bsky.app/profile/izabellaphillips.bsky.social/post/3n3uypzyj7k27">宠物鼠的温暖拥抱</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/izabellaphillips.bsky.social/post/3n3uypzyj7k27" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sht7x7ky4v3uvvdtr6sxwv24/bafkreidxef4gae6q4tng63ptnjda3ssrlzybjkiq67csue4chvxdzd3vfi" alt="宠物鼠的温暖拥抱：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>看这只大棕色宠物鼠被女孩紧紧抱着，真是暖心又治愈，宠物之间的友谊真是让人感动，救命 (｡♥‿♥｡)</p>
+
+<p>bluesky · Bluesky · #petrats · 12月4日 23:59</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rat</code>, <code class="language-plaintext highlighter-rouge">#hug</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#friendship</code>, <code class="language-plaintext highlighter-rouge">#rodent</code></p>
+
+<hr />
+
+<p><a id="item-cute-mice-2"></a></p>
+<h3 id="幸福的宠物鼠周末时光-️-5010"><a href="https://bsky.app/profile/ramblingratz.bsky.social/post/3n3v46hchks2m">幸福的宠物鼠周末时光</a> ⭐️ 5.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/ramblingratz.bsky.social/post/3n3v46hchks2m" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xmro6z6optjd5nljfzadieyq/bafkreifjfcsxgtipdtw73hiefeev3y4naannsyzgfkvp6s37mhmgldr4te" alt="幸福的宠物鼠周末时光：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>两只大宠物鼠和两只小宠物鼠一起在吊床上享受温馨的时光，真是让人心都化了，救命 (≧◡≦)</p>
+
+<p>bluesky · Bluesky · pet rats · 12月5日 01:01</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#relaxing</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#rattery</code></p>
+
+<hr />
+
+<!-- horizon-media:1 -->
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-04 (ZH)</title>
@@ -891,149 +1082,6 @@
 <p>rss · Mastodon · #petrats · 11月27日 14:26</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rat</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#hammock</code>, <code class="language-plaintext highlighter-rouge">#relaxing</code>, <code class="language-plaintext highlighter-rouge">#daily life</code></p>
-
-<hr />
-
-<!-- horizon-media:1 -->
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-11-27 (ZH)</title>
-    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/11/27/summary-zh.html"/>
-    <updated>2026-11-27T00:00:00+09:00</updated>
-    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/11/27/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>从 39 条内容中筛选出 7 条重要资讯。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Agent 开发</strong></p>
-<ol>
-  <li><a href="#item-agent-dev-1">sqlite3_rsync：SQLite 数据库远程复制工具</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-agent-dev-2">引用 Scott Aaronson 关于复杂性理论的新视角</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-agent-dev-3">阿里开源 Spring AI Alibaba：Java 开发者构建 AI Agent 的实战指南</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-agent-dev-4">AI Agent 安全：恶意 llms.txt 导致任意代码执行及防御指南 - CSDN</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>独立游戏</strong></p>
-<ol>
-  <li><a href="#item-indie-games-1">《咒语旅团》土豆兄弟联动 DLC 杀进泥沼，免费内容要素拉满！</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>可爱老鼠</strong></p>
-<ol>
-  <li><a href="#item-cute-mice-1">白鼠小宝贝藏袖中，红眼睛闪闪惹人爱</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-cute-mice-2">三只小宝贝的摇篮时光</a> ⭐️ 7.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-agent-开发">AI Agent 开发</h2>
-
-<p><a id="item-agent-dev-1"></a></p>
-<h3 id="sqlite3_rsyncsqlite-数据库远程复制工具-️-7010"><a href="https://simonwillison.net/2026/Nov/26/sqlite3-rsync/">sqlite3_rsync：SQLite 数据库远程复制工具</a> ⭐️ 7.0/10</h3>
-
-<p>sqlite3_rsync 是 SQLite 官方提供的一个实验性工具，自 SQLite 3.47.0 版本（2024 年 10 月）起引入，并在 3.50.0 版本（2025 年 5 月）得到增强。该工具允许通过 SSH 连接远程复制数据库快照，无需先在本地创建完整副本，适合磁盘空间有限的环境。它采用类似 rsync 的协议，通过交换数据库页面的加密哈希值，仅传输差异数据，实现高效同步和远程备份。</p>
-
-<p>rss · Simon Willison · 11月26日 06:08</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#database backup</code>, <code class="language-plaintext highlighter-rouge">#remote synchronization</code>, <code class="language-plaintext highlighter-rouge">#sqlite3\_rsync</code>, <code class="language-plaintext highlighter-rouge">#tools</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-2"></a></p>
-<h3 id="引用-scott-aaronson-关于复杂性理论的新视角-️-6010"><a href="https://simonwillison.net/2026/Nov/25/scott-aaronson/">引用 Scott Aaronson 关于复杂性理论的新视角</a> ⭐️ 6.0/10</h3>
-
-<p>Scott Aaronson 用显微镜和望远镜的比喻形象地描述了复杂性理论和数学真理理解上的重大飞跃，强调这不仅是解决单一问题，而是开启了一个全新的数学真理领域。该观点提供了对理论进展的深刻洞察，但未涉及具体的开发实现或代码示例。</p>
-
-<p>rss · Simon Willison · 11月25日 23:26</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mathematics</code>, <code class="language-plaintext highlighter-rouge">#complexity theory</code>, <code class="language-plaintext highlighter-rouge">#theoretical insight</code>, <code class="language-plaintext highlighter-rouge">#ai</code>, <code class="language-plaintext highlighter-rouge">#generative-ai</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-3"></a></p>
-<h3 id="阿里开源-spring-ai-alibabajava-开发者构建-ai-agent-的实战指南-️-6010"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnWG5zSzdScm9IajJCV0pjSzExWHlPeWZkQ0dGSXp3QzctVnhuYmh1aUpWR1RCamJtbnJtQ3BkYVpoR0NlZTR1a2p0Qk1iLXItUS13V1dfYWxfeUZIcnJJ?oc=5">阿里开源 Spring AI Alibaba：Java 开发者构建 AI Agent 的实战指南</a> ⭐️ 6.0/10</h3>
-
-<p>阿里巴巴开源了 Spring AI Alibaba 项目，旨在为 Java 开发者提供构建 AI Agent 的实战指导。该项目基于 Spring 框架，方便 Java 开发者集成和开发智能代理应用，提升开发效率和应用智能化水平。文中主要介绍了项目的应用场景和基本实现方法，但未详细披露具体技术细节和性能数据。</p>
-
-<p>rss · Agent 开发新闻 · 11月26日 01:02</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Java</code>, <code class="language-plaintext highlighter-rouge">#AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Open Source</code>, <code class="language-plaintext highlighter-rouge">#Spring Framework</code>, <code class="language-plaintext highlighter-rouge">#Alibaba</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-4"></a></p>
-<h3 id="ai-agent-安全恶意-llmstxt-导致任意代码执行及防御指南---csdn-️-6010"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BS1VGdFExdldzZzY4TXJ3NF9Xd1oxQndnWjhJNmstQWFfT3ZObGoyWFNiT0pRNHlOaThXaF9mRkJ0eGJTSXlPdUNGZmZJOEZvOEJ6LUhGUTRwcm1Kc0dV?oc=5">AI Agent 安全：恶意 llms.txt 导致任意代码执行及防御指南 - CSDN</a> ⭐️ 6.0/10</h3>
-
-<p>该文章讨论了恶意大型语言模型文件（llms.txt）如何引发任意代码执行的安全风险，并提供了相应的防御策略。文章重点分析了攻击的实现方式及其对 AI Agent 安全的影响，旨在帮助开发者理解并防范此类威胁。由于内容细节有限，具体实现方法和实测效果尚不明确。</p>
-
-<p>rss · Agent 开发新闻 · 11月26日 01:51</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI Security</code>, <code class="language-plaintext highlighter-rouge">#LLM Vulnerabilities</code>, <code class="language-plaintext highlighter-rouge">#Code Execution</code>, <code class="language-plaintext highlighter-rouge">#Defense Guide</code>, <code class="language-plaintext highlighter-rouge">#CSDN</code></p>
-
-<hr />
-
-<h2 id="独立游戏">独立游戏</h2>
-
-<p><a id="item-indie-games-1"></a></p>
-<h3 id="咒语旅团土豆兄弟联动-dlc-杀进泥沼免费内容要素拉满-️-7010"><a href="https://www.gcores.com/articles/222783">《咒语旅团》土豆兄弟联动 DLC 杀进泥沼，免费内容要素拉满！</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/222783" target="_blank" rel="noopener noreferrer">
-<img src="https://image.gcores.com/8ddbbde8e1dad51de8b6daf1ba85da85-602-338.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="《咒语旅团》土豆兄弟联动 DLC 杀进泥沼，免费内容要素拉满！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：《咒语旅团》携手《土豆兄弟》推出免费联动 DLC，新增近战巫师斯帕德、两大特色咒语和五件遗物，拳拳到肉的战斗风格让人眼前一亮。与此同时，“沉沦泥沼”免费更新带来全新沼泽地图和感染怪物，挑战感十足。更劲爆的是，无尽模式“永恒之约”难度升级，还加入了可自选起始咒语的恩赐系统。小编只能说，这波联动和更新，既满足了土豆粉也让老玩家有了新理由组队开黑，属实有点东西(・∀・)</p>
-
-<p>rss · 机核 · 11月26日 01:15</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#游戏更新</code>, <code class="language-plaintext highlighter-rouge">#联动DLC</code>, <code class="language-plaintext highlighter-rouge">#免费内容</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#合作弹幕生存</code></p>
-
-<hr />
-
-<h2 id="可爱老鼠">可爱老鼠</h2>
-
-<p><a id="item-cute-mice-1"></a></p>
-<h3 id="白鼠小宝贝藏袖中红眼睛闪闪惹人爱-️-7010"><a href="https://mindly.social/@otterX/117680914227017605">白鼠小宝贝藏袖中，红眼睛闪闪惹人爱</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://mindly.social/@otterX/117680914227017605" target="_blank" rel="noopener noreferrer">
-<img src="https://a.mindlycdn.com/media_attachments/files/117/680/885/970/892/744/original/79fff1472b62995b.jpeg" alt="白鼠小宝贝藏袖中，红眼睛闪闪惹人爱：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>哎哟喂，我的小宝贝 Helena 居然从姨姨的摇粒绒袖子里探出头来，红宝石般的眼睛闪闪发光，连那点点暹罗色的浅棕印记都萌得姨姨心都要化啦！这小胡须在深蓝色绒布上简直是艺术品，姨姨看着镜子里的你，忍不住想说：慢点探头，没人抢你的位置呀！(っ˘ω˘ς )救命，这么可爱，姨姨要抱紧了！</p>
-
-<p>rss · Mastodon · #rats · 11月26日 04:44</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rat</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#whiskers</code>, <code class="language-plaintext highlighter-rouge">#mirror selfie</code></p>
-
-<hr />
-
-<p><a id="item-cute-mice-2"></a></p>
-<h3 id="三只小宝贝的摇篮时光-️-7010"><a href="https://bsky.app/profile/mwl.io/post/3n37uajeefs2d">三只小宝贝的摇篮时光</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/mwl.io/post/3n37uajeefs2d" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kycoixb2auymghmpm7i266i7/bafkreiey3lt435kvk4lhmmw5fzhf45z2yoeoxpsrabwh2e43ba44hsgd4y" alt="三只小宝贝的摇篮时光：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>哎哟喂，我家的三只小宝贝竟然挤在那个吊篮里团团坐，真是太暖心啦！姨姨看着你们紧紧相依，心都要化啦，慢点挤，别把小篮子撑坏了呀，姨姨的心都要被你们的亲亲抱抱融化了，救命～(っ˘ω˘ς )</p>
-
-<p>bluesky · Bluesky · #petrats · 11月26日 14:13</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#snuggling</code>, <code class="language-plaintext highlighter-rouge">#cozy</code>, <code class="language-plaintext highlighter-rouge">#hanging basket</code>, <code class="language-plaintext highlighter-rouge">#family</code></p>
 
 <hr />
 
