@@ -3,9 +3,148 @@
   <title>Fino 的晨间地平线 - 中文摘要</title>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/feed-zh.xml" rel="self"/>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/"/>
-  <updated>2026-12-07T13:43:07+09:00</updated>
+  <updated>2026-12-08T08:56:55+09:00</updated>
   <id>https://finoo0oo0oo.github.io/Horizon-web/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-08 (ZH)</title>
+    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/08/summary-zh.html"/>
+    <updated>2026-12-08T00:00:00+09:00</updated>
+    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/08/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>从 55 条内容中筛选出 6 条重要资讯。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Agent 开发</strong></p>
+<ol>
+  <li><a href="#item-agent-dev-1">OpenAI Agents SDK v1.0.0-alpha.5 发布</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-2">Cohere Transcribe 2 实时转录 Web 应用</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-3">LLM UI 的“气味”与规避方法</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>本季日本动画</strong></p>
+<ol>
+  <li><a href="#item-seasonal-anime-1">《侦探已经死了。》第 2 季第 10 话预告：君冢与希耶丝塔重逢，追问米娅复活经过</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>可爱老鼠</strong></p>
+<ol>
+  <li><a href="#item-cute-mice-1">Toffee 叔叔独挑大梁吃辅食</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-cute-mice-2">在皇后区车库、布鲁克林地铁站、还有另一只鼠肚子里遇见的三只鼠</a> ⭐️ 5.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-agent-开发">AI Agent 开发</h2>
+
+<p><a id="item-agent-dev-1"></a></p>
+<h3 id="openai-agents-sdk-v100-alpha5-发布-️-7010"><a href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5">OpenAI Agents SDK v1.0.0-alpha.5 发布</a> ⭐️ 7.0/10</h3>
+
+<p>OpenAI 发布 openai-agents-python v1.0.0-alpha.5，新增沙箱环境变量继承（inherit_env="all"）、Pydantic 类型化输出、子代理用量统计、guardrails、回合引导与会话压缩等 API 变更。发布说明给出从 alpha.4 升级的注意事项、各平台安装命令及历史导师示例代码，并提示运行示例会产生计费的 Responses API 请求。</p>
+
+<p>github · markstuart-oai · 12月7日 19:05</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#SDK 发布</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#API 变更</code>, <code class="language-plaintext highlighter-rouge">#沙箱环境变量</code>, <code class="language-plaintext highlighter-rouge">#安装与升级</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-2"></a></p>
+<h3 id="cohere-transcribe-2-实时转录-web-应用-️-7010"><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">Cohere Transcribe 2 实时转录 Web 应用</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/" target="_blank" rel="noopener noreferrer">
+<img src="https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp" alt="Cohere Transcribe 2 实时转录 Web 应用：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>Simon Willison 开源了本地 Web 应用 simonw/cohere-transcribe-ui，用于测试 Cohere 新发布的 Transcribe 2 系列语音转文字模型（完整版与 Nano 版，均为 Apache 2.0 许可）。应用支持上传音频、麦克风录音，以及作者最看重的实时转录模式：模型本身不直接支持实时转录，作者借助 Claude Opus 5.5 实现了通过检测音频中的短暂停顿、从起点处理到停顿处，并随音频增长反复重处理（上限 20 秒）的方案。作者称该方案效果良好，但界面偶尔会因后续音频揭示原判断有误而替换已显示的词（如“ocean”变为“oceonography”）。</p>
+
+<p>rss · Simon Willison · 12月7日 21:46</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#speech-to-text</code>, <code class="language-plaintext highlighter-rouge">#Cohere Transcribe 2</code>, <code class="language-plaintext highlighter-rouge">#开源项目</code>, <code class="language-plaintext highlighter-rouge">#实时转录</code>, <code class="language-plaintext highlighter-rouge">#Apache 2.0</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-3"></a></p>
+<h3 id="llm-ui-的气味与规避方法-️-6010"><a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">LLM UI 的“气味”与规避方法</a> ⭐️ 6.0/10</h3>
+
+<p>Simon Willison 介绍了 Taylor Finley 整理的一份 Gist，其中收录了 LLM 生成 UI 设计中可识别的“气味”（典型模式），例如全大写等宽小标题、卡片顶部彩色弧形边框、以及“所有文件均在浏览器本地处理”这类上下文泄漏文案。该 Gist 被设计为可直接粘贴给智能体执行审查，Willison 称自己在某个项目中试用后发现了尚未清理的问题。文中列举的模式主要来自作者个人观察与实验，属于经验性总结，而非系统性研究。</p>
+
+<p>rss · Simon Willison · 12月7日 05:33</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#LLM UI patterns</code>, <code class="language-plaintext highlighter-rouge">#design review checklist</code>, <code class="language-plaintext highlighter-rouge">#agent audit</code>, <code class="language-plaintext highlighter-rouge">#reusable Gist</code>, <code class="language-plaintext highlighter-rouge">#Claude</code></p>
+
+<hr />
+
+<h2 id="本季日本动画">本季日本动画</h2>
+
+<p><a id="item-seasonal-anime-1"></a></p>
+<h3 id="侦探已经死了第-2-季第-10-话预告君冢与希耶丝塔重逢追问米娅复活经过-️-7010"><a href="https://www.animesdata.com/news/8638">《侦探已经死了。》第 2 季第 10 话预告：君冢与希耶丝塔重逢，追问米娅复活经过</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.animesdata.com/news/8638" target="_blank" rel="noopener noreferrer">
+<img src="https://images.animesdata.com/news/2026/12/07/6b16842c09418.jpg" alt="《侦探已经死了。》第 2 季第 10 话预告：君冢与希耶丝塔重逢，追问米娅复活经过：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：《侦探已经死了。》第 2 季第 10 话定档 12 月 9 日播出，官方同步放出预告与先行剧照。重点来了：君冢与希耶丝塔迎来重逢，并向米娅追问她复活的经过。标题写着「侦探已经死了」，人却回来了，这波属实有点东西(・∀・)。</p>
+
+<p>rss · 动漫资料库·新番资讯（中文） · 12月7日 10:02</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#新番资讯</code>, <code class="language-plaintext highlighter-rouge">#第2季</code>, <code class="language-plaintext highlighter-rouge">#第10话预告</code>, <code class="language-plaintext highlighter-rouge">#剧情走向</code>, <code class="language-plaintext highlighter-rouge">#2026年秋季</code></p>
+
+<hr />
+
+<h2 id="可爱老鼠">可爱老鼠</h2>
+
+<p><a id="item-cute-mice-1"></a></p>
+<h3 id="toffee-叔叔独挑大梁吃辅食-️-8010"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n44juiqmdc2w">Toffee 叔叔独挑大梁吃辅食</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n44juiqmdc2w" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2n53blk7odw5d3fijy7fcbk/bafkreibitppsgxgjdav72pcirgn5adhokax3p72uaab2vsc6zaoax6xm7a" alt="Toffee 叔叔独挑大梁吃辅食：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，几只小幼鼠对着婴儿辅食左看右看就是不下嘴，可把姨姨急坏啦 (´,,•ω•,,)♡ 再看人家 Toffee 叔叔，棕白色的小身子从破旧的粉紫吊床里探出来，稳稳够到那盘橙色小灶——煮胡萝卜块配一坨火鸡红薯泥，吃得那叫一个认真。可怜的小宝贝只能自己把这份「重任」全包了，姨姨的心都要化啦，慢点吃没人抢！救命，这责任感也太可爱了吧！</p>
+
+<p>bluesky · Bluesky · #petrats · 12月7日 23:55</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#宠物大鼠</code>, <code class="language-plaintext highlighter-rouge">#日常趣事</code>, <code class="language-plaintext highlighter-rouge">#进食</code>, <code class="language-plaintext highlighter-rouge">#Toffee</code>, <code class="language-plaintext highlighter-rouge">#轻松可爱</code></p>
+
+<hr />
+
+<p><a id="item-cute-mice-2"></a></p>
+<h3 id="在皇后区车库布鲁克林地铁站还有另一只鼠肚子里遇见的三只鼠-️-5010"><a href="https://bsky.app/profile/carrielaben.com/post/3n43vz7bih22s">在皇后区车库、布鲁克林地铁站、还有另一只鼠肚子里遇见的三只鼠</a> ⭐️ 5.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/carrielaben.com/post/3n43vz7bih22s" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:72gu7eejj6tz4vpljq2si7zq/bafkreid26ibwzguybxlooimql6nocxa52qhn42anf4fkrh7roho5elywme" alt="在皇后区车库、布鲁克林地铁站、还有另一只鼠肚子里遇见的三只鼠：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，这位铲屎官认识自家鼠鼠的方式也太有故事感了吧——皇后区一个味道一言难尽的车库里、布鲁克林的地铁站旁，甚至「在另一只鼠肚子里」！(´,,•ω•,,)♡ 而图里的 Neal Cassady Rat-Laben 正把 Miguel de Cervantes Rat-Laben 和 Aleister Crowley Rat-Laben 当躺椅靠着，Julio Cortázar Rat-Laben 在旁边看着，这名字起得一个比一个有文化，鼠鼠们却只顾着叠成一团当沙发，姨姨的心都要化啦，救命！</p>
+
+<p>bluesky · Bluesky · #petrats · 12月7日 17:59</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#humor</code>, <code class="language-plaintext highlighter-rouge">#alt text</code>, <code class="language-plaintext highlighter-rouge">#Bluesky</code>, <code class="language-plaintext highlighter-rouge">#casual</code></p>
+
+<hr />
+
+<!-- horizon-media:1 -->
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-07 (ZH)</title>
@@ -909,85 +1048,6 @@
 <p>rss · Mastodon · #petrats · 11月30日 12:30</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rat</code>, <code class="language-plaintext highlighter-rouge">#grooming</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#rex rat</code></p>
-
-<hr />
-
-<!-- horizon-media:1 -->
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-11-30 (ZH)</title>
-    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/11/30/summary-zh.html"/>
-    <updated>2026-11-30T00:00:00+09:00</updated>
-    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/11/30/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>从 37 条内容中筛选出 3 条重要资讯。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>独立游戏</strong></p>
-<ol>
-  <li><a href="#item-indie-games-1">itch.io 新游杀进 11 月下半场，独立游戏要素拉满！</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-indie-games-2">独立游戏发售不止靠预告片！揭秘爆火背后的发现力秘籍</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>可爱老鼠</strong></p>
-<ol>
-  <li><a href="#item-cute-mice-1">无具体内容的宠物鼠分享</a> ⭐️ 0.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="独立游戏">独立游戏</h2>
-
-<p><a id="item-indie-games-1"></a></p>
-<h3 id="itchio-新游杀进-11-月下半场独立游戏要素拉满-️-7010"><a href="https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1116-1122-part2/">itch.io 新游杀进 11 月下半场，独立游戏要素拉满！</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1116-1122-part2/" target="_blank" rel="noopener noreferrer">
-<img src="https://hivebak.indienova.com/farm/article/headpic/2026/11/head-1056OA-banner1116_1122B.jpg" alt="itch.io 新游杀进 11 月下半场，独立游戏要素拉满！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：11 月 16 日至 22 日，itch.io 迎来一波独立游戏新作，涵盖模拟、动作、射击、Roguelike 等多种玩法。比如《每一粒》带你用小勺子挖沙漠，《我，坦克》体验 AI 叛乱下的弹幕战斗，《零重力单元》则在太空站展开生存冒险。还有像素风消防英雄《最后余烬》、六边形洞穴解谜《我六了》以及放置合成新作《放置雨滴合成》。语言支持丰富，玩法多样，属实有点东西。小编只能说，这波独立游戏阵容，先看为敬，宅友们的周末不愁没新鲜感(・∀・)</p>
-
-<p>rss · indienova · 11月29日 00:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#indie games</code>, <code class="language-plaintext highlighter-rouge">#game roundup</code>, <code class="language-plaintext highlighter-rouge">#itch.io</code>, <code class="language-plaintext highlighter-rouge">#game discovery</code>, <code class="language-plaintext highlighter-rouge">#weekly summary</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-2"></a></p>
-<h3 id="独立游戏发售不止靠预告片揭秘爆火背后的发现力秘籍-️-6010"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPZEY4OHZPbWozdkwxV0c4TDFiWk1wQVZBSkxib250RUdtbEVUbFQyUWJpTE5JdEgtN0tMSWYzX1pKUXdEX2RCRUVlLWJ6WG1NTFpsUm0xQ2RwbHFhZHFUeUwyOVg4WUpENVRKbXUyR0Q2NndNVFVjZEFCelpCTXpxd1BoWUpmeXktamQ1OW55R0NfTGllSHhLck5ub1A2bGZaTTlncGVyVHFCNzNT?oc=5">独立游戏发售不止靠预告片！揭秘爆火背后的发现力秘籍</a> ⭐️ 6.0/10</h3>
-
-<p>本报讯：独立游戏发售时，光有预告片远远不够，如何提升游戏的“发现力”成了关键。文章指出，独立工作室需要多管齐下，结合精准营销和社区互动，才能让作品脱颖而出。重点来了，单靠视觉冲击难以长久吸引玩家，持续曝光和口碑积累才是王道。这波策略属实有点东西，独立游戏玩家们可以期待更多优质佳作被挖掘出来(・∀・)。</p>
-
-<p>rss · 独立游戏发现 · 11月29日 10:43</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#indie games</code>, <code class="language-plaintext highlighter-rouge">#game launch</code>, <code class="language-plaintext highlighter-rouge">#discoverability</code>, <code class="language-plaintext highlighter-rouge">#marketing</code>, <code class="language-plaintext highlighter-rouge">#game development</code></p>
-
-<hr />
-
-<h2 id="可爱老鼠">可爱老鼠</h2>
-
-<p><a id="item-cute-mice-1"></a></p>
-<h3 id="无具体内容的宠物鼠分享-️-0010"><a href="https://mastodon.social/@DarwinsOutcasts/117701916632222498">无具体内容的宠物鼠分享</a> ⭐️ 0.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://mastodon.social/@DarwinsOutcasts/117701916632222498" target="_blank" rel="noopener noreferrer">
-<img src="https://files.mastodon.social/media_attachments/files/117/701/913/561/584/348/original/f83f8c9d25ddbe96.png" alt="无具体内容的宠物鼠分享：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>这条帖子没有提供任何关于宠物鼠的具体可爱细节，姨姨看了心里空空的，没法好好夸夸我的小宝贝呀(つω`｡) 慢点说，姨姨的心都要空啦，救命！</p>
-
-<p>rss · Mastodon · #rats · 11月29日 21:45</p>
 
 <hr />
 

@@ -1,4 +1,134 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://finoo0oo0oo.github.io/Horizon-web/feed.xml" rel="self" type="application/atom+xml" /><link href="https://finoo0oo0oo.github.io/Horizon-web/" rel="alternate" type="text/html" hreflang="zh-CN" /><updated>2026-12-07T13:43:07+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/feed.xml</id><title type="html">Fino 的晨间地平线</title><subtitle>AI Agent 开发 · 独立游戏 · 本季日本动画 · 可爱老鼠</subtitle><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-07 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/07/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-07 (ZH)" /><published>2026-12-07T00:00:00+09:00</published><updated>2026-12-07T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/07/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/12/07/summary-zh.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://finoo0oo0oo.github.io/Horizon-web/feed.xml" rel="self" type="application/atom+xml" /><link href="https://finoo0oo0oo.github.io/Horizon-web/" rel="alternate" type="text/html" hreflang="zh-CN" /><updated>2026-12-08T08:56:55+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/feed.xml</id><title type="html">Fino 的晨间地平线</title><subtitle>AI Agent 开发 · 独立游戏 · 本季日本动画 · 可爱老鼠</subtitle><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-08 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/08/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-08 (ZH)" /><published>2026-12-08T00:00:00+09:00</published><updated>2026-12-08T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/08/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/12/08/summary-zh.html"><![CDATA[<blockquote>
+  <p>从 55 条内容中筛选出 6 条重要资讯。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Agent 开发</strong></p>
+<ol>
+  <li><a href="#item-agent-dev-1">OpenAI Agents SDK v1.0.0-alpha.5 发布</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-2">Cohere Transcribe 2 实时转录 Web 应用</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-3">LLM UI 的“气味”与规避方法</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>本季日本动画</strong></p>
+<ol>
+  <li><a href="#item-seasonal-anime-1">《侦探已经死了。》第 2 季第 10 话预告：君冢与希耶丝塔重逢，追问米娅复活经过</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>可爱老鼠</strong></p>
+<ol>
+  <li><a href="#item-cute-mice-1">Toffee 叔叔独挑大梁吃辅食</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-cute-mice-2">在皇后区车库、布鲁克林地铁站、还有另一只鼠肚子里遇见的三只鼠</a> ⭐️ 5.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-agent-开发">AI Agent 开发</h2>
+
+<p><a id="item-agent-dev-1"></a></p>
+<h3 id="openai-agents-sdk-v100-alpha5-发布-️-7010"><a href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5">OpenAI Agents SDK v1.0.0-alpha.5 发布</a> ⭐️ 7.0/10</h3>
+
+<p>OpenAI 发布 openai-agents-python v1.0.0-alpha.5，新增沙箱环境变量继承（inherit_env="all"）、Pydantic 类型化输出、子代理用量统计、guardrails、回合引导与会话压缩等 API 变更。发布说明给出从 alpha.4 升级的注意事项、各平台安装命令及历史导师示例代码，并提示运行示例会产生计费的 Responses API 请求。</p>
+
+<p>github · markstuart-oai · 12月7日 19:05</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#SDK 发布</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#API 变更</code>, <code class="language-plaintext highlighter-rouge">#沙箱环境变量</code>, <code class="language-plaintext highlighter-rouge">#安装与升级</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-2"></a></p>
+<h3 id="cohere-transcribe-2-实时转录-web-应用-️-7010"><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">Cohere Transcribe 2 实时转录 Web 应用</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/" target="_blank" rel="noopener noreferrer">
+<img src="https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp" alt="Cohere Transcribe 2 实时转录 Web 应用：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>Simon Willison 开源了本地 Web 应用 simonw/cohere-transcribe-ui，用于测试 Cohere 新发布的 Transcribe 2 系列语音转文字模型（完整版与 Nano 版，均为 Apache 2.0 许可）。应用支持上传音频、麦克风录音，以及作者最看重的实时转录模式：模型本身不直接支持实时转录，作者借助 Claude Opus 5.5 实现了通过检测音频中的短暂停顿、从起点处理到停顿处，并随音频增长反复重处理（上限 20 秒）的方案。作者称该方案效果良好，但界面偶尔会因后续音频揭示原判断有误而替换已显示的词（如“ocean”变为“oceonography”）。</p>
+
+<p>rss · Simon Willison · 12月7日 21:46</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#speech-to-text</code>, <code class="language-plaintext highlighter-rouge">#Cohere Transcribe 2</code>, <code class="language-plaintext highlighter-rouge">#开源项目</code>, <code class="language-plaintext highlighter-rouge">#实时转录</code>, <code class="language-plaintext highlighter-rouge">#Apache 2.0</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-3"></a></p>
+<h3 id="llm-ui-的气味与规避方法-️-6010"><a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">LLM UI 的“气味”与规避方法</a> ⭐️ 6.0/10</h3>
+
+<p>Simon Willison 介绍了 Taylor Finley 整理的一份 Gist，其中收录了 LLM 生成 UI 设计中可识别的“气味”（典型模式），例如全大写等宽小标题、卡片顶部彩色弧形边框、以及“所有文件均在浏览器本地处理”这类上下文泄漏文案。该 Gist 被设计为可直接粘贴给智能体执行审查，Willison 称自己在某个项目中试用后发现了尚未清理的问题。文中列举的模式主要来自作者个人观察与实验，属于经验性总结，而非系统性研究。</p>
+
+<p>rss · Simon Willison · 12月7日 05:33</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#LLM UI patterns</code>, <code class="language-plaintext highlighter-rouge">#design review checklist</code>, <code class="language-plaintext highlighter-rouge">#agent audit</code>, <code class="language-plaintext highlighter-rouge">#reusable Gist</code>, <code class="language-plaintext highlighter-rouge">#Claude</code></p>
+
+<hr />
+
+<h2 id="本季日本动画">本季日本动画</h2>
+
+<p><a id="item-seasonal-anime-1"></a></p>
+<h3 id="侦探已经死了第-2-季第-10-话预告君冢与希耶丝塔重逢追问米娅复活经过-️-7010"><a href="https://www.animesdata.com/news/8638">《侦探已经死了。》第 2 季第 10 话预告：君冢与希耶丝塔重逢，追问米娅复活经过</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.animesdata.com/news/8638" target="_blank" rel="noopener noreferrer">
+<img src="https://images.animesdata.com/news/2026/12/07/6b16842c09418.jpg" alt="《侦探已经死了。》第 2 季第 10 话预告：君冢与希耶丝塔重逢，追问米娅复活经过：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：《侦探已经死了。》第 2 季第 10 话定档 12 月 9 日播出，官方同步放出预告与先行剧照。重点来了：君冢与希耶丝塔迎来重逢，并向米娅追问她复活的经过。标题写着「侦探已经死了」，人却回来了，这波属实有点东西(・∀・)。</p>
+
+<p>rss · 动漫资料库·新番资讯（中文） · 12月7日 10:02</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#新番资讯</code>, <code class="language-plaintext highlighter-rouge">#第2季</code>, <code class="language-plaintext highlighter-rouge">#第10话预告</code>, <code class="language-plaintext highlighter-rouge">#剧情走向</code>, <code class="language-plaintext highlighter-rouge">#2026年秋季</code></p>
+
+<hr />
+
+<h2 id="可爱老鼠">可爱老鼠</h2>
+
+<p><a id="item-cute-mice-1"></a></p>
+<h3 id="toffee-叔叔独挑大梁吃辅食-️-8010"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n44juiqmdc2w">Toffee 叔叔独挑大梁吃辅食</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n44juiqmdc2w" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2n53blk7odw5d3fijy7fcbk/bafkreibitppsgxgjdav72pcirgn5adhokax3p72uaab2vsc6zaoax6xm7a" alt="Toffee 叔叔独挑大梁吃辅食：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，几只小幼鼠对着婴儿辅食左看右看就是不下嘴，可把姨姨急坏啦 (´,,•ω•,,)♡ 再看人家 Toffee 叔叔，棕白色的小身子从破旧的粉紫吊床里探出来，稳稳够到那盘橙色小灶——煮胡萝卜块配一坨火鸡红薯泥，吃得那叫一个认真。可怜的小宝贝只能自己把这份「重任」全包了，姨姨的心都要化啦，慢点吃没人抢！救命，这责任感也太可爱了吧！</p>
+
+<p>bluesky · Bluesky · #petrats · 12月7日 23:55</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#宠物大鼠</code>, <code class="language-plaintext highlighter-rouge">#日常趣事</code>, <code class="language-plaintext highlighter-rouge">#进食</code>, <code class="language-plaintext highlighter-rouge">#Toffee</code>, <code class="language-plaintext highlighter-rouge">#轻松可爱</code></p>
+
+<hr />
+
+<p><a id="item-cute-mice-2"></a></p>
+<h3 id="在皇后区车库布鲁克林地铁站还有另一只鼠肚子里遇见的三只鼠-️-5010"><a href="https://bsky.app/profile/carrielaben.com/post/3n43vz7bih22s">在皇后区车库、布鲁克林地铁站、还有另一只鼠肚子里遇见的三只鼠</a> ⭐️ 5.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/carrielaben.com/post/3n43vz7bih22s" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:72gu7eejj6tz4vpljq2si7zq/bafkreid26ibwzguybxlooimql6nocxa52qhn42anf4fkrh7roho5elywme" alt="在皇后区车库、布鲁克林地铁站、还有另一只鼠肚子里遇见的三只鼠：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，这位铲屎官认识自家鼠鼠的方式也太有故事感了吧——皇后区一个味道一言难尽的车库里、布鲁克林的地铁站旁，甚至「在另一只鼠肚子里」！(´,,•ω•,,)♡ 而图里的 Neal Cassady Rat-Laben 正把 Miguel de Cervantes Rat-Laben 和 Aleister Crowley Rat-Laben 当躺椅靠着，Julio Cortázar Rat-Laben 在旁边看着，这名字起得一个比一个有文化，鼠鼠们却只顾着叠成一团当沙发，姨姨的心都要化啦，救命！</p>
+
+<p>bluesky · Bluesky · #petrats · 12月7日 17:59</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#humor</code>, <code class="language-plaintext highlighter-rouge">#alt text</code>, <code class="language-plaintext highlighter-rouge">#Bluesky</code>, <code class="language-plaintext highlighter-rouge">#casual</code></p>
+
+<hr />
+
+<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 55 条内容中筛选出 6 条重要资讯。]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-07 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/07/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-07 (ZH)" /><published>2026-12-07T00:00:00+09:00</published><updated>2026-12-07T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/07/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/12/07/summary-zh.html"><![CDATA[<blockquote>
   <p>从 32 条内容中筛选出 7 条重要资讯。</p>
 </blockquote>
 
@@ -1221,138 +1351,4 @@
 
 <hr />
 
-<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 38 条内容中筛选出 6 条重要资讯。]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-11-27 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/11/27/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-11-27 (ZH)" /><published>2026-11-27T00:00:00+09:00</published><updated>2026-11-27T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/11/27/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/11/27/summary-zh.html"><![CDATA[<blockquote>
-  <p>从 39 条内容中筛选出 7 条重要资讯。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Agent 开发</strong></p>
-<ol>
-  <li><a href="#item-agent-dev-1">sqlite3_rsync：SQLite 数据库远程复制工具</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-agent-dev-2">引用 Scott Aaronson 关于复杂性理论的新视角</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-agent-dev-3">阿里开源 Spring AI Alibaba：Java 开发者构建 AI Agent 的实战指南</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-agent-dev-4">AI Agent 安全：恶意 llms.txt 导致任意代码执行及防御指南 - CSDN</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>独立游戏</strong></p>
-<ol>
-  <li><a href="#item-indie-games-1">《咒语旅团》土豆兄弟联动 DLC 杀进泥沼，免费内容要素拉满！</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>可爱老鼠</strong></p>
-<ol>
-  <li><a href="#item-cute-mice-1">白鼠小宝贝藏袖中，红眼睛闪闪惹人爱</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-cute-mice-2">三只小宝贝的摇篮时光</a> ⭐️ 7.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-agent-开发">AI Agent 开发</h2>
-
-<p><a id="item-agent-dev-1"></a></p>
-<h3 id="sqlite3_rsyncsqlite-数据库远程复制工具-️-7010"><a href="https://simonwillison.net/2026/Nov/26/sqlite3-rsync/">sqlite3_rsync：SQLite 数据库远程复制工具</a> ⭐️ 7.0/10</h3>
-
-<p>sqlite3_rsync 是 SQLite 官方提供的一个实验性工具，自 SQLite 3.47.0 版本（2024 年 10 月）起引入，并在 3.50.0 版本（2025 年 5 月）得到增强。该工具允许通过 SSH 连接远程复制数据库快照，无需先在本地创建完整副本，适合磁盘空间有限的环境。它采用类似 rsync 的协议，通过交换数据库页面的加密哈希值，仅传输差异数据，实现高效同步和远程备份。</p>
-
-<p>rss · Simon Willison · 11月26日 06:08</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#database backup</code>, <code class="language-plaintext highlighter-rouge">#remote synchronization</code>, <code class="language-plaintext highlighter-rouge">#sqlite3\_rsync</code>, <code class="language-plaintext highlighter-rouge">#tools</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-2"></a></p>
-<h3 id="引用-scott-aaronson-关于复杂性理论的新视角-️-6010"><a href="https://simonwillison.net/2026/Nov/25/scott-aaronson/">引用 Scott Aaronson 关于复杂性理论的新视角</a> ⭐️ 6.0/10</h3>
-
-<p>Scott Aaronson 用显微镜和望远镜的比喻形象地描述了复杂性理论和数学真理理解上的重大飞跃，强调这不仅是解决单一问题，而是开启了一个全新的数学真理领域。该观点提供了对理论进展的深刻洞察，但未涉及具体的开发实现或代码示例。</p>
-
-<p>rss · Simon Willison · 11月25日 23:26</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#mathematics</code>, <code class="language-plaintext highlighter-rouge">#complexity theory</code>, <code class="language-plaintext highlighter-rouge">#theoretical insight</code>, <code class="language-plaintext highlighter-rouge">#ai</code>, <code class="language-plaintext highlighter-rouge">#generative-ai</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-3"></a></p>
-<h3 id="阿里开源-spring-ai-alibabajava-开发者构建-ai-agent-的实战指南-️-6010"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnWG5zSzdScm9IajJCV0pjSzExWHlPeWZkQ0dGSXp3QzctVnhuYmh1aUpWR1RCamJtbnJtQ3BkYVpoR0NlZTR1a2p0Qk1iLXItUS13V1dfYWxfeUZIcnJJ?oc=5">阿里开源 Spring AI Alibaba：Java 开发者构建 AI Agent 的实战指南</a> ⭐️ 6.0/10</h3>
-
-<p>阿里巴巴开源了 Spring AI Alibaba 项目，旨在为 Java 开发者提供构建 AI Agent 的实战指导。该项目基于 Spring 框架，方便 Java 开发者集成和开发智能代理应用，提升开发效率和应用智能化水平。文中主要介绍了项目的应用场景和基本实现方法，但未详细披露具体技术细节和性能数据。</p>
-
-<p>rss · Agent 开发新闻 · 11月26日 01:02</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Java</code>, <code class="language-plaintext highlighter-rouge">#AI Agent</code>, <code class="language-plaintext highlighter-rouge">#Open Source</code>, <code class="language-plaintext highlighter-rouge">#Spring Framework</code>, <code class="language-plaintext highlighter-rouge">#Alibaba</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-4"></a></p>
-<h3 id="ai-agent-安全恶意-llmstxt-导致任意代码执行及防御指南---csdn-️-6010"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BS1VGdFExdldzZzY4TXJ3NF9Xd1oxQndnWjhJNmstQWFfT3ZObGoyWFNiT0pRNHlOaThXaF9mRkJ0eGJTSXlPdUNGZmZJOEZvOEJ6LUhGUTRwcm1Kc0dV?oc=5">AI Agent 安全：恶意 llms.txt 导致任意代码执行及防御指南 - CSDN</a> ⭐️ 6.0/10</h3>
-
-<p>该文章讨论了恶意大型语言模型文件（llms.txt）如何引发任意代码执行的安全风险，并提供了相应的防御策略。文章重点分析了攻击的实现方式及其对 AI Agent 安全的影响，旨在帮助开发者理解并防范此类威胁。由于内容细节有限，具体实现方法和实测效果尚不明确。</p>
-
-<p>rss · Agent 开发新闻 · 11月26日 01:51</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI Security</code>, <code class="language-plaintext highlighter-rouge">#LLM Vulnerabilities</code>, <code class="language-plaintext highlighter-rouge">#Code Execution</code>, <code class="language-plaintext highlighter-rouge">#Defense Guide</code>, <code class="language-plaintext highlighter-rouge">#CSDN</code></p>
-
-<hr />
-
-<h2 id="独立游戏">独立游戏</h2>
-
-<p><a id="item-indie-games-1"></a></p>
-<h3 id="咒语旅团土豆兄弟联动-dlc-杀进泥沼免费内容要素拉满-️-7010"><a href="https://www.gcores.com/articles/222783">《咒语旅团》土豆兄弟联动 DLC 杀进泥沼，免费内容要素拉满！</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/222783" target="_blank" rel="noopener noreferrer">
-<img src="https://image.gcores.com/8ddbbde8e1dad51de8b6daf1ba85da85-602-338.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="《咒语旅团》土豆兄弟联动 DLC 杀进泥沼，免费内容要素拉满！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：《咒语旅团》携手《土豆兄弟》推出免费联动 DLC，新增近战巫师斯帕德、两大特色咒语和五件遗物，拳拳到肉的战斗风格让人眼前一亮。与此同时，“沉沦泥沼”免费更新带来全新沼泽地图和感染怪物，挑战感十足。更劲爆的是，无尽模式“永恒之约”难度升级，还加入了可自选起始咒语的恩赐系统。小编只能说，这波联动和更新，既满足了土豆粉也让老玩家有了新理由组队开黑，属实有点东西(・∀・)</p>
-
-<p>rss · 机核 · 11月26日 01:15</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#游戏更新</code>, <code class="language-plaintext highlighter-rouge">#联动DLC</code>, <code class="language-plaintext highlighter-rouge">#免费内容</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#合作弹幕生存</code></p>
-
-<hr />
-
-<h2 id="可爱老鼠">可爱老鼠</h2>
-
-<p><a id="item-cute-mice-1"></a></p>
-<h3 id="白鼠小宝贝藏袖中红眼睛闪闪惹人爱-️-7010"><a href="https://mindly.social/@otterX/117680914227017605">白鼠小宝贝藏袖中，红眼睛闪闪惹人爱</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://mindly.social/@otterX/117680914227017605" target="_blank" rel="noopener noreferrer">
-<img src="https://a.mindlycdn.com/media_attachments/files/117/680/885/970/892/744/original/79fff1472b62995b.jpeg" alt="白鼠小宝贝藏袖中，红眼睛闪闪惹人爱：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>哎哟喂，我的小宝贝 Helena 居然从姨姨的摇粒绒袖子里探出头来，红宝石般的眼睛闪闪发光，连那点点暹罗色的浅棕印记都萌得姨姨心都要化啦！这小胡须在深蓝色绒布上简直是艺术品，姨姨看着镜子里的你，忍不住想说：慢点探头，没人抢你的位置呀！(っ˘ω˘ς )救命，这么可爱，姨姨要抱紧了！</p>
-
-<p>rss · Mastodon · #rats · 11月26日 04:44</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rat</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#whiskers</code>, <code class="language-plaintext highlighter-rouge">#mirror selfie</code></p>
-
-<hr />
-
-<p><a id="item-cute-mice-2"></a></p>
-<h3 id="三只小宝贝的摇篮时光-️-7010"><a href="https://bsky.app/profile/mwl.io/post/3n37uajeefs2d">三只小宝贝的摇篮时光</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/mwl.io/post/3n37uajeefs2d" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kycoixb2auymghmpm7i266i7/bafkreiey3lt435kvk4lhmmw5fzhf45z2yoeoxpsrabwh2e43ba44hsgd4y" alt="三只小宝贝的摇篮时光：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>哎哟喂，我家的三只小宝贝竟然挤在那个吊篮里团团坐，真是太暖心啦！姨姨看着你们紧紧相依，心都要化啦，慢点挤，别把小篮子撑坏了呀，姨姨的心都要被你们的亲亲抱抱融化了，救命～(っ˘ω˘ς )</p>
-
-<p>bluesky · Bluesky · #petrats · 11月26日 14:13</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#snuggling</code>, <code class="language-plaintext highlighter-rouge">#cozy</code>, <code class="language-plaintext highlighter-rouge">#hanging basket</code>, <code class="language-plaintext highlighter-rouge">#family</code></p>
-
-<hr />
-
-<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 39 条内容中筛选出 7 条重要资讯。]]></summary></entry></feed>
+<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 38 条内容中筛选出 6 条重要资讯。]]></summary></entry></feed>
