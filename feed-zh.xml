@@ -3,9 +3,209 @@
   <title>Fino 的晨间地平线 - 中文摘要</title>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/feed-zh.xml" rel="self"/>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/"/>
-  <updated>2026-12-09T17:01:19+09:00</updated>
+  <updated>2026-12-10T08:57:27+09:00</updated>
   <id>https://finoo0oo0oo.github.io/Horizon-web/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-10 (ZH)</title>
+    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/10/summary-zh.html"/>
+    <updated>2026-12-10T00:00:00+09:00</updated>
+    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/10/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>从 85 条内容中筛选出 9 条重要资讯。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Agent 开发</strong></p>
+<ol>
+  <li><a href="#item-agent-dev-1">openai-agents-python v1.0.0-alpha.6 发布说明</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-2">Datasette 1.0a48 发布：表格筛选、受限令牌与拖拽导入</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-3">dbshare.town：通过 AT Protocol 与 Bluesky 发布 SQLite 数据库</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-4">Datasette JSON API 视频介绍（Datasette Advent 第 8 天）</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>独立游戏</strong></p>
+<ol>
+  <li><a href="#item-indie-games-1">Steam 新品节 2027 年 2 月场取消，独立游戏圈吵翻了</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-indie-games-2">独立游戏清单来了！Day of the Devs TGA 2026 专场汇总</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>本季日本动画</strong></p>
+<ol>
+  <li><a href="#item-seasonal-anime-1">《幻想水浒传》第 11 集先行画面公开：撤离途中与乔伊重逢</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>可爱老鼠</strong></p>
+<ol>
+  <li><a href="#item-cute-mice-1">意面之夜：Buzz 啃面包丁，Neil 背面条</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-cute-mice-2">Truffle 的小胡须在笼门口忙坏啦</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-agent-开发">AI Agent 开发</h2>
+
+<p><a id="item-agent-dev-1"></a></p>
+<h3 id="openai-agents-python-v100-alpha6-发布说明-️-7010"><a href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6">openai-agents-python v1.0.0-alpha.6 发布说明</a> ⭐️ 7.0/10</h3>
+
+<p>openai-agents-python 发布 v1.0.0-alpha.6，新增按 Agent 指定模型提供方、本地 ChatGPT 登录、服务端托管对话历史，以及 Handoff 仅传递可见消息的能力。该版本移除了默认的 10 次模型调用上限（max_turns=None），可能导致工具或 Handoff 循环持续运行并增加成本；同时调整了 MCP Guardian 审查、HTTP 401 错误处理、缓存符号链接保护和日志序列化等行为。发布说明还提示会话快照与回滚的兼容性风险，建议升级所有读写方并备份共享会话数据。</p>
+
+<p>github · markstuart-oai · 12月9日 05:58</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#release-notes</code>, <code class="language-plaintext highlighter-rouge">#breaking-change</code>, <code class="language-plaintext highlighter-rouge">#agent-sdk</code>, <code class="language-plaintext highlighter-rouge">#model-provider</code>, <code class="language-plaintext highlighter-rouge">#session-compatibility</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-2"></a></p>
+<h3 id="datasette-10a48-发布表格筛选受限令牌与拖拽导入-️-7010"><a href="https://simonwillison.net/2026/Dec/9/datasette/">Datasette 1.0a48 发布：表格筛选、受限令牌与拖拽导入</a> ⭐️ 7.0/10</h3>
+
+<p>Simon Willison 发布 Datasette 1.0a48 alpha 版本，新增带外键与常见值自动补全的表格筛选表单、改进的受限 API 令牌创建界面、允许具备 trust-query 权限的用户通过 Web UI 创建可信存储查询、将 CSV/TSV/JSON 文件拖放到数据库页或表上以启动导入，以及可配置的 CORS 域名允许列表。这些是发布说明中列出的功能变更，附有 PR 和文档链接，但属于 alpha 版本，未提供兼容性或性能方面的证据。</p>
+
+<p>rss · Simon Willison · 12月9日 05:52</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#release-notes</code>, <code class="language-plaintext highlighter-rouge">#data-import</code>, <code class="language-plaintext highlighter-rouge">#api-tokens</code>, <code class="language-plaintext highlighter-rouge">#cors</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-3"></a></p>
+<h3 id="dbsharetown通过-at-protocol-与-bluesky-发布-sqlite-数据库-️-7010"><a href="https://simonwillison.net/2026/Dec/9/dbshare-town/">dbshare.town：通过 AT Protocol 与 Bluesky 发布 SQLite 数据库</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Dec/9/dbshare-town/" target="_blank" rel="noopener noreferrer">
+<img src="https://static.simonwillison.net/static/2026/dbshare-squirrels.webp" alt="dbshare.town：通过 AT Protocol 与 Bluesky 发布 SQLite 数据库：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>Simon Willison 介绍了 Alex Garcia 开发的 dbshare.town：它把公开 SQLite 数据库文件直接存放在用户自己的 AT Protocol PDS 上，并借助 12 月 1 日进入公开测试的 Spaces 机制支持私有数据库。作者实测了从 PDS 取回文件的稳定 getBlob URL（含 did 身份与 cid 内容哈希），并用 CORS 测试工具确认 Bluesky PDS 返回开放 CORS 头，因此 Datasette Lite 等浏览器端应用可直接读取。他还抓取了上传请求，显示文件经 com.atproto.repo.uploadBlob 直接推送到 PDS，无需应用代理。作者认为这种模式把内容审核与 DMCA 责任外包给用户自选的托管方，降低了搭建文件分享服务的门槛；其中 &amp;name= 参数的作用他本人也不确定。</p>
+
+<p>rss · Simon Willison · 12月9日 04:01</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#SQLite</code>, <code class="language-plaintext highlighter-rouge">#AT Protocol</code>, <code class="language-plaintext highlighter-rouge">#Bluesky</code>, <code class="language-plaintext highlighter-rouge">#Datasette Lite</code>, <code class="language-plaintext highlighter-rouge">#CORS</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-4"></a></p>
+<h3 id="datasette-json-api-视频介绍datasette-advent-第-8-天-️-6010"><a href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/">Datasette JSON API 视频介绍（Datasette Advent 第 8 天）</a> ⭐️ 6.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/" target="_blank" rel="noopener noreferrer">
+<img src="https://img.youtube.com/vi/bCYrY5N1Rzo/maxresdefault.jpg" alt="Datasette JSON API 视频介绍（Datasette Advent 第 8 天）：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>Simon Willison 发布视频，介绍 Datasette 1.0 alpha 的 JSON API，涵盖数据读取与修改。由于修改数据需要 API key，他演示了新的 API key 创建界面，可让密钥以全部或部分账户权限代为执行操作。该条目仅为视频简介，未提供可复用代码或深入文字说明。</p>
+
+<p>rss · Simon Willison · 12月8日 23:58</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#json-api</code>, <code class="language-plaintext highlighter-rouge">#api-keys</code>, <code class="language-plaintext highlighter-rouge">#video</code>, <code class="language-plaintext highlighter-rouge">#datasette-1.0-alpha</code></p>
+
+<hr />
+
+<h2 id="独立游戏">独立游戏</h2>
+
+<p><a id="item-indie-games-1"></a></p>
+<h3 id="steam-新品节-2027-年-2-月场取消独立游戏圈吵翻了-️-6010"><a href="https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-164/">Steam 新品节 2027 年 2 月场取消，独立游戏圈吵翻了</a> ⭐️ 6.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-164/" target="_blank" rel="noopener noreferrer">
+<img src="https://hivebak.indienova.com/farm/article/headpic/2026/12/head-6205w3-banner_vol164.jpg" alt="Steam 新品节 2027 年 2 月场取消，独立游戏圈吵翻了：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：Valve 11 月 30 日通过 Steamworks 公告宣布，取消原定 2027 年 2 月举办的 Steam 新品节，理由是审核积压严重、参展作品过多，需重调展示与推荐机制，目标 2027 年 6 月恢复。业内反应两极：有人不满宣传机会被一刀切，也有人认为新品节早该瘦身。同期 itch.io 首届展示会亮出 70 余款独立游戏，还开放新活动投稿。小编只能说，这波是平台先按下暂停键，开发者先看为敬 (・∀・)</p>
+
+<p>rss · indienova · 12月9日 06:00</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#行业新闻</code>, <code class="language-plaintext highlighter-rouge">#Steam新品节</code>, <code class="language-plaintext highlighter-rouge">#itch.io</code>, <code class="language-plaintext highlighter-rouge">#独立游戏展会</code>, <code class="language-plaintext highlighter-rouge">#新闻汇编</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-2"></a></p>
+<h3 id="独立游戏清单来了day-of-the-devs-tga-2026-专场汇总-️-5010"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGZSbUdCSTJJcG1TZ2xaRERWNmxucHlDMzhBbVN3ZjJBVEM0R01YUklSYUdyNVNTd04zbk9qWmw4ck81UkZQeEEweVRZLUhhdV9PcGt3eFNCeXh5QnZFQm84SGVXTkRRWmhVak9SelpocmJnbmtIcVBudFNtZmNseUZIZmEtUTdPaFpMSDdLZnpVU3JGcEViVjZDNjE?oc=5">独立游戏清单来了！Day of the Devs TGA 2026 专场汇总</a> ⭐️ 5.0/10</h3>
+
+<p>本报讯：Day of the Devs: The Game Awards Edition 2026 的独立游戏汇总已出炉，se7en.ws 以清单形式盘点了该专场亮相的全部独立作品。重点来了——目前公开信息仅有标题与链接，具体阵容、玩法与平台尚未展开，小编只能说这波先码住，等正文细节补全再逐个看为敬 (・∀・)</p>
+
+<p>rss · 独立游戏发现 · 12月9日 18:00</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#Day of the Devs</code>, <code class="language-plaintext highlighter-rouge">#新作汇总</code>, <code class="language-plaintext highlighter-rouge">#游戏清单</code>, <code class="language-plaintext highlighter-rouge">#信息不足</code></p>
+
+<hr />
+
+<h2 id="本季日本动画">本季日本动画</h2>
+
+<p><a id="item-seasonal-anime-1"></a></p>
+<h3 id="幻想水浒传第-11-集先行画面公开撤离途中与乔伊重逢-️-5010"><a href="https://www.animesdata.com/news/8655">《幻想水浒传》第 11 集先行画面公开：撤离途中与乔伊重逢</a> ⭐️ 5.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.animesdata.com/news/8655" target="_blank" rel="noopener noreferrer">
+<img src="https://images.animesdata.com/news/2026/12/09/6b18ef26ae00a.jpg" alt="《幻想水浒传》第 11 集先行画面公开：撤离途中与乔伊重逢：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：《幻想水浒传》第 11 集《重逢》公开剧情与先行画面，确认将于 12 月 15 日在日本播出。先行画面显示，一行人在撤离格林希尔途中意外遇到乔伊。重点来了：标题叫“重逢”，画面也把相遇摆上台面，看来这趟撤离注定不平静。小编只能说，先看为敬 (・∀・)</p>
+
+<p>rss · 动漫资料库·新番资讯（中文） · 12月9日 06:03</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#新番资讯</code>, <code class="language-plaintext highlighter-rouge">#剧情预告</code>, <code class="language-plaintext highlighter-rouge">#先行画面</code>, <code class="language-plaintext highlighter-rouge">#本季在播</code>, <code class="language-plaintext highlighter-rouge">#幻想水浒传</code></p>
+
+<hr />
+
+<h2 id="可爱老鼠">可爱老鼠</h2>
+
+<p><a id="item-cute-mice-1"></a></p>
+<h3 id="意面之夜buzz-啃面包丁neil-背面条-️-8010"><a href="https://bsky.app/profile/hedgelord2.bsky.social/post/3n475a5pnt22m">意面之夜：Buzz 啃面包丁，Neil 背面条</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/hedgelord2.bsky.social/post/3n475a5pnt22m" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:af6w57zncllskjahyk3banub/bafkreif6er5s27xd5sajolwe4kqpdwstdgpmzj4e4qvgjugzlg45uug6qe" alt="意面之夜：Buzz 啃面包丁，Neil 背面条：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/hedgelord2.bsky.social/post/3n475a5pnt22m" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:af6w57zncllskjahyk3banub/bafkreigwsplgvido235frd2gmndcraplz7qigycotcykryr2jwv6gw5we4" alt="意面之夜：Buzz 啃面包丁，Neil 背面条：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，意面之夜也太有仪式感了吧！Buzz 这只黑白小宝贝用两只小爪子抱着面包丁啃得咔嚓咔嚓，小脑袋里估计一个脑细胞都没在上班 (´,,•ω•,,)♡；再看 Neil，这只棕白小可爱背对着镜头，背上莫名其妙搭着一根面条，像披了条意面小披肩，姨姨的心都要化啦！救命，这俩小家伙怎么连吃个意面都这么好笑又可爱！</p>
+
+<p>bluesky · Bluesky · #petrats · 12月9日 00:47</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#宠物大鼠</code>, <code class="language-plaintext highlighter-rouge">#轻松日常</code>, <code class="language-plaintext highlighter-rouge">#进食</code>, <code class="language-plaintext highlighter-rouge">#意面之夜</code>, <code class="language-plaintext highlighter-rouge">#可爱瞬间</code></p>
+
+<hr />
+
+<p><a id="item-cute-mice-2"></a></p>
+<h3 id="truffle-的小胡须在笼门口忙坏啦-️-6010"><a href="https://io.mwl.io/@mwl/117757272231641651">Truffle 的小胡须在笼门口忙坏啦</a> ⭐️ 6.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://io.mwl.io/@mwl/117757272231641651" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.hosted.spacebear.ee/sb-53d788bcd8441bb97cfb7a64f2552521/media_attachments/files/117/757/262/547/907/818/small/0ccca4849859152a.png" alt="Truffle 的小胡须在笼门口忙坏啦：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，Truffle 站在打开的笼门口，对着空气和主人的手一通认真嗅闻，连小胡须都卷得忙不过来啦 (´,,•ω•,,)♡。我的小宝贝对什么都感兴趣，连空气都要闻个明白，姨姨的心都要化啦！救命，这么点小胡须怎么可以这么可爱！</p>
+
+<p>rss · Mastodon · #petrats · 12月9日 16:22</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#宠物鼠</code>, <code class="language-plaintext highlighter-rouge">#日常</code>, <code class="language-plaintext highlighter-rouge">#好奇嗅闻</code>, <code class="language-plaintext highlighter-rouge">#笼内生活</code>, <code class="language-plaintext highlighter-rouge">#可爱胡须</code></p>
+
+<hr />
+
+<!-- horizon-media:1 -->
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-09 (ZH)</title>
@@ -930,172 +1130,6 @@
 <p>bluesky · Bluesky · #petrats · 12月2日 23:24</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#carrier</code>, <code class="language-plaintext highlighter-rouge">#animals</code></p>
-
-<hr />
-
-<!-- horizon-media:1 -->
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-03 (ZH)</title>
-    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/03/summary-zh.html"/>
-    <updated>2026-12-03T00:00:00+09:00</updated>
-    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/03/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>从 58 条内容中筛选出 8 条重要资讯。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Agent 开发</strong></p>
-<ol>
-  <li><a href="#item-agent-dev-1">openai/openai-agents-python 发布 v1.0.0-alpha.3</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-agent-dev-2">Datasette 1.0a46 大型 CSV 导入功能</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-agent-dev-3">ty 1.0：Astral 推出的高性能 Python 类型检查器</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-agent-dev-4">AT Protocol：Spaces 公测版现已上线</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>独立游戏</strong></p>
-<ol>
-  <li><a href="#item-indie-games-1">Steam 大奖 10 周年杀进！《空洞骑士：丝之歌》DLC 定档 12 月</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-indie-games-2">悬疑冒险《流光罪影：KILLUMINATE》定档 2027 秋季，双视角要素拉满</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-indie-games-3">类魂动作新作《牵念星芒》杀进未来废墟战场！</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>可爱老鼠</strong></p>
-<ol>
-  <li><a href="#item-cute-mice-1">麻糬和奇普的温柔小打闹</a> ⭐️ 7.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-agent-开发">AI Agent 开发</h2>
-
-<p><a id="item-agent-dev-1"></a></p>
-<h3 id="openaiopenai-agents-python-发布-v100-alpha3-️-8010"><a href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3">openai/openai-agents-python 发布 v1.0.0-alpha.3</a> ⭐️ 8.0/10</h3>
-
-<p>openai-agents-python v1.0.0-alpha.3 版本引入了基于 Codex 的 Python 代理循环，支持多平台预编译轮子包，并提供了详细的安装说明、迁移指南和实用示例，方便开发者构建和运行 OpenAI 代理。该版本改进了工具调用响应、对话压缩和跨工作节点恢复功能，且统一使用 openai_agents 命名空间，提升了兼容性和工作流效率。适用于 Python 3.10 至 3.14 的 64 位环境，支持 Linux x86-64、ARM64、macOS Apple Silicon 和 Windows x64 平台。用户可通过示例代码快速启动代理，且提供了从旧版本迁移的具体步骤和注意事项。</p>
-
-<p>github · markstuart-oai · 12月2日 08:37</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#SDK</code>, <code class="language-plaintext highlighter-rouge">#Python</code>, <code class="language-plaintext highlighter-rouge">#OpenAI Agents</code>, <code class="language-plaintext highlighter-rouge">#Codex</code>, <code class="language-plaintext highlighter-rouge">#Migration</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-2"></a></p>
-<h3 id="datasette-10a46-大型-csv-导入功能-️-8010"><a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">Datasette 1.0a46 大型 CSV 导入功能</a> ⭐️ 8.0/10</h3>
-
-<p>Simon Willison 在其开源项目 Datasette 1.0a46 版本中新增了大型 CSV 导入功能，支持通过浏览器流式上传和批量 API 插入任意大小的 CSV 或 TSV 文件。该功能通过视频教程演示了导入 26,000 行 iNaturalist 观测数据的过程，并展示了数据分析的分面功能及表格列选择和排序的新界面。这一特性极大提升了 Datasette 在处理大规模数据导入时的效率和用户体验。</p>
-
-<p>rss · Simon Willison · 12月1日 23:59</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#Datasette</code>, <code class="language-plaintext highlighter-rouge">#CSV import</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#open source</code>, <code class="language-plaintext highlighter-rouge">#data analysis</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-3"></a></p>
-<h3 id="ty-10astral-推出的高性能-python-类型检查器-️-8010"><a href="https://simonwillison.net/2026/Dec/1/ty/">ty 1.0：Astral 推出的高性能 Python 类型检查器</a> ⭐️ 8.0/10</h3>
-
-<p>Astral 发布了 ty 1.0，这是一个针对 Python 的快速类型检查器，显著提升了速度和内存效率。OpenAI 已将 ty 作为默认且广泛部署的类型检查工具，内部迁移后实现了中位数 24 倍的速度提升和 73%的峰值内存使用减少。ty 支持 Django 框架，需配合 django-types 包使用，现已推荐用于生产环境。</p>
-
-<p>rss · Simon Willison · 12月1日 21:53</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#python</code>, <code class="language-plaintext highlighter-rouge">#type-checking</code>, <code class="language-plaintext highlighter-rouge">#performance</code>, <code class="language-plaintext highlighter-rouge">#django</code>, <code class="language-plaintext highlighter-rouge">#production</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-4"></a></p>
-<h3 id="at-protocolspaces-公测版现已上线-️-7010"><a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">AT Protocol：Spaces 公测版现已上线</a> ⭐️ 7.0/10</h3>
-
-<p>AT Protocol 推出了名为“Spaces”的新功能，支持在个人数据服务器（PDS）上实现私密及选择性共享数据，突破了此前所有发布内容均公开的限制。Spaces 允许开发者构建能够让用户与特定群体共享数据的应用，适用于从个人日记到大型社区的多种场景。该功能更侧重于平台能力的扩展，为去中心化社交网络的开发提供了新的可能性。</p>
-
-<p>rss · Simon Willison · 12月1日 20:48</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AT Protocol</code>, <code class="language-plaintext highlighter-rouge">#Bluesky</code>, <code class="language-plaintext highlighter-rouge">#decentralized social network</code>, <code class="language-plaintext highlighter-rouge">#private data sharing</code>, <code class="language-plaintext highlighter-rouge">#platform feature</code></p>
-
-<hr />
-
-<h2 id="独立游戏">独立游戏</h2>
-
-<p><a id="item-indie-games-1"></a></p>
-<h3 id="steam-大奖-10-周年杀进空洞骑士丝之歌dlc-定档-12-月-️-8010"><a href="https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-163/">Steam 大奖 10 周年杀进！《空洞骑士：丝之歌》DLC 定档 12 月</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-163/" target="_blank" rel="noopener noreferrer">
-<img src="https://hivebak.indienova.com/farm/article/headpic/2026/11/head-5479Oa-banner_vol163.jpg" alt="Steam 大奖 10 周年杀进！《空洞骑士：丝之歌》DLC 定档 12 月：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：2026 年 Steam 大奖提名阶段已开启，庆祝 10 周年特别增设“名作堂”奖项，玩家可参与投票。2027 年科隆游戏展开幕夜将移师更大朗盛体育馆，规模翻倍。Steam 上线“无 AI 游戏节”，数十款纯人类创作独立游戏亮相，致敬创意与匠心。知名独立工作室 Gravity Well 因资金告急暂停运营，首作开发中断。英国 Game Republic 2026 奖项公布，《瑞尔：扭曲世界与动荡时代》获北部最佳游戏。备受期待的《空洞骑士：丝之歌》首个免费大型 DLC《悲恸之海》定于 12 月 11 日上线，新增钓鱼玩法。Playtonic 宣布《尤卡莱莉与无妄巢穴：终极版》缺席 Xbox 平台，技术难题成绊脚石。新游方面，《No Asteroids》与《SHRED A BILLION》合作增量游戏热度不减，硬核潜艇模拟《潜渊症》迎来免费更新。独立游戏圈这波动态属实有点东西，宅友们先看为敬(・∀・)</p>
-
-<p>rss · indienova · 12月2日 06:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#indie games</code>, <code class="language-plaintext highlighter-rouge">#industry news</code>, <code class="language-plaintext highlighter-rouge">#Steam Awards</code>, <code class="language-plaintext highlighter-rouge">#game events</code>, <code class="language-plaintext highlighter-rouge">#DLC announcement</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-2"></a></p>
-<h3 id="悬疑冒险流光罪影killuminate定档-2027-秋季双视角要素拉满-️-7010"><a href="https://www.gcores.com/articles/222971">悬疑冒险《流光罪影：KILLUMINATE》定档 2027 秋季，双视角要素拉满</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/222971" target="_blank" rel="noopener noreferrer">
-<img src="https://image.gcores.com/77b4ec3e07dc092d002182732886c019-560-344.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="悬疑冒险《流光罪影：KILLUMINATE》定档 2027 秋季，双视角要素拉满：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：《流光罪影：KILLUMINATE》由 NOVECT 打造，宣布将于 2027 年秋季登陆 PS5、Switch 和 Steam 全球同步发售。游戏采用“侦探篇”与“罪人篇”双视角叙事，玩家既是现场清理者也能从罪人角度追查真相。官方已公开序章预告、角色介绍及声优阵容，Steam 愿望单现已开放。现代东京背景下的悬疑冒险，剧情和角色设定属实有点东西，期待这波推理体验能带来新鲜感(・∀・)</p>
-
-<p>rss · 机核 · 12月2日 01:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#悬疑冒险</code>, <code class="language-plaintext highlighter-rouge">#新作发布</code>, <code class="language-plaintext highlighter-rouge">#角色介绍</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#发售预告</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-3"></a></p>
-<h3 id="类魂动作新作牵念星芒杀进未来废墟战场-️-7010"><a href="https://www.gcores.com/articles/222974">类魂动作新作《牵念星芒》杀进未来废墟战场！</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/222974" target="_blank" rel="noopener noreferrer">
-<img src="https://image.gcores.com/ff23c3eb66afda8ee14d9d825b523b3a-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="类魂动作新作《牵念星芒》杀进未来废墟战场！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：FURYU 在 INDIE Live Expo 正式公布了类魂动作游戏《牵念星芒 ASTERCORD》，设定在未来因战争崩坏的世界。玩家操控枪械高手亚斯塔与近战战士玛莉诺，二人融合切换战斗风格，击退幽魔。游戏核心是玛莉诺人格逐渐消逝的悲壮故事，战斗与离别交织，情感要素拉满。Steam 版《恸哭幽光》也同步开启促销联动。先看为敬，这波类魂动作不仅要素丰富，还带点催泪味，喜欢硬核又想感受人性挣扎的玩家值得关注(・ω・)ノ</p>
-
-<p>rss · 机核 · 12月2日 00:45</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#类魂动作</code>, <code class="language-plaintext highlighter-rouge">#新作公布</code>, <code class="language-plaintext highlighter-rouge">#剧情介绍</code>, <code class="language-plaintext highlighter-rouge">#角色设定</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code></p>
-
-<hr />
-
-<h2 id="可爱老鼠">可爱老鼠</h2>
-
-<p><a id="item-cute-mice-1"></a></p>
-<h3 id="麻糬和奇普的温柔小打闹-️-7010"><a href="https://bsky.app/profile/cycloserine.bsky.social/post/3n3pcayx3dk2y">麻糬和奇普的温柔小打闹</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/cycloserine.bsky.social/post/3n3pcayx3dk2y" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ricpsxrpiyg45sncbraaimds/bafkreifgpmjoghu65lppqrkixp6zkzgrq73q4hssrduk35oipx6xpjoxfe" alt="麻糬和奇普的温柔小打闹：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/cycloserine.bsky.social/post/3n3pcayx3dk2y" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ricpsxrpiyg45sncbraaimds/bafkreidoplmowdv5pw6zpzipp75q7gjlntqqndvfiqleuuihqir32yao4e" alt="麻糬和奇普的温柔小打闹：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>哎哟喂，我的小宝贝麻糬和奇普被抓到正在温柔地“打闹”呢！麻糬刚刚帮奇普梳理脸上的毛，奇普躺着把小爪子都举起来了，俩小家伙眼睛都眯成一条线，姨姨的心都要化啦，慢点玩没人抢，救命呀！(っ˘ω˘ς )</p>
-
-<p>bluesky · Bluesky · #petrats · 12月2日 17:34</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute moment</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#grooming</code>, <code class="language-plaintext highlighter-rouge">#playful</code></p>
 
 <hr />
 
