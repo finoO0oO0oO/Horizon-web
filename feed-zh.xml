@@ -3,9 +3,180 @@
   <title>Fino 的晨间地平线 - 中文摘要</title>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/feed-zh.xml" rel="self"/>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/"/>
-  <updated>2026-12-10T20:37:08+09:00</updated>
+  <updated>2026-12-11T08:57:52+09:00</updated>
   <id>https://finoo0oo0oo.github.io/Horizon-web/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-11 (ZH)</title>
+    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/11/summary-zh.html"/>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/11/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>从 87 条内容中筛选出 8 条重要资讯。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Agent 开发</strong></p>
+<ol>
+  <li><a href="#item-agent-dev-1">sqlite-utils 4.3 迁移 CLI：用 migrations.py 重复应用 SQLite 表结构变更</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-agent-dev-2">在 Datasette 中运行 Qwen 等本地 LLM：datasette-llama-server 插件</a> ⭐️ 7.0/10</li>
+</ol>
+
+<p><strong>独立游戏</strong></p>
+<ol>
+  <li><a href="#item-indie-games-1">《地渊珠宝匠》正式上线：赌石+暗黑神秘学，这波心流有点东西</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-indie-games-2">取消试玩防 AI 克隆，《Drunken Goddess Reflux》照样卖破百万！</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-indie-games-3">不是越狱动作片！《Prison Queen》用嘴炮杀出监狱</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-indie-games-4">不是恋爱游戏！日本独立游戏《Pubes》让你当一根阴毛搞破坏</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>可爱老鼠</strong></p>
+<ol>
+  <li><a href="#item-cute-mice-1">纸堆上的煎蛋小食堂开张啦</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-cute-mice-2">从 T 恤腋下探出头的小白灰鼠</a> ⭐️ 6.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-agent-开发">AI Agent 开发</h2>
+
+<p><a id="item-agent-dev-1"></a></p>
+<h3 id="sqlite-utils-43-迁移-cli用-migrationspy-重复应用-sqlite-表结构变更-️-7010"><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">sqlite-utils 4.3 迁移 CLI：用 migrations.py 重复应用 SQLite 表结构变更</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/" target="_blank" rel="noopener noreferrer">
+<img src="https://img.youtube.com/vi/cHWTj4e5B2Q/maxresdefault.jpg" alt="sqlite-utils 4.3 迁移 CLI：用 migrations.py 重复应用 SQLite 表结构变更：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>Simon Willison 演示了 sqlite-utils 4.3 新增的迁移 CLI：通过 `–record`（简写 `-R`）把建表、加列等操作写入 `migrations.py` 文件，再用 `sqlite-utils migrate` 将这些变更应用到同一数据库的其他副本。作者称迁移功能最早在 2026 年 7 月的 sqlite-utils 4.0 中加入，4.3 才补上创建迁移文件的命令行入口。内容以视频演示为主，正文只给出简短示例，未提供实测结果或性能数据。</p>
+
+<p>rss · Simon Willison · 12月10日 23:29</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#sqlite-utils</code>, <code class="language-plaintext highlighter-rouge">#schema-migrations</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#cli</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code></p>
+
+<hr />
+
+<p><a id="item-agent-dev-2"></a></p>
+<h3 id="在-datasette-中运行-qwen-等本地-llmdatasette-llama-server-插件-️-7010"><a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">在 Datasette 中运行 Qwen 等本地 LLM：datasette-llama-server 插件</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Dec/9/running-local-llms/" target="_blank" rel="noopener noreferrer">
+<img src="https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg" alt="在 Datasette 中运行 Qwen 等本地 LLM：datasette-llama-server 插件：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>Simon Willison 介绍了全新 Datasette 插件 datasette-llama-server，它通过 llama.cpp 的 llama-server 子进程在本地提供模型，并可经 Datasette Agent 进行提示。视频演示了用 Qwen 3.5 4B（2.7 GB）和 Qwen 4 35B-A3B（58.8 GB）探索数据、回答问题，并用 Datasette Apps 构建自定义仪表盘；模型安装后整个过程可完全离线运行。文中给出了在 Mac 上启动 Datasette 的具体命令，以及下载示例 content.db 的方式。该内容为简短的视频公告，未提供基准测试或生产环境注意事项。</p>
+
+<p>rss · Simon Willison · 12月9日 23:56</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#local-llms</code>, <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#llama.cpp</code>, <code class="language-plaintext highlighter-rouge">#qwen</code>, <code class="language-plaintext highlighter-rouge">#offline-ai</code></p>
+
+<hr />
+
+<h2 id="独立游戏">独立游戏</h2>
+
+<p><a id="item-indie-games-1"></a></p>
+<h3 id="地渊珠宝匠正式上线赌石暗黑神秘学这波心流有点东西-️-8010"><a href="https://www.gcores.com/articles/223378">《地渊珠宝匠》正式上线：赌石+暗黑神秘学，这波心流有点东西</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223378" target="_blank" rel="noopener noreferrer">
+<img src="https://image.gcores.com/249a640256de2baab4979ef1e15e4392-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="《地渊珠宝匠》正式上线：赌石+暗黑神秘学，这波心流有点东西：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：独立游戏《地渊珠宝匠》12 月 10 日 11:00 正式上线 Steam，首发折扣价 48.4 元。玩家在法顿霍姆经营旧珠宝店，体验赌石、切割、首饰 DIY 与店铺经营闭环，正式版矿石扩至 157 种，新增项链、耳环、冠冕等饰品类型，并同步开放创意工坊。游戏由 00 后开发者“灯蠕虫”一人包揽程序、美术与剧本，从 21 天 GameJam 原型起步，还加入了防眩晕与弱恐怖模式。小编只能说，赌石加神秘学，这组合属实有点东西(・∀・)。</p>
+
+<p>rss · 机核 · 12月10日 15:22</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#开发者访谈</code>, <code class="language-plaintext highlighter-rouge">#模拟经营</code>, <code class="language-plaintext highlighter-rouge">#赌石机制</code>, <code class="language-plaintext highlighter-rouge">#GameJam</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-2"></a></p>
+<h3 id="取消试玩防-ai-克隆drunken-goddess-reflux照样卖破百万-️-6010"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQNlN0ZzBNbXZLbzNYNlpZakEyVzBjaFJDWHZOdkJ1OHhwbkVxMXpaSkFoRjhJOExLSFFUN3VCYmtEMldoS2tqLXhQMTl4ekx4eGQzWVgxLVIzVHViZ096TU1vT0FfNlhOWXREa1gtS2hMVF9NdHI4R2VmbTVuV0VMUFFfeEhCQkxxeC1PMXVR?oc=5">取消试玩防 AI 克隆，《Drunken Goddess Reflux》照样卖破百万！</a> ⭐️ 6.0/10</h3>
+
+<p>本报讯：独立游戏《Drunken Goddess Reflux》销量突破百万份，而它此前为防 AI 克隆取消了试玩版。据 IGN 报道，这波“未上先防”的操作并未挡住玩家热情，百万销量属实有点东西。小编只能说，防克隆和卖爆同时达成，这剧情走向(・∀・)</p>
+
+<p>rss · 独立游戏发现 · 12月10日 17:52</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#销量里程碑</code>, <code class="language-plaintext highlighter-rouge">#AI克隆争议</code>, <code class="language-plaintext highlighter-rouge">#新作动态</code>, <code class="language-plaintext highlighter-rouge">#试玩版取消</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-3"></a></p>
+<h3 id="不是越狱动作片prison-queen用嘴炮杀出监狱-️-6010"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE85aGE0NXEtalBTY3F4ZWpNNzVLUzN3VUdCV051b0loa3VwMXBPOFpodXo3Y1lyX0lPUmpTVEg3cmNYM2pqeFhUekQ3SENsU0ZmYTFiSzNEYTQ4ZUN4?oc=5">不是越狱动作片！《Prison Queen》用嘴炮杀出监狱</a> ⭐️ 6.0/10</h3>
+
+<p>本报讯：韩国独立游戏《Prison Queen》已正式发售，主打越狱题材，但核心玩法不是潜行或动作，而是言语对决。玩家要靠嘴炮在监狱里杀出一条路，这设定属实有点东西。目前来源仅给出标题级信息，具体玩法细节和平台尚未披露，小编只能说：先看为敬 (・∀・)</p>
+
+<p>rss · 独立游戏发现 · 12月10日 05:48</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#韩国独立游戏</code>, <code class="language-plaintext highlighter-rouge">#新作发售</code>, <code class="language-plaintext highlighter-rouge">#言语对决</code>, <code class="language-plaintext highlighter-rouge">#越狱题材</code>, <code class="language-plaintext highlighter-rouge">#简讯</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-4"></a></p>
+<h3 id="不是恋爱游戏日本独立游戏pubes让你当一根阴毛搞破坏-️-6010"><a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMWp2QWFPYl9mQk50N2VOUksxbFEtR0hGMzNhZTkxRXQzdi1nNGx3Rnd2SDJVSzZuX3h3dkt3WXFnWlEyOVdrQnhDSzVuRTdOTFNEQ2djX1VpbWZpZjFzYmMxc0tVRWtVV0V5MGt4U1hzQS16eW1Ud2lIUTBCSDQ5OTZWSVg5OEZRT1VYMHRnZTBvU202eTFtQlotdElLLUV0akVqN3dPSlhuWXNMZnRpdWI2a09fVjBPelVnZVRCQ2g4QzBCZzFkVkl0T2hOUS1aMUVmUjJMMjZNM3Y4ZE03bTl2MFN1OW1nemc?oc=5">不是恋爱游戏！日本独立游戏《Pubes》让你当一根阴毛搞破坏</a> ⭐️ 6.0/10</h3>
+
+<p>本报讯：AUTOMATON 报道了一款日本独立游戏《Pubes》，玩家将扮演一根字面意义上的阴毛，目标是设法破坏主人与女友的恋爱关系。重点来了，这设定属实有点东西，类型反差直接拉满。目前来源仅给出标题与链接，玩法细节、开发者信息和发售状态都还没影，小编只能说先看为敬，别急着脑补成恋爱模拟 (・∀・)。</p>
+
+<p>rss · 独立游戏发现 · 12月10日 09:12</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#日本</code>, <code class="language-plaintext highlighter-rouge">#猎奇概念</code>, <code class="language-plaintext highlighter-rouge">#恋爱破坏</code>, <code class="language-plaintext highlighter-rouge">#新作报道</code></p>
+
+<hr />
+
+<h2 id="可爱老鼠">可爱老鼠</h2>
+
+<p><a id="item-cute-mice-1"></a></p>
+<h3 id="纸堆上的煎蛋小食堂开张啦-️-8010"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n4dh65jipc23">纸堆上的煎蛋小食堂开张啦</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n4dh65jipc23" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2n53blk7odw5d3fijy7fcbk/bafkreie2uiaeuqralyqlyqwnvp6gg2km6d4ey2nsanli6sipefravcyi6i" alt="纸堆上的煎蛋小食堂开张啦：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，Carrot 和 Esk 这两只小宝贝，居然在撕碎的纸堆上开起了煎蛋小食堂！大块头黑鼠 Carrot 和娇小的黑白鼠 Esk 凑在一起享用煎蛋，画面光是想想就软乎乎的 (´,,•ω•,,)♡。旁边还悄悄探进 Toffee 舅舅的大尾巴来凑热闹，一家鼠整整齐齐，姨姨的心都要化啦，慢点吃没人抢呀——救命，这也太可爱了吧！</p>
+
+<p>bluesky · Bluesky · #petrats · 12月10日 17:55</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#宠物大鼠</code>, <code class="language-plaintext highlighter-rouge">#日常喂食</code>, <code class="language-plaintext highlighter-rouge">#煎蛋</code>, <code class="language-plaintext highlighter-rouge">#多鼠同框</code>, <code class="language-plaintext highlighter-rouge">#轻松可爱</code></p>
+
+<hr />
+
+<p><a id="item-cute-mice-2"></a></p>
+<h3 id="从-t-恤腋下探出头的小白灰鼠-️-6010"><a href="https://infosec.exchange/@medwds/117764463071801475">从 T 恤腋下探出头的小白灰鼠</a> ⭐️ 6.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://infosec.exchange/@medwds/117764463071801475" target="_blank" rel="noopener noreferrer">
+<img src="https://media.infosec.exchange/infosec.exchange/media_attachments/files/117/764/459/130/569/767/original/6569dcbd62ebbb27.jpeg" alt="从 T 恤腋下探出头的小白灰鼠：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>哎哟喂，这只白灰色的小宝贝居然从 Martin 的 T 恤腋下探出小脑袋来，位置选得也太刁钻了吧 (´,,•ω•,,)♡ 原帖说是这周的 ThrowbackThursday 心头好，看来是珍藏已久的可爱瞬间呢。姨姨的心都要化啦，救命！</p>
+
+<p>rss · Mastodon · #rats · 12月10日 22:51</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#宠物鼠</code>, <code class="language-plaintext highlighter-rouge">#ThrowbackThursday</code>, <code class="language-plaintext highlighter-rouge">#白灰色</code>, <code class="language-plaintext highlighter-rouge">#探出头</code>, <code class="language-plaintext highlighter-rouge">#T恤</code></p>
+
+<hr />
+
+<!-- horizon-media:1 -->
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-10 (ZH)</title>
@@ -959,177 +1130,6 @@
 <p>bluesky · Bluesky · pet rats · 12月5日 01:01</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#relaxing</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#rattery</code></p>
-
-<hr />
-
-<!-- horizon-media:1 -->
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-04 (ZH)</title>
-    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/04/summary-zh.html"/>
-    <updated>2026-12-04T00:00:00+09:00</updated>
-    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/04/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>从 64 条内容中筛选出 8 条重要资讯。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Agent 开发</strong></p>
-<ol>
-  <li><a href="#item-agent-dev-1">Datasette Charts：Datasette Advent 第二天</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-agent-dev-2">引用 Matthew Prince 关于后量子密码学的呼吁</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-agent-dev-3">手搓 ASP.NET Core MCP 服务：从零实现模型上下文协议 - CSDN</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>独立游戏</strong></p>
-<ol>
-  <li><a href="#item-indie-games-1">高校游戏脑洞杀进 2026 星图游戏嘉年华，未来之星要素拉满！</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-indie-games-2">布鲁诺·拉图尔视觉化理论杀进科学与游戏界！</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-indie-games-3">《咒物酱：桌面诅咒宝宝》杀进 Steam，90 年代复古放置要素拉满</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>可爱老鼠</strong></p>
-<ol>
-  <li><a href="#item-cute-mice-1">小宝贝 Quercy 探险早餐盒</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-cute-mice-2">回家后的可爱小访客</a> ⭐️ 7.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-agent-开发">AI Agent 开发</h2>
-
-<p><a id="item-agent-dev-1"></a></p>
-<h3 id="datasette-chartsdatasette-advent-第二天-️-7010"><a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">Datasette Charts：Datasette Advent 第二天</a> ⭐️ 7.0/10</h3>
-
-<p>Datasette Charts 是一个为 Datasette 开发的新插件，能够根据数据形态自动推荐合适的图表类型。作者通过视频演示，展示了如何利用该插件对 iNaturalist 的棕鹈鹕观测数据进行多种图表（地图、折线图、柱状图、日历热图和箱线图）探索，体现了该插件在数据可视化和数据探索中的实用价值。</p>
-
-<p>rss · Simon Willison · 12月2日 23:59</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#plugin</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#data-exploration</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-2"></a></p>
-<h3 id="引用-matthew-prince-关于后量子密码学的呼吁-️-6010"><a href="https://simonwillison.net/2026/Dec/3/matthew-prince/">引用 Matthew Prince 关于后量子密码学的呼吁</a> ⭐️ 6.0/10</h3>
-
-<p>Cloudflare 首席执行官 Matthew Prince 强调了向后量子密码学标准过渡的紧迫性，这一观点源自亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文等科技巨头联合声明。该声明呼吁加快加密系统的升级以应对未来安全挑战，但未提供具体的技术实现细节或操作指南，限制了其实用性。</p>
-
-<p>rss · Simon Willison · 12月3日 05:06</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#encryption</code>, <code class="language-plaintext highlighter-rouge">#post-quantum cryptography</code>, <code class="language-plaintext highlighter-rouge">#security</code>, <code class="language-plaintext highlighter-rouge">#ai-security-research</code>, <code class="language-plaintext highlighter-rouge">#cloudflare</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-3"></a></p>
-<h3 id="手搓-aspnet-core-mcp-服务从零实现模型上下文协议---csdn-️-6010"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE52V0E5VkRPM19XUE83NFBRb3dGSUZWWlJpUmsxMXF3TEJnOG44N05zNjE4NlVTOHpuVWRwa0lLTDI1Y0Vac2xXLTRlSEFEaDd2QkNkSERqRnBNa2c2bVdJ?oc=5">手搓 ASP.NET Core MCP 服务：从零实现模型上下文协议 - CSDN</a> ⭐️ 6.0/10</h3>
-
-<p>该文章详细介绍了如何从零开始使用 ASP.NET Core 手动实现模型上下文协议（MCP）服务，重点讲解了协议的设计与实现方法。文章适合希望深入理解 MCP 协议并在实际项目中应用的开发者，提供了实用的代码示例和开发思路，但未涉及突破性创新或广泛兼容性讨论。</p>
-
-<p>rss · Agent 开发新闻 · 12月3日 07:27</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#ASP.NET Core</code>, <code class="language-plaintext highlighter-rouge">#MCP</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code>, <code class="language-plaintext highlighter-rouge">#practical implementation</code>, <code class="language-plaintext highlighter-rouge">#model context protocol</code></p>
-
-<hr />
-
-<h2 id="独立游戏">独立游戏</h2>
-
-<p><a id="item-indie-games-1"></a></p>
-<h3 id="高校游戏脑洞杀进-2026-星图游戏嘉年华未来之星要素拉满-️-8010"><a href="https://www.yystv.cn/p/14699">高校游戏脑洞杀进 2026 星图游戏嘉年华，未来之星要素拉满！</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.yystv.cn/p/14699" target="_blank" rel="noopener noreferrer">
-<img src="https://alioss.yystv.cn/doc/14699/cbd29e4595eb1977a703fd077c2ae2a4.jpeg_mw680water" alt="高校游戏脑洞杀进 2026 星图游戏嘉年华，未来之星要素拉满！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：2026 星图游戏嘉年华将于 12 月 18 日至 20 日在上海西岸国际会展中心举办，重磅展出多所顶尖高校和 Hit Academy 学生原创游戏。清华、北影、交大等名校带来解谜、肉鸽、视觉小说等多样作品，开拓芯支持的 15 款投资项目也涵盖策略、动作、模拟等多类型。重点来了，这波高校创作站和新锐力量齐聚，未来游戏圈新星的脑洞和实力属实有点东西，先看为敬(・∀・)</p>
-
-<p>rss · 游研社 · 12月3日 05:10</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#高校游戏作品</code>, <code class="language-plaintext highlighter-rouge">#游戏嘉年华</code>, <code class="language-plaintext highlighter-rouge">#学生原创</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#游戏创新</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-2"></a></p>
-<h3 id="布鲁诺拉图尔视觉化理论杀进科学与游戏界-️-8010"><a href="https://indienova.com/indie-game-news/sunset-sway-bruno-latour-visualisation-and-cognition-drawing-things-together/">布鲁诺·拉图尔视觉化理论杀进科学与游戏界！</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://indienova.com/indie-game-news/sunset-sway-bruno-latour-visualisation-and-cognition-drawing-things-together/" target="_blank" rel="noopener noreferrer">
-<img src="https://hivebak.indienova.com/farm/article/headpic/2026/12/head-9007P8-bruno-latour-visualisation-and-cognition-drawing-things-together.jpg" alt="布鲁诺·拉图尔视觉化理论杀进科学与游戏界！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：布鲁诺·拉图尔的经典论文《视觉化与认知：把事物画在一起》系统梳理了铭文（信息固定媒介）在科学知识形成中的核心作用，强调视觉化不仅是简单复制，而是带有展示性和说服性的再表达。文章还探讨了游戏作为新兴界面媒介的潜力，如何在数字时代延续并创新科学与文化的视觉化传统。重点来了，拉图尔的理论为理解科学与游戏的交汇提供了跨学科的桥梁，也让我们重新审视游戏不仅是娱乐，更是思想与认知的活跃场域(・∀・)。</p>
-
-<p>rss · indienova · 12月3日 06:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#布鲁诺·拉图尔</code>, <code class="language-plaintext highlighter-rouge">#视觉化</code>, <code class="language-plaintext highlighter-rouge">#认知</code>, <code class="language-plaintext highlighter-rouge">#科学史</code>, <code class="language-plaintext highlighter-rouge">#游戏研究</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-3"></a></p>
-<h3 id="咒物酱桌面诅咒宝宝杀进-steam90-年代复古放置要素拉满-️-7010"><a href="https://www.gcores.com/articles/223085">《咒物酱：桌面诅咒宝宝》杀进 Steam，90 年代复古放置要素拉满</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223085" target="_blank" rel="noopener noreferrer">
-<img src="https://image.gcores.com/554061a3020e130ea42663daf817fc79-1232-706.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="《咒物酱：桌面诅咒宝宝》杀进 Steam，90 年代复古放置要素拉满：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：日本独立工作室 C#4R4CT3R 公开了第二款游戏《咒物酱：桌面诅咒宝宝》，这是一款带有 90 年代复古风的放置游戏。玩家可以在桌面上布置诅咒宝宝的小屋，陪伴它们打盹、玩耍，甚至偶尔诅咒来访的客人。游戏已在 INDIE Live Expo 2026.12.1 首发预告，Steam 页面开放愿望单预约。小编只能说，这波既恐怖又可爱的桌面伴侣设定，属实有点东西，喜欢复古诡异风的朋友先看为敬(・∀・)</p>
-
-<p>rss · 机核 · 12月3日 07:44</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#新作发布</code>, <code class="language-plaintext highlighter-rouge">#放置游戏</code>, <code class="language-plaintext highlighter-rouge">#角色设计</code>, <code class="language-plaintext highlighter-rouge">#90年代复古</code></p>
-
-<hr />
-
-<h2 id="可爱老鼠">可爱老鼠</h2>
-
-<p><a id="item-cute-mice-1"></a></p>
-<h3 id="小宝贝-quercy-探险早餐盒-️-7010"><a href="https://bsky.app/profile/mwl.io/post/3n3roa3vzac2r">小宝贝 Quercy 探险早餐盒</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/mwl.io/post/3n3roa3vzac2r" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kycoixb2auymghmpm7i266i7/bafkreigxdzuztbzm3zz3zmm6x7udvxzp4wlbxn6xpctcgbx4c4jgue466q" alt="小宝贝 Quercy 探险早餐盒：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>哎哟喂，我家 Quercy 小宝贝从它的“午睡盒子”里探出头来，认真调查这只“拇指怪兽”今早在忙啥呢！Fermi 乖乖当后援，Truffle 则优雅地坐观其变，姨姨的心都要化啦，这么有秩序的小团队，慢点探险没人抢，救命呀！(っ˘ω˘ς )</p>
-
-<p>bluesky · Bluesky · #petrats · 12月3日 16:14</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#playful</code>, <code class="language-plaintext highlighter-rouge">#three rats</code></p>
-
-<hr />
-
-<p><a id="item-cute-mice-2"></a></p>
-<h3 id="回家后的可爱小访客-️-7010"><a href="https://bsky.app/profile/izabellaphillips.bsky.social/post/3n3pvscxbgk2i">回家后的可爱小访客</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/izabellaphillips.bsky.social/post/3n3pvscxbgk2i" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sht7x7ky4v3uvvdtr6sxwv24/bafkreicra5migtcpfthqgajwfrlloyn4d44nosnnmgnndrjw53nkwphfz4" alt="回家后的可爱小访客：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>两只黑白相间的小母鼠在蓝白色的便携箱里好奇地向镜头打招呼，刚回家就这么乖巧，真是让人心都化了，救命 (｡♥‿♥｡)</p>
-
-<p>bluesky · Bluesky · #petrats · 12月2日 23:24</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#carrier</code>, <code class="language-plaintext highlighter-rouge">#animals</code></p>
 
 <hr />
 
