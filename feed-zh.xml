@@ -3,9 +3,168 @@
   <title>Fino 的晨间地平线 - 中文摘要</title>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/feed-zh.xml" rel="self"/>
   <link href="https://finoo0oo0oo.github.io/Horizon-web/"/>
-  <updated>2026-12-11T21:22:36+09:00</updated>
+  <updated>2026-12-12T21:28:00+09:00</updated>
   <id>https://finoo0oo0oo.github.io/Horizon-web/</id>
   
+  
+  <entry>
+    <title>Horizon Summary: 2026-12-12 (ZH)</title>
+    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/12/summary-zh.html"/>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/12/summary-zh.html</id>
+    <content type="html"><![CDATA[ <blockquote>
+  <p>从 88 条内容中筛选出 6 条重要资讯。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Agent 开发</strong></p>
+<ol>
+  <li><a href="#item-agent-dev-1">datasette-graphql 3.2a0 发布：为 Datasette Agent 增加 GraphQL 查询构建支持</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>独立游戏</strong></p>
+<ol>
+  <li><a href="#item-indie-games-1">TGA 2026 现场：GTA6 八奖横扫，影之刃零拿下最佳动作</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-indie-games-2">念愿成真！《鬼灵精探》定档 2027 年 3 月 10 日，Steam 试玩版已上线</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-indie-games-3">Miss Behaviour 杀进 WePlay！恐怖新厂牌阵容要素拉满</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>可爱老鼠</strong></p>
+<ol>
+  <li><a href="#item-cute-mice-1">Toffee 叔叔独挑婴儿辅食大梁</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-cute-mice-2">三座小白山丘排排睡</a> ⭐️ 8.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-agent-开发">AI Agent 开发</h2>
+
+<p><a id="item-agent-dev-1"></a></p>
+<h3 id="datasette-graphql-32a0-发布为-datasette-agent-增加-graphql-查询构建支持-️-6010"><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">datasette-graphql 3.2a0 发布：为 Datasette Agent 增加 GraphQL 查询构建支持</a> ⭐️ 6.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener noreferrer">
+<img src="https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg" alt="datasette-graphql 3.2a0 发布：为 Datasette Agent 增加 GraphQL 查询构建支持：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>Simon Willison 宣布发布 datasette-graphql 3.2a0，该版本为 Datasette Agent 增加支持，可借助 AI 辅助构建 GraphQL 查询。datasette-graphql 插件为 Datasette 提供 GraphQL 端点，使开发者能对 SQLite 中的数据执行 GraphQL 查询。作者通过一段演示视频展示了插件与 Datasette Agent 的配合使用，其中包括 GPT-6.3 Astra 针对其误做反规范化的鹈鹕数据给出变通方案。原帖内容简短，以发布公告和视频演示为主，未提供代码或详细教程。</p>
+
+<p>rss · Simon Willison · 12月11日 23:52</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#graphql</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#plugin-release</code>, <code class="language-plaintext highlighter-rouge">#datasette-agent</code></p>
+
+<hr />
+
+<h2 id="独立游戏">独立游戏</h2>
+
+<p><a id="item-indie-games-1"></a></p>
+<h3 id="tga-2026-现场gta6-八奖横扫影之刃零拿下最佳动作-️-7010"><a href="https://www.yystv.cn/p/14744">TGA 2026 现场：GTA6 八奖横扫，影之刃零拿下最佳动作</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.yystv.cn/p/14744" target="_blank" rel="noopener noreferrer">
+<img src="https://alioss.yystv.cn/doc/14744/726b6858764283b95fbc96dbc61f7c24.jpeg_mw680water" alt="TGA 2026 现场：GTA6 八奖横扫，影之刃零拿下最佳动作：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：2026 年 TGA 在洛杉矶孔雀剧院落幕，《GTA6》一举拿下年度游戏、最佳游戏指导、最佳叙事等八座奖杯，仅最佳美术指导被《塞尔达传说：时之笛》重制版争走。重点来了：《影之刃零》在欧美观众居多的现场呼声最高，最终斩获最佳动作游戏，梁其伟的获奖感言也颇具分量。据悉，今年 160 家常规评委媒体中，中文媒体仅五家，占比约 3%。小编只能说，奖项悬念少了，但开发者发言和播片看点反而更足，这波属实有点东西 (・∀・)。</p>
+
+<p>rss · 游研社 · 12月12日 05:20</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#TGA现场观察</code>, <code class="language-plaintext highlighter-rouge">#行业评论</code>, <code class="language-plaintext highlighter-rouge">#开发者发声</code>, <code class="language-plaintext highlighter-rouge">#中文媒体代表性</code>, <code class="language-plaintext highlighter-rouge">#颁奖礼复盘</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-2"></a></p>
+<h3 id="念愿成真鬼灵精探定档-2027-年-3-月-10-日steam-试玩版已上线-️-6010"><a href="https://www.gcores.com/articles/223442">念愿成真！《鬼灵精探》定档 2027 年 3 月 10 日，Steam 试玩版已上线</a> ⭐️ 6.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223442" target="_blank" rel="noopener noreferrer">
+<img src="https://image.gcores.com/9b1aaa810f020b6e6c0e475250a9be28-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="念愿成真！《鬼灵精探》定档 2027 年 3 月 10 日，Steam 试玩版已上线：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：Daedalic 与 Three Headed Monkey Studios 在德国独立游戏展示会上宣布，致敬 90 年代点击式冒险的《鬼灵精探》将于 2027 年 3 月 10 日发售，Steam 试玩版现已推出。玩家扮演琪琪，在会说话的南瓜恶魔 Baron Butt(er)nut 陪伴下闯亡灵领域找奶奶，手绘像素、黑色幽默与经典道具谜题要素拉满。小编只能说，这波复古味属实有点东西 (・∀・)</p>
+
+<p>rss · 机核 · 12月12日 10:31</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#点击式冒险</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#发售资讯</code>, <code class="language-plaintext highlighter-rouge">#试玩版</code>, <code class="language-plaintext highlighter-rouge">#像素手绘</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-3"></a></p>
+<h3 id="miss-behaviour-杀进-weplay恐怖新厂牌阵容要素拉满-️-5010"><a href="https://www.gcores.com/articles/223440">Miss Behaviour 杀进 WePlay！恐怖新厂牌阵容要素拉满</a> ⭐️ 5.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223440" target="_blank" rel="noopener noreferrer">
+<img src="https://image.gcores.com/e1abc28cd8050f7e3c6d56be65429eb9-700-467.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="Miss Behaviour 杀进 WePlay！恐怖新厂牌阵容要素拉满：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：Behaviour Interactive 旗下独立恐怖发行品牌 Miss Behaviour 亮相 WePlay 2026，携《镜杀》《恐怖蜥蜴》《喜鹊先生贪心卡牌》《甜甜圈惊魂》等阵容登场。更劲爆的是，音乐恐怖冒险新作《勿惧弦外》已登陆 Steam、PS5 和 Xbox Series X|S，Steam 限时捆绑包 28%折扣截至 2027 年 1 月 4 日。小编只能说，这波恐怖全家桶属实有点东西(・∀・)</p>
+
+<p>rss · 机核 · 12月12日 02:00</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立恐怖游戏</code>, <code class="language-plaintext highlighter-rouge">#发行品牌</code>, <code class="language-plaintext highlighter-rouge">#WePlay</code>, <code class="language-plaintext highlighter-rouge">#新作资讯</code>, <code class="language-plaintext highlighter-rouge">#Steam</code></p>
+
+<hr />
+
+<h2 id="可爱老鼠">可爱老鼠</h2>
+
+<p><a id="item-cute-mice-1"></a></p>
+<h3 id="toffee-叔叔独挑婴儿辅食大梁-️-8010"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n44juiqmdc2w">Toffee 叔叔独挑婴儿辅食大梁</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n44juiqmdc2w" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2n53blk7odw5d3fijy7fcbk/bafkreibitppsgxgjdav72pcirgn5adhokax3p72uaab2vsc6zaoax6xm7a" alt="Toffee 叔叔独挑婴儿辅食大梁：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p><strong>鼠鼠补选</strong>：原帖并非今天发布，今日选出一条未在前三天刊登的可爱内容。</p>
+
+<p>几只小 rats 对着婴儿辅食不感兴趣，哪怕亲眼看过 Uncle Toffee 吃得津津有味好几次，也依然不买账 (´,,•ω•,,)♡。于是这份火鸡红薯泥的重任，只好落在 Toffee 叔叔一个人肩上——他从破旧的粉紫色吊床里探出身子，够向那盘橙色小食：煮熟的胡萝卜块，外加一坨火鸡红薯泥。哎哟喂，小小一只鼠扛起整碗辅食，姨姨的心都要化啦，慢点吃没人抢，救命！</p>
+
+<p>bluesky · Bluesky · #petrats · 12月7日 23:55</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#宠物大鼠</code>, <code class="language-plaintext highlighter-rouge">#Toffee</code>, <code class="language-plaintext highlighter-rouge">#婴儿辅食</code>, <code class="language-plaintext highlighter-rouge">#吊床</code>, <code class="language-plaintext highlighter-rouge">#轻松日常</code></p>
+
+<hr />
+
+<p><a id="item-cute-mice-2"></a></p>
+<h3 id="三座小白山丘排排睡-️-8010"><a href="https://bsky.app/profile/doublehelix.bsky.social/post/3n3yn2qmcgs2y">三座小白山丘排排睡</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/doublehelix.bsky.social/post/3n3yn2qmcgs2y" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3a6jnf756mwkrqynhdy4yfta/bafkreihw6wsubdrspmp4xwz3vrb4cu555urqktpbbawhni4lx27um2moiy" alt="三座小白山丘排排睡：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p><strong>鼠鼠补选</strong>：原帖并非今天发布，今日选出一条未在前三天刊登的可爱内容。</p>
+
+<p>哎哟喂，三只白色小宝贝蜷成一排睡着啦，一只挨着一只，像三座连绵的小山丘往天边铺过去 (´,,•ω•,,)♡ 这队形排得也太乖了吧，我的小宝贝们连睡觉都这么有秩序，姨姨的心都要化啦，救命！</p>
+
+<p>bluesky · Bluesky · pet rats · 12月6日 10:41</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#宠物大鼠</code>, <code class="language-plaintext highlighter-rouge">#睡觉</code>, <code class="language-plaintext highlighter-rouge">#白色大鼠</code>, <code class="language-plaintext highlighter-rouge">#可爱日常</code>, <code class="language-plaintext highlighter-rouge">#排排睡</code></p>
+
+<hr />
+
+<!-- horizon-media:1 -->
+ ]]></content>
+  </entry>
   
   <entry>
     <title>Horizon Summary: 2026-12-11 (ZH)</title>
@@ -939,197 +1098,6 @@
 <p>bluesky · Bluesky · #petrats · 12月5日 22:02</p>
 
 <p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute moment</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#feeding</code>, <code class="language-plaintext highlighter-rouge">#Toffee</code></p>
-
-<hr />
-
-<!-- horizon-media:1 -->
- ]]></content>
-  </entry>
-  
-  <entry>
-    <title>Horizon Summary: 2026-12-05 (ZH)</title>
-    <link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/05/summary-zh.html"/>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/05/summary-zh.html</id>
-    <content type="html"><![CDATA[ <blockquote>
-  <p>从 71 条内容中筛选出 9 条重要资讯。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Agent 开发</strong></p>
-<ol>
-  <li><a href="#item-agent-dev-1">openai/openai-agents-python 发布 v1.0.0-alpha.4</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-agent-dev-2">使用 Datasette Lite 在 WebAssembly 中运行 Datasette</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-agent-dev-3">Talk Python：Python 3.15 发布，支持使用 Python 3.11</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-agent-dev-4">Simon Willison 2026 年 11 月赞助者专属通讯</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>独立游戏</strong></p>
-<ol>
-  <li><a href="#item-indie-games-1">Cygames 新品牌首作《崩落之国》杀进轻量动作冒险，操作手感怪怪的却很带感</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-indie-games-2">独立卡牌 Roguelike《千幻牌》Steam 抢先测试开启！</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-indie-games-3">机核发行杀进 2026 BGM 上海站 独立游戏试玩要素拉满</a> ⭐️ 7.0/10</li>
-</ol>
-
-<p><strong>可爱老鼠</strong></p>
-<ol>
-  <li><a href="#item-cute-mice-1">宠物鼠的温暖拥抱</a> ⭐️ 8.0/10</li>
-  <li><a href="#item-cute-mice-2">幸福的宠物鼠周末时光</a> ⭐️ 5.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-agent-开发">AI Agent 开发</h2>
-
-<p><a id="item-agent-dev-1"></a></p>
-<h3 id="openaiopenai-agents-python-发布-v100-alpha4-️-8010"><a href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4">openai/openai-agents-python 发布 v1.0.0-alpha.4</a> ⭐️ 8.0/10</h3>
-
-<p>OpenAI 发布了 openai-agents-python v1.0.0-alpha.4 版本，增强了代理指令处理，支持使用自定义指令替代默认 Codex 基础提示，并新增了对最终答案的 JSON Schema 验证。该版本支持多代理通信，允许连接 MCP 服务器和调用其他代理作为工具，同时实现了会话检查点存储（基于 Redis）和离线测试功能。升级路径包括替换已弃用的 Runner 调用和统一 SQLite 会话数据库的工作者。官方提供了详细的安装说明和示例代码，方便开发者快速集成和使用。作为 alpha 版本，主要面向熟悉该生态的用户。</p>
-
-<p>github · markstuart-oai · 12月4日 03:46</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#openai-agents</code>, <code class="language-plaintext highlighter-rouge">#python-sdk</code>, <code class="language-plaintext highlighter-rouge">#agent-framework</code>, <code class="language-plaintext highlighter-rouge">#json-schema-validation</code>, <code class="language-plaintext highlighter-rouge">#multi-agent-communication</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-2"></a></p>
-<h3 id="使用-datasette-lite-在-webassembly-中运行-datasette-️-8010"><a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">使用 Datasette Lite 在 WebAssembly 中运行 Datasette</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Dec/4/datasette-lite/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg" alt="使用 Datasette Lite 在 WebAssembly 中运行 Datasette：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>Datasette Lite 利用 WebAssembly 和 Pyodide 技术，实现了在浏览器中完全运行 Datasette Python Web 应用。该项目通过实际数据（如 2019 年松鼠普查数据）进行演示，并提供了详尽的文档，方便开发者在客户端进行数据探索和分析。</p>
-
-<p>rss · Simon Willison · 12月4日 23:34</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#webassembly</code>, <code class="language-plaintext highlighter-rouge">#pyodide</code>, <code class="language-plaintext highlighter-rouge">#datasette-lite</code>, <code class="language-plaintext highlighter-rouge">#tutorial</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-3"></a></p>
-<h3 id="talk-pythonpython-315-发布支持使用-python-311-️-6010"><a href="https://simonwillison.net/2026/Dec/4/talk-python/">Talk Python：Python 3.15 发布，支持使用 Python 3.11</a> ⭐️ 6.0/10</h3>
-
-<p>Simon Willison 在最新一期 Talk Python 播客中讨论了 Python 3.15 的发布及其使得可以开始使用 Python 3.11 的相关影响。他还介绍了相关工具如 Datasette Lite 和 Datasette Agent，并分享了实用资源链接。该播客提供了实用见解，但未深入技术细节或代码示例。</p>
-
-<p>rss · Simon Willison · 12月4日 23:54</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#python</code>, <code class="language-plaintext highlighter-rouge">#python-3.15</code>, <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#podcast</code>, <code class="language-plaintext highlighter-rouge">#python-3.11</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-4"></a></p>
-<h3 id="simon-willison-2026-年-11-月赞助者专属通讯-️-6010"><a href="https://simonwillison.net/2026/Dec/4/november/">Simon Willison 2026 年 11 月赞助者专属通讯</a> ⭐️ 6.0/10</h3>
-
-<p>Simon Willison 发布了 2026 年 11 月的赞助者专属通讯，分享了大型语言模型（LLM）的最新发展和工程影响。内容涵盖了 AIE Code Summit 上的 LLM 转折点、LLM 对 Lenny 播客的工程影响、Claude Fable 5.2 的使用体验、针对编码代理的外部沙箱技术，以及 Claude 协助解决黎曼假设的提及。此外，还介绍了 11 月的模型发布情况。通讯提供实用见解，但未包含详细教程或可复用代码。</p>
-
-<p>rss · Simon Willison · 12月4日 18:48</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#newsletter</code>, <code class="language-plaintext highlighter-rouge">#LLM</code>, <code class="language-plaintext highlighter-rouge">#engineering impact</code>, <code class="language-plaintext highlighter-rouge">#model releases</code>, <code class="language-plaintext highlighter-rouge">#practical insights</code></p>
-
-<hr />
-
-<h2 id="独立游戏">独立游戏</h2>
-
-<p><a id="item-indie-games-1"></a></p>
-<h3 id="cygames-新品牌首作崩落之国杀进轻量动作冒险操作手感怪怪的却很带感-️-8010"><a href="http://www.chuapp.com/article/291812.html">Cygames 新品牌首作《崩落之国》杀进轻量动作冒险，操作手感怪怪的却很带感</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="http://www.chuapp.com/article/291812.html" target="_blank" rel="noopener noreferrer">
-<img src="http://img.chuapp.com/wp-content/Picture/2026-12-04/5616b1224a8c3cf9.jpg?imageView2/2/w/700" alt="Cygames 新品牌首作《崩落之国》杀进轻量动作冒险，操作手感怪怪的却很带感：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：Cygames 成立十五周年之际，旗下新品牌 CygamesEdge 推出首作《崩落之国》，由不到 10 人的小团队历时一年半打造。游戏围绕“向下坠落”的核心玩法展开，制作人滨田修一郎透露，为了营造紧张感，特意调整了带有惯性的操作手感，刹车不灵敏，跳跃更考验技巧。美术采用水彩绘本风，剧情通过画面和留白传达，避免冗长对白。虽非传统大厂大作，但这波小而精的尝试属实有点东西，期待后续作品继续带来新鲜感(・∀・)</p>
-
-<p>rss · 触乐 · 12月4日 05:30</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#专访</code>, <code class="language-plaintext highlighter-rouge">#游戏设计</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#Cygames</code>, <code class="language-plaintext highlighter-rouge">#开发复盘</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-2"></a></p>
-<h3 id="独立卡牌-roguelike千幻牌steam-抢先测试开启-️-7010"><a href="https://www.gcores.com/articles/223167">独立卡牌 Roguelike《千幻牌》Steam 抢先测试开启！</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223167" target="_blank" rel="noopener noreferrer">
-<img src="https://image.gcores.com/f1efec0bfdd87f4555dbf97f52051868-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="独立卡牌 Roguelike《千幻牌》Steam 抢先测试开启！：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：《千幻牌》这款由个人开发者初修五打造的独立卡牌 Roguelike 游戏，今日正式在 Steam 开启 Playtest。游戏特色在于千种幻牌自由构筑，玩家可选择战士或法师等多样职业，面对随机事件和不同敌人，每局体验都新鲜刺激。研发团队诚邀玩家反馈卡牌强度与玩法，持续优化内容。小编只能说，这波卡牌构筑要素拉满，喜欢策略和随机挑战的朋友先看为敬(・∀・)！</p>
-
-<p>rss · 机核 · 12月4日 10:15</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#roguelike</code>, <code class="language-plaintext highlighter-rouge">#card game</code>, <code class="language-plaintext highlighter-rouge">#indie game</code>, <code class="language-plaintext highlighter-rouge">#playtest</code>, <code class="language-plaintext highlighter-rouge">#Steam</code></p>
-
-<hr />
-
-<p><a id="item-indie-games-3"></a></p>
-<h3 id="机核发行杀进-2026-bgm-上海站-独立游戏试玩要素拉满-️-7010"><a href="https://www.gcores.com/articles/223099">机核发行杀进 2026 BGM 上海站 独立游戏试玩要素拉满</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223099" target="_blank" rel="noopener noreferrer">
-<img src="https://image.gcores.com/53ca89bd2e3b261005fdf54e7c33f553-7851-4416.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="机核发行杀进 2026 BGM 上海站 独立游戏试玩要素拉满：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：机核发行确认参加 2026 年 12 月 5 日至 6 日举办的 BGM 上海站游戏展，携《爱与机器人维修技术》《恶魔召唤》《神力有限公司》三款独立游戏亮相 G 区独立游戏展区。三款游戏均已公开 Demo，现场可试玩最新版本，Steam 好评率高达 96%。展会地点位于虹桥品汇 B 栋 3 楼，玩家还能体验剧情冒险、肉鸽卡组构建和创新卡牌对战玩法。重点来了，这波独立游戏阵容属实有点东西，喜欢新鲜玩法的朋友不妨现场感受一下(・∀・)。</p>
-
-<p>rss · 机核 · 12月4日 10:00</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#游戏展会</code>, <code class="language-plaintext highlighter-rouge">#试玩体验</code>, <code class="language-plaintext highlighter-rouge">#机核发行</code>, <code class="language-plaintext highlighter-rouge">#BGM上海站</code></p>
-
-<hr />
-
-<h2 id="可爱老鼠">可爱老鼠</h2>
-
-<p><a id="item-cute-mice-1"></a></p>
-<h3 id="宠物鼠的温暖拥抱-️-8010"><a href="https://bsky.app/profile/izabellaphillips.bsky.social/post/3n3uypzyj7k27">宠物鼠的温暖拥抱</a> ⭐️ 8.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/izabellaphillips.bsky.social/post/3n3uypzyj7k27" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sht7x7ky4v3uvvdtr6sxwv24/bafkreidxef4gae6q4tng63ptnjda3ssrlzybjkiq67csue4chvxdzd3vfi" alt="宠物鼠的温暖拥抱：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>看这只大棕色宠物鼠被女孩紧紧抱着，真是暖心又治愈，宠物之间的友谊真是让人感动，救命 (｡♥‿♥｡)</p>
-
-<p>bluesky · Bluesky · #petrats · 12月4日 23:59</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rat</code>, <code class="language-plaintext highlighter-rouge">#hug</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#friendship</code>, <code class="language-plaintext highlighter-rouge">#rodent</code></p>
-
-<hr />
-
-<p><a id="item-cute-mice-2"></a></p>
-<h3 id="幸福的宠物鼠周末时光-️-5010"><a href="https://bsky.app/profile/ramblingratz.bsky.social/post/3n3v46hchks2m">幸福的宠物鼠周末时光</a> ⭐️ 5.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/ramblingratz.bsky.social/post/3n3v46hchks2m" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xmro6z6optjd5nljfzadieyq/bafkreifjfcsxgtipdtw73hiefeev3y4naannsyzgfkvp6s37mhmgldr4te" alt="幸福的宠物鼠周末时光：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>两只大宠物鼠和两只小宠物鼠一起在吊床上享受温馨的时光，真是让人心都化了，救命 (≧◡≦)</p>
-
-<p>bluesky · Bluesky · pet rats · 12月5日 01:01</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rats</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#relaxing</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#rattery</code></p>
 
 <hr />
 

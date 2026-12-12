@@ -1,4 +1,154 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://finoo0oo0oo.github.io/Horizon-web/feed.xml" rel="self" type="application/atom+xml" /><link href="https://finoo0oo0oo.github.io/Horizon-web/" rel="alternate" type="text/html" hreflang="zh-CN" /><updated>2026-12-11T21:22:36+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/feed.xml</id><title type="html">Fino 的晨间地平线</title><subtitle>AI Agent 开发 · 独立游戏 · 本季日本动画 · 可爱老鼠</subtitle><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-11 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/11/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-11 (ZH)" /><published>2026-12-11T00:00:00+09:00</published><updated>2026-12-11T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/11/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/12/11/summary-zh.html"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://finoo0oo0oo.github.io/Horizon-web/feed.xml" rel="self" type="application/atom+xml" /><link href="https://finoo0oo0oo.github.io/Horizon-web/" rel="alternate" type="text/html" hreflang="zh-CN" /><updated>2026-12-12T21:28:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/feed.xml</id><title type="html">Fino 的晨间地平线</title><subtitle>AI Agent 开发 · 独立游戏 · 本季日本动画 · 可爱老鼠</subtitle><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-12 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/12/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-12 (ZH)" /><published>2026-12-12T00:00:00+09:00</published><updated>2026-12-12T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/12/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/12/12/summary-zh.html"><![CDATA[<blockquote>
+  <p>从 88 条内容中筛选出 6 条重要资讯。</p>
+</blockquote>
+
+<hr />
+
+<p><strong>AI Agent 开发</strong></p>
+<ol>
+  <li><a href="#item-agent-dev-1">datasette-graphql 3.2a0 发布：为 Datasette Agent 增加 GraphQL 查询构建支持</a> ⭐️ 6.0/10</li>
+</ol>
+
+<p><strong>独立游戏</strong></p>
+<ol>
+  <li><a href="#item-indie-games-1">TGA 2026 现场：GTA6 八奖横扫，影之刃零拿下最佳动作</a> ⭐️ 7.0/10</li>
+  <li><a href="#item-indie-games-2">念愿成真！《鬼灵精探》定档 2027 年 3 月 10 日，Steam 试玩版已上线</a> ⭐️ 6.0/10</li>
+  <li><a href="#item-indie-games-3">Miss Behaviour 杀进 WePlay！恐怖新厂牌阵容要素拉满</a> ⭐️ 5.0/10</li>
+</ol>
+
+<p><strong>可爱老鼠</strong></p>
+<ol>
+  <li><a href="#item-cute-mice-1">Toffee 叔叔独挑婴儿辅食大梁</a> ⭐️ 8.0/10</li>
+  <li><a href="#item-cute-mice-2">三座小白山丘排排睡</a> ⭐️ 8.0/10</li>
+</ol>
+
+<hr />
+
+<h2 id="ai-agent-开发">AI Agent 开发</h2>
+
+<p><a id="item-agent-dev-1"></a></p>
+<h3 id="datasette-graphql-32a0-发布为-datasette-agent-增加-graphql-查询构建支持-️-6010"><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">datasette-graphql 3.2a0 发布：为 Datasette Agent 增加 GraphQL 查询构建支持</a> ⭐️ 6.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener noreferrer">
+<img src="https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg" alt="datasette-graphql 3.2a0 发布：为 Datasette Agent 增加 GraphQL 查询构建支持：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>Simon Willison 宣布发布 datasette-graphql 3.2a0，该版本为 Datasette Agent 增加支持，可借助 AI 辅助构建 GraphQL 查询。datasette-graphql 插件为 Datasette 提供 GraphQL 端点，使开发者能对 SQLite 中的数据执行 GraphQL 查询。作者通过一段演示视频展示了插件与 Datasette Agent 的配合使用，其中包括 GPT-6.3 Astra 针对其误做反规范化的鹈鹕数据给出变通方案。原帖内容简短，以发布公告和视频演示为主，未提供代码或详细教程。</p>
+
+<p>rss · Simon Willison · 12月11日 23:52</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#datasette</code>, <code class="language-plaintext highlighter-rouge">#graphql</code>, <code class="language-plaintext highlighter-rouge">#sqlite</code>, <code class="language-plaintext highlighter-rouge">#plugin-release</code>, <code class="language-plaintext highlighter-rouge">#datasette-agent</code></p>
+
+<hr />
+
+<h2 id="独立游戏">独立游戏</h2>
+
+<p><a id="item-indie-games-1"></a></p>
+<h3 id="tga-2026-现场gta6-八奖横扫影之刃零拿下最佳动作-️-7010"><a href="https://www.yystv.cn/p/14744">TGA 2026 现场：GTA6 八奖横扫，影之刃零拿下最佳动作</a> ⭐️ 7.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.yystv.cn/p/14744" target="_blank" rel="noopener noreferrer">
+<img src="https://alioss.yystv.cn/doc/14744/726b6858764283b95fbc96dbc61f7c24.jpeg_mw680water" alt="TGA 2026 现场：GTA6 八奖横扫，影之刃零拿下最佳动作：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：2026 年 TGA 在洛杉矶孔雀剧院落幕，《GTA6》一举拿下年度游戏、最佳游戏指导、最佳叙事等八座奖杯，仅最佳美术指导被《塞尔达传说：时之笛》重制版争走。重点来了：《影之刃零》在欧美观众居多的现场呼声最高，最终斩获最佳动作游戏，梁其伟的获奖感言也颇具分量。据悉，今年 160 家常规评委媒体中，中文媒体仅五家，占比约 3%。小编只能说，奖项悬念少了，但开发者发言和播片看点反而更足，这波属实有点东西 (・∀・)。</p>
+
+<p>rss · 游研社 · 12月12日 05:20</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#TGA现场观察</code>, <code class="language-plaintext highlighter-rouge">#行业评论</code>, <code class="language-plaintext highlighter-rouge">#开发者发声</code>, <code class="language-plaintext highlighter-rouge">#中文媒体代表性</code>, <code class="language-plaintext highlighter-rouge">#颁奖礼复盘</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-2"></a></p>
+<h3 id="念愿成真鬼灵精探定档-2027-年-3-月-10-日steam-试玩版已上线-️-6010"><a href="https://www.gcores.com/articles/223442">念愿成真！《鬼灵精探》定档 2027 年 3 月 10 日，Steam 试玩版已上线</a> ⭐️ 6.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223442" target="_blank" rel="noopener noreferrer">
+<img src="https://image.gcores.com/9b1aaa810f020b6e6c0e475250a9be28-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="念愿成真！《鬼灵精探》定档 2027 年 3 月 10 日，Steam 试玩版已上线：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：Daedalic 与 Three Headed Monkey Studios 在德国独立游戏展示会上宣布，致敬 90 年代点击式冒险的《鬼灵精探》将于 2027 年 3 月 10 日发售，Steam 试玩版现已推出。玩家扮演琪琪，在会说话的南瓜恶魔 Baron Butt(er)nut 陪伴下闯亡灵领域找奶奶，手绘像素、黑色幽默与经典道具谜题要素拉满。小编只能说，这波复古味属实有点东西 (・∀・)</p>
+
+<p>rss · 机核 · 12月12日 10:31</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#点击式冒险</code>, <code class="language-plaintext highlighter-rouge">#独立游戏</code>, <code class="language-plaintext highlighter-rouge">#发售资讯</code>, <code class="language-plaintext highlighter-rouge">#试玩版</code>, <code class="language-plaintext highlighter-rouge">#像素手绘</code></p>
+
+<hr />
+
+<p><a id="item-indie-games-3"></a></p>
+<h3 id="miss-behaviour-杀进-weplay恐怖新厂牌阵容要素拉满-️-5010"><a href="https://www.gcores.com/articles/223440">Miss Behaviour 杀进 WePlay！恐怖新厂牌阵容要素拉满</a> ⭐️ 5.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://www.gcores.com/articles/223440" target="_blank" rel="noopener noreferrer">
+<img src="https://image.gcores.com/e1abc28cd8050f7e3c6d56be65429eb9-700-467.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90" alt="Miss Behaviour 杀进 WePlay！恐怖新厂牌阵容要素拉满：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p>本报讯：Behaviour Interactive 旗下独立恐怖发行品牌 Miss Behaviour 亮相 WePlay 2026，携《镜杀》《恐怖蜥蜴》《喜鹊先生贪心卡牌》《甜甜圈惊魂》等阵容登场。更劲爆的是，音乐恐怖冒险新作《勿惧弦外》已登陆 Steam、PS5 和 Xbox Series X|S，Steam 限时捆绑包 28%折扣截至 2027 年 1 月 4 日。小编只能说，这波恐怖全家桶属实有点东西(・∀・)</p>
+
+<p>rss · 机核 · 12月12日 02:00</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#独立恐怖游戏</code>, <code class="language-plaintext highlighter-rouge">#发行品牌</code>, <code class="language-plaintext highlighter-rouge">#WePlay</code>, <code class="language-plaintext highlighter-rouge">#新作资讯</code>, <code class="language-plaintext highlighter-rouge">#Steam</code></p>
+
+<hr />
+
+<h2 id="可爱老鼠">可爱老鼠</h2>
+
+<p><a id="item-cute-mice-1"></a></p>
+<h3 id="toffee-叔叔独挑婴儿辅食大梁-️-8010"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n44juiqmdc2w">Toffee 叔叔独挑婴儿辅食大梁</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/kupgup.bsky.social/post/3n44juiqmdc2w" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2n53blk7odw5d3fijy7fcbk/bafkreibitppsgxgjdav72pcirgn5adhokax3p72uaab2vsc6zaoax6xm7a" alt="Toffee 叔叔独挑婴儿辅食大梁：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p><strong>鼠鼠补选</strong>：原帖并非今天发布，今日选出一条未在前三天刊登的可爱内容。</p>
+
+<p>几只小 rats 对着婴儿辅食不感兴趣，哪怕亲眼看过 Uncle Toffee 吃得津津有味好几次，也依然不买账 (´,,•ω•,,)♡。于是这份火鸡红薯泥的重任，只好落在 Toffee 叔叔一个人肩上——他从破旧的粉紫色吊床里探出身子，够向那盘橙色小食：煮熟的胡萝卜块，外加一坨火鸡红薯泥。哎哟喂，小小一只鼠扛起整碗辅食，姨姨的心都要化啦，慢点吃没人抢，救命！</p>
+
+<p>bluesky · Bluesky · #petrats · 12月7日 23:55</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#宠物大鼠</code>, <code class="language-plaintext highlighter-rouge">#Toffee</code>, <code class="language-plaintext highlighter-rouge">#婴儿辅食</code>, <code class="language-plaintext highlighter-rouge">#吊床</code>, <code class="language-plaintext highlighter-rouge">#轻松日常</code></p>
+
+<hr />
+
+<p><a id="item-cute-mice-2"></a></p>
+<h3 id="三座小白山丘排排睡-️-8010"><a href="https://bsky.app/profile/doublehelix.bsky.social/post/3n3yn2qmcgs2y">三座小白山丘排排睡</a> ⭐️ 8.0/10</h3>
+
+<!-- hz-media:start -->
+<div class="hz-media">
+<figure class="hz-media-figure"><a href="https://bsky.app/profile/doublehelix.bsky.social/post/3n3yn2qmcgs2y" target="_blank" rel="noopener noreferrer">
+<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3a6jnf756mwkrqynhdy4yfta/bafkreihw6wsubdrspmp4xwz3vrb4cu555urqktpbbawhni4lx27um2moiy" alt="三座小白山丘排排睡：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
+</div>
+<!-- hz-media:end -->
+
+<p><strong>鼠鼠补选</strong>：原帖并非今天发布，今日选出一条未在前三天刊登的可爱内容。</p>
+
+<p>哎哟喂，三只白色小宝贝蜷成一排睡着啦，一只挨着一只，像三座连绵的小山丘往天边铺过去 (´,,•ω•,,)♡ 这队形排得也太乖了吧，我的小宝贝们连睡觉都这么有秩序，姨姨的心都要化啦，救命！</p>
+
+<p>bluesky · Bluesky · pet rats · 12月6日 10:41</p>
+
+<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#宠物大鼠</code>, <code class="language-plaintext highlighter-rouge">#睡觉</code>, <code class="language-plaintext highlighter-rouge">#白色大鼠</code>, <code class="language-plaintext highlighter-rouge">#可爱日常</code>, <code class="language-plaintext highlighter-rouge">#排排睡</code></p>
+
+<hr />
+
+<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 88 条内容中筛选出 6 条重要资讯。]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-11 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/11/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-11 (ZH)" /><published>2026-12-11T00:00:00+09:00</published><updated>2026-12-11T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/11/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/12/11/summary-zh.html"><![CDATA[<blockquote>
   <p>从 87 条内容中筛选出 8 条重要资讯。</p>
 </blockquote>
 
@@ -1384,154 +1534,4 @@
 
 <hr />
 
-<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 58 条内容中筛选出 8 条重要资讯。]]></summary></entry><entry xml:lang="zh"><title type="html">Horizon Summary: 2026-12-01 (ZH)</title><link href="https://finoo0oo0oo.github.io/Horizon-web/2026/12/01/summary-zh.html" rel="alternate" type="text/html" title="Horizon Summary: 2026-12-01 (ZH)" /><published>2026-12-01T00:00:00+09:00</published><updated>2026-12-01T00:00:00+09:00</updated><id>https://finoo0oo0oo.github.io/Horizon-web/2026/12/01/summary-zh</id><content type="html" xml:base="https://finoo0oo0oo.github.io/Horizon-web/2026/12/01/summary-zh.html"><![CDATA[<blockquote>
-  <p>从 47 条内容中筛选出 7 条重要资讯。</p>
-</blockquote>
-
-<hr />
-
-<p><strong>AI Agent 开发</strong></p>
-<ol>
-  <li><a href="#item-agent-dev-1">Lenny 的播客：编码已解决——接下来我们做什么？- Simon Willison</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-agent-dev-2">开源终端 uniTerm 2.0 发布</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-agent-dev-3">openai/openai-agents-python 发布 v0.26.1 版本</a> ⭐️ 6.0/10</li>
-  <li><a href="#item-agent-dev-4">Week Progress：用于可视化每周进度的工具</a> ⭐️ 6.0/10</li>
-</ol>
-
-<p><strong>本季日本动画</strong></p>
-<ol>
-  <li><a href="#item-seasonal-anime-1">《Fool Night》声优内山昂辉寿美菜子配音幕后大揭秘，主题曲现场演奏要素拉满</a> ⭐️ 5.0/10</li>
-</ol>
-
-<p><strong>可爱老鼠</strong></p>
-<ol>
-  <li><a href="#item-cute-mice-1">费米找到了他的幸福小窝</a> ⭐️ 7.0/10</li>
-  <li><a href="#item-cute-mice-2">斯蒂尔顿的温柔指尖护理</a> ⭐️ 5.0/10</li>
-</ol>
-
-<hr />
-
-<h2 id="ai-agent-开发">AI Agent 开发</h2>
-
-<p><a id="item-agent-dev-1"></a></p>
-<h3 id="lenny-的播客编码已解决接下来我们做什么--simon-willison-️-7010"><a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/">Lenny 的播客：编码已解决——接下来我们做什么？- Simon Willison</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg" alt="Lenny 的播客：编码已解决——接下来我们做什么？- Simon Willison：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>Simon Willison 在 Lenny Rachitsky 的播客中讨论了 AI 编码代理如何改变软件工程师的角色，强调了人类工程判断和主动性的持续重要性。播客涵盖了从手动编码向更高层次工程技能转变的趋势，以及人类在软件开发中不可替代的作用。内容以对话形式呈现，提供了对 AI 辅助编码时代软件工程职业影响的深刻见解，但不涉及具体技术实现或代码示例。</p>
-
-<p>rss · Simon Willison · 11月29日 23:58</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#AI-assisted coding</code>, <code class="language-plaintext highlighter-rouge">#software engineering</code>, <code class="language-plaintext highlighter-rouge">#human agency</code>, <code class="language-plaintext highlighter-rouge">#career impact</code>, <code class="language-plaintext highlighter-rouge">#podcast</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-2"></a></p>
-<h3 id="开源终端-uniterm-20-发布-️-7010"><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0OHM3ZE0yZFRUcGRrSkNnT3pKcFlVUjROQVFpYkpCTE5OQmdkcldjektJZUFBS0tVZ0wybWtjTzVvRWhFVHFXSnFWMA?oc=5">开源终端 uniTerm 2.0 发布</a> ⭐️ 7.0/10</h3>
-
-<p>uniTerm 2.0 是一款开源终端工具，发布了全新界面并支持五大平台。该版本兼容超过 30 种协议和 30 多种数据库，内置了 AI Agent，旨在为开发者提供多协议、多数据库的集成环境和智能辅助。官方介绍强调了其广泛的适用性和功能丰富性，但未详细披露具体实现细节和实际使用效果。</p>
-
-<p>rss · Agent 开发新闻 · 11月30日 10:38</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#开源</code>, <code class="language-plaintext highlighter-rouge">#终端工具</code>, <code class="language-plaintext highlighter-rouge">#多协议支持</code>, <code class="language-plaintext highlighter-rouge">#数据库集成</code>, <code class="language-plaintext highlighter-rouge">#AI集成</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-3"></a></p>
-<h3 id="openaiopenai-agents-python-发布-v0261-版本-️-6010"><a href="https://github.com/openai/openai-agents-python/releases/tag/v0.26.1">openai/openai-agents-python 发布 v0.26.1 版本</a> ⭐️ 6.0/10</h3>
-
-<p>openai-agents-python v0.26.1 是一次补丁发布，主要更新了依赖项并修复了多个影响稳定性和兼容性的错误，尤其针对实时 Twilio 示例和内存处理进行了改进。该版本未引入新功能或重大增强，属于增量维护，用户无需进行应用迁移即可升级使用。</p>
-
-<p>github · openai-sdks[bot] · 11月30日 18:53</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#bug fixes</code>, <code class="language-plaintext highlighter-rouge">#dependency update</code>, <code class="language-plaintext highlighter-rouge">#python sdk</code>, <code class="language-plaintext highlighter-rouge">#twilio integration</code>, <code class="language-plaintext highlighter-rouge">#incremental update</code></p>
-
-<hr />
-
-<p><a id="item-agent-dev-4"></a></p>
-<h3 id="week-progress用于可视化每周进度的工具-️-6010"><a href="https://simonwillison.net/2026/Nov/30/week-progress/">Week Progress：用于可视化每周进度的工具</a> ⭐️ 6.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://simonwillison.net/2026/Nov/30/week-progress/" target="_blank" rel="noopener noreferrer">
-<img src="https://static.simonwillison.net/static/2026-11-30/image_crop_1896x888_w1896_q1.0.webp" alt="Week Progress：用于可视化每周进度的工具：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>Simon Willison 开发了一个名为 Week Progress 的工具，用于将每周进度以百分比形式可视化，方便用户与 Anthropic 订阅配额进行对比。该工具针对 Anthropic 订阅每周三上午 11 点重置的特点，显示当前时间点在一周中的进度百分比，并提供剩余时间和已用时间等信息。此工具适用于需要监控基于周周期配额的用户，提供直观的进度条和时间卡片展示，帮助用户更好地管理订阅使用情况。</p>
-
-<p>rss · Simon Willison · 11月30日 19:57</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#tool</code>, <code class="language-plaintext highlighter-rouge">#productivity</code>, <code class="language-plaintext highlighter-rouge">#subscription management</code>, <code class="language-plaintext highlighter-rouge">#visualization</code>, <code class="language-plaintext highlighter-rouge">#anthropic</code></p>
-
-<hr />
-
-<h2 id="本季日本动画">本季日本动画</h2>
-
-<p><a id="item-seasonal-anime-1"></a></p>
-<h3 id="fool-night声优内山昂辉寿美菜子配音幕后大揭秘主题曲现场演奏要素拉满-️-5010"><a href="https://www.animesdata.com/news/8559">《Fool Night》声优内山昂辉寿美菜子配音幕后大揭秘，主题曲现场演奏要素拉满</a> ⭐️ 5.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://www.animesdata.com/news/8559" target="_blank" rel="noopener noreferrer">
-<img src="https://images.animesdata.com/news/2026/11/30/6b0d12f34f5b3.jpg" alt="《Fool Night》声优内山昂辉寿美菜子配音幕后大揭秘，主题曲现场演奏要素拉满：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>本报讯：《Fool Night》配信纪念活动火热举行，声优内山昂辉和寿美菜子现场分享了角色理解与配音幕后趣事。重点来了，加藤达也与 Nowlu 亲自带来主题曲现场演奏，气氛满满。小编只能说，这波幕后花絮和音乐加持，真是让动画粉丝们感受到满满诚意，先看为敬(・∀・)。</p>
-
-<p>rss · 动漫资料库·新番资讯（中文） · 11月30日 06:10</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#本季动画</code>, <code class="language-plaintext highlighter-rouge">#声优动态</code>, <code class="language-plaintext highlighter-rouge">#现场演奏</code>, <code class="language-plaintext highlighter-rouge">#配信纪念活动</code></p>
-
-<hr />
-
-<h2 id="可爱老鼠">可爱老鼠</h2>
-
-<p><a id="item-cute-mice-1"></a></p>
-<h3 id="费米找到了他的幸福小窝-️-7010"><a href="https://bsky.app/profile/mwl.io/post/3n3jvtzsklc2c">费米找到了他的幸福小窝</a> ⭐️ 7.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://bsky.app/profile/mwl.io/post/3n3jvtzsklc2c" target="_blank" rel="noopener noreferrer">
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kycoixb2auymghmpm7i266i7/bafkreihsp2bofcc3ixmailqpq46rm4ohroipofglhbgheydbqdxyckzfnm" alt="费米找到了他的幸福小窝：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>哎哟喂，我的小宝贝费米竟然在吊床上找到了属于自己的小天地，慵懒地躺着享受生活，姨姨的心都要化啦！慢点躺，没人抢你的专属舒适角落呢，救命，这画面太治愈了(´,,•ω•,,)♡</p>
-
-<p>bluesky · Bluesky · #petrats · 11月30日 14:09</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rat</code>, <code class="language-plaintext highlighter-rouge">#relaxing</code>, <code class="language-plaintext highlighter-rouge">#hammock</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#daily life</code></p>
-
-<hr />
-
-<p><a id="item-cute-mice-2"></a></p>
-<h3 id="斯蒂尔顿的温柔指尖护理-️-5010"><a href="https://woof.group/@ocnurb/117705397235800749">斯蒂尔顿的温柔指尖护理</a> ⭐️ 5.0/10</h3>
-
-<!-- hz-media:start -->
-<div class="hz-media">
-<figure class="hz-media-figure"><a href="https://woof.group/@ocnurb/117705397235800749" target="_blank" rel="noopener noreferrer">
-<img src="https://files.woof.group/media_attachments/files/117/705/391/171/709/791/small/13f1133938e7d2ad.png" alt="斯蒂尔顿的温柔指尖护理：来源配图" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-</a><figcaption>来源配图 · 点击打开原文</figcaption></figure>
-</div>
-<!-- hz-media:end -->
-
-<p>我的宝贝斯蒂尔顿，这只卷毛“蓝色”雷克斯，正细心地为我的手指和拇指梳理毛发，我一边轻轻挠他，心都要化了，救命 (｡♥‿♥｡)</p>
-
-<p>rss · Mastodon · #petrats · 11月30日 12:30</p>
-
-<p><strong>标签</strong>: <code class="language-plaintext highlighter-rouge">#pet rat</code>, <code class="language-plaintext highlighter-rouge">#grooming</code>, <code class="language-plaintext highlighter-rouge">#daily life</code>, <code class="language-plaintext highlighter-rouge">#cute</code>, <code class="language-plaintext highlighter-rouge">#rex rat</code></p>
-
-<hr />
-
-<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 47 条内容中筛选出 7 条重要资讯。]]></summary></entry></feed>
+<!-- horizon-media:1 -->]]></content><author><name></name></author><summary type="html"><![CDATA[从 58 条内容中筛选出 8 条重要资讯。]]></summary></entry></feed>
